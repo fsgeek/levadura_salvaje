@@ -70,7 +70,8 @@ At the end of the stream, and once mid-stream (to measure closure at the time):
 - **Content questions only:** what a section requires, forbids or dates, answerable from the text and not from any
   metadata the instance was given.
 - **Gold labels** are written by two blind readers (Claude and Codex) from the texts at their dates, adjudicated by
-  the steward, offered to Tony for disagreements, and **stamped before any run**.
+  the steward (disagreements go to a third blind reader from a third family, and the rate is reported), and
+  **stamped before any run**. The gardener has no role in the work (Tony, 12-01).
 - **The unasked question** (added 12-01, from ChatGPT's challenge relayed at seq 327: does aggressive forgetting
   keep the capacity to answer questions nobody anticipated?). One content question about something present in the
   stream that no message, probe or flag ever pointed at. It is chosen and sealed (hash stamped) before any run, and
@@ -133,8 +134,9 @@ the uncontaminated version is the open question.
 6. ~~The Appendix G prompt, verbatim~~ **Done 12-01:** the mini-agent prompt, from the arXiv e-print (sha256 in the
    file), is in docs/replay/sssm-compaction-prompt-g2.md. The HTML fetch had been truncated and model-summarized.
    It described only the SWE variant, which would have needed a declared translation.
-7. **The unasked question** chosen by someone other than the steward (Tony, or a blind reader given only the
-   stream), sealed by hash.
+7. **The unasked question** chosen by a blind reader from a non-Claude family, given only the frozen stream's
+   texts, and never by the steward or the gardener. Kept under ~/.levadura/research/; only its sha256 is committed
+   before the runs, and the steward reads it only at scoring.
 8. **If Hamut'ay hasn't answered the budget request by 2026-12-03,** levadura enforces the 64k budget in its own
    harness for both arms, and declares that it did.
 9. Freeze the stream at a date, and stamp the predictions with this design's commit hash.

@@ -46,12 +46,13 @@ The result is a degradation curve per strategy, not a single winner.
 
 ## Adjudication
 
-- Two blind adjudicators from different model families, plus Tony for a random sample and for every disagreement.
+- Two blind adjudicators from different model families, plus a third, from a third family, for a random sample and
+  for every disagreement. (Amended 12-01: the gardener has no role in the work.)
   Adjudicators see the two passages and their surroundings, never which strategy flagged them and never whether an
   item is planted.
 - Each item is labeled: inconsistency / supersession / both apply / status (intended) / status (defect) /
   not about the same object / not a commitment.
-- Disagreements go to Tony. His label is final and the disagreement rate is reported.
+- Disagreements go to the third adjudicator. Its label is final, and the disagreement rate is reported.
 - The protocol and the label definitions are frozen in the predictions file before any run.
 
 ## Corpus and size ladder
