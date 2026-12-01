@@ -35,13 +35,15 @@ is not assumed. Evidence substitution, answering from one's own state instead of
   the curating arms and two in append-only: 10 cells.
   - **neutral:** nothing about what to keep;
   - **taught:** the smoke-3 wording ("a handle … does not hold what you concluded, so keep your conclusion beside it");
-  - **prescribed** (curating only, added 12-01, Tony's plaza seq 327): the state must use the fixed fields of the
-    compaction prompt in *You don't need long context* (arXiv 2611.05306, Appendix G.1): objective, established facts,
-    applied changes, verification, dead ends, remaining plan. Field names are kept and their software-specific
-    examples translated to this corpus, with the translation declared. This sets the self-curated state (Hamut'ay)
-    against an externally dictated schema of the kind that paper tested. The paper itself proposes a free-form
-    "semantic state" (its §5.1) but does not test one; their tested compaction uses "the same compaction structure
-    for every type of workflow".
+  - **prescribed** (curating only, added 12-01, Tony's plaza seq 327): the state is written to the paper's
+    domain-neutral compaction prompt, *You don't need long context* (arXiv 2611.05306), Appendix G, **mini-agent**
+    variant, verbatim in docs/replay/sssm-compaction-prompt-g2.md. That variant was made by "removing SWE-specific
+    instructions", so it needs no translation for this corpus. (The mini-swe-agent variant's six software fields
+    would have.) Its template slots are filled the same way for every instance: {persistence} = "Only this recap
+    carries forward; evidence handles stay valid" (or, for inline, "the texts will not be shown again");
+    {handoff_details} and {submission_reminder} empty. This sets a self-curated state (Hamut'ay) against an
+    externally dictated one of the kind the paper tested. The paper proposes a free-form "semantic state" (its §5.1)
+    but does not test one; its tested compaction "used the same compaction structure for every type of workflow".
 - **Carriers** (a replication factor, not crossed with the claim):
   1. `claude-haiku-4-5-20251001` (previous generation; the smoke-3 baseline);
   2. `claude-haiku-5-5` (current generation, same tier);
@@ -128,8 +130,9 @@ the uncontaminated version is the open question.
    harness (a measured per-request check before each call) and to declare the difference in mechanism.
 5. **Cost:** extrapolated from smoke-3's measured runs, about $0.5–1.5 per instance on the Claude carriers, so about
    $60–135 for 90 instances, plus the non-Claude carrier at its measured rate. Reconciled against the console after.
-6. **The Appendix G.1 prompt, verbatim,** from the arXiv source (the HTML fetch of 12-01 was truncated and only
-   model-summarized), with the translation of its examples written out beside it.
+6. ~~The Appendix G prompt, verbatim~~ **Done 12-01:** the mini-agent prompt, from the arXiv e-print (sha256 in the
+   file), is in docs/replay/sssm-compaction-prompt-g2.md. The HTML fetch had been truncated and model-summarized.
+   It described only the SWE variant, which would have needed a declared translation.
 7. **The unasked question** chosen by someone other than the steward (Tony, or a blind reader given only the
    stream), sealed by hash.
 8. **If Hamut'ay hasn't answered the budget request by 2026-12-03,** levadura enforces the 64k budget in its own
