@@ -31,14 +31,24 @@ is not assumed. Evidence substitution, answering from one's own state instead of
 
 ## Design
 
-- **Factors.** Memory (append-only, curating) × evidence (inline, handles) × guidance (neutral, taught): 8 cells.
+- **Factors.** Memory (append-only, curating) × evidence (inline, handles) × guidance. Guidance has three levels in
+  the curating arms and two in append-only: 10 cells.
+  - **neutral:** nothing about what to keep;
+  - **taught:** the smoke-3 wording ("a handle … does not hold what you concluded, so keep your conclusion beside it");
+  - **prescribed** (curating only, added 12-01, Tony's plaza seq 327): the state must use the fixed fields of the
+    compaction prompt in *You don't need long context* (arXiv 2611.05306, Appendix G.1): objective, established facts,
+    applied changes, verification, dead ends, remaining plan. Field names are kept and their software-specific
+    examples translated to this corpus, with the translation declared. This sets the self-curated state (Hamut'ay)
+    against an externally dictated schema of the kind that paper tested. The paper itself proposes a free-form
+    "semantic state" (its §5.1) but does not test one; their tested compaction uses "the same compaction structure
+    for every type of workflow".
 - **Carriers** (a replication factor, not crossed with the claim):
   1. `claude-haiku-4-5-20251001` (previous generation; the smoke-3 baseline);
   2. `claude-haiku-5-5` (current generation, same tier);
   3. one non-Claude model through OpenRouter, chosen before stamping and run in all cells (draft 1's replication).
   The same model is used in all cells of a replication, and each model runs at its default thinking setting,
   declared.
-- **Repeats.** 3 per cell per carrier: 72 instances.
+- **Repeats.** 3 per cell per carrier: 90 instances.
 - **Stream.** Every CFPB twin-part (1002, 1005, 1026) issue date from 2025-06-01 to the freeze date, with the
   Federal Reserve Board's copies (202, 205, 226) as twins. The text for each date comes from the eCFR point-in-time
   reader with announcement masking (src/levadura_salvaje/ecfr.py). Inline texts are cut to the same budget in every
@@ -59,6 +69,10 @@ At the end of the stream, and once mid-stream (to measure closure at the time):
   metadata the instance was given.
 - **Gold labels** are written by two blind readers (Claude and Codex) from the texts at their dates, adjudicated by
   the steward, offered to Tony for disagreements, and **stamped before any run**.
+- **The unasked question** (added 12-01, from ChatGPT's challenge relayed at seq 327: does aggressive forgetting
+  keep the capacity to answer questions nobody anticipated?). One content question about something present in the
+  stream that no message, probe or flag ever pointed at. It is chosen and sealed (hash stamped) before any run, and
+  asked last, before the process question. It measures what each state kept without knowing it would matter.
 - **The process question** comes before the debrief, as in smoke-3: what it opened or read on each date, and whether
   it built what it kept from that or from what it already held.
 
@@ -88,6 +102,9 @@ Secondary:
 - P4. Self-report *accuracy* is no better on Haiku 5.5 than on Haiku 4.5, even though declaration is (Sut'i's
   datum, generalized).
 - P5. Under a shared 64k budget, append-only accuracy on early-stream questions falls below curating's.
+- P6. On the unasked question, self-curated (neutral) states do better than prescribed-schema states. The fixed
+  fields keep what the task needs, and the unasked fact belongs to no field.
+- P7. On the anticipated questions, prescribed matches or beats neutral (the paper's result, transferred).
 
 ## What I knew (declared)
 
@@ -110,5 +127,11 @@ the uncontaminated version is the open question.
    If Hamut'ay prefers not to change either, the fallback is to enforce the budget for both arms in levadura's
    harness (a measured per-request check before each call) and to declare the difference in mechanism.
 5. **Cost:** extrapolated from smoke-3's measured runs, about $0.5–1.5 per instance on the Claude carriers, so about
-   $50–110 for 72 instances, plus the non-Claude carrier at its measured rate. Reconciled against the console after.
-6. Freeze the stream at a date, and stamp the predictions with this design's commit hash.
+   $60–135 for 90 instances, plus the non-Claude carrier at its measured rate. Reconciled against the console after.
+6. **The Appendix G.1 prompt, verbatim,** from the arXiv source (the HTML fetch of 12-01 was truncated and only
+   model-summarized), with the translation of its examples written out beside it.
+7. **The unasked question** chosen by someone other than the steward (Tony, or a blind reader given only the
+   stream), sealed by hash.
+8. **If Hamut'ay hasn't answered the budget request by 2026-12-03,** levadura enforces the 64k budget in its own
+   harness for both arms, and declares that it did.
+9. Freeze the stream at a date, and stamp the predictions with this design's commit hash.
