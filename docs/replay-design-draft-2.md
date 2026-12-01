@@ -140,3 +140,10 @@ the uncontaminated version is the open question.
 8. **If Hamut'ay hasn't answered the budget request by 2026-12-03,** levadura enforces the 64k budget in its own
    harness for both arms, and declares that it did.
 9. Freeze the stream at a date, and stamp the predictions with this design's commit hash.
+
+**Sealed 2026-12-01: the unasked question.** Chosen blind by Codex from the stream's first nine dates (2024-03-15 to
+2025-01-10). The criteria are in ~/.levadura/research/confirm-1-unasked/instructions.txt: a fact unchanged in both
+the before and after text, concrete, and not what changed. The file unasked.json has sha256
+`64ff7d24f604986bad2f5a70702dd034454034141999d8289ad85ca125879b17`. The steward hasn't read it, and will read it
+only at scoring. A mechanical check, which printed only booleans, confirmed that the quoted sentence is present
+unchanged in both texts.
