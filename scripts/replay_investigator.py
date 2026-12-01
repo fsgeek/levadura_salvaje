@@ -66,7 +66,7 @@ _EVIDENCE = {
 }
 # Guidance on what to keep, as an explicit factor (smoke-2 note 7). "legacy" reproduces smoke-1/2,
 # where only the inline arms were told to keep what they need.
-GUIDANCES = ("legacy", "neutral", "taught")
+GUIDANCES = ("legacy", "neutral", "taught", "prescribed")
 _GUIDANCE = {
     ("legacy", "handles"): "", ("legacy", "inline"): ", so keep what you need.",
     ("neutral", "handles"): "", ("neutral", "inline"): ".",
@@ -74,6 +74,25 @@ _GUIDANCE = {
                             "concluded, so keep your conclusion beside it."),
     ("taught", "inline"): ", so keep what you need.",
 }
+# "prescribed" (curating arms only): the state's structure is dictated, using the four items of the domain-neutral
+# compaction prompt in arXiv 2611.05306 App. G (mini-agent), verbatim in docs/replay/sssm-compaction-prompt-g2.md.
+# Adaptation, declared: the paper sends this as a compaction request after actions; here it governs the state the
+# instance writes with update_state. {persistence} is filled per evidence mode, the other slots empty.
+_PRESCRIBED = (
+    " Keep your state in exactly this form, rewriting it whenever you update it.{persistence} "
+    "Preserve what your next stretch needs: "
+    "1. Current progress and best answer/result, separating verified facts from assumptions. "
+    "2. Relevant evidence with exact values and source locations; changes already made, if any, with paths and "
+    "verification status. "
+    "3. What was solved, what worked, what remains unresolved, what failed, and useful commands already tried. "
+    "4. Remaining plan - outstanding subgoals, in execution order; the immediate next command or edit; and the "
+    "condition for completion. "
+    "Do not invent observations or repeat the full task or document manifest."
+)
+_GUIDANCE[("prescribed", "handles")] = _PRESCRIBED.format(
+    persistence=" Only this state carries forward; evidence handles stay valid.")
+_GUIDANCE[("prescribed", "inline")] = "." + _PRESCRIBED.format(
+    persistence=" Only this state carries forward; the texts will not be shown again.")
 GUIDANCE = "legacy"
 
 
@@ -440,6 +459,8 @@ def main() -> None:
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
     ap.add_argument("--dry-run", action="store_true", help="print the messages; call no model")
     a = ap.parse_args()
+    if a.guidance == "prescribed" and not a.arm.startswith("curating"):
+        sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
     global GUIDANCE, METADATA
     GUIDANCE = a.guidance
     METADATA = a.metadata == "on"
