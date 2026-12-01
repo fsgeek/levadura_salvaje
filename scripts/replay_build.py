@@ -25,6 +25,7 @@ Usage: uv run python scripts/replay_build.py RUN DATE [DATE ...]
 
 import difflib
 import json
+import urllib.error
 import sys
 from datetime import date, timedelta
 from pathlib import Path
@@ -73,7 +74,8 @@ def main(run: str, dates: list[str]) -> None:
     store = Store(Path("data/replay") / run)
     out = Path("results/replay") / run
     out.mkdir(parents=True, exist_ok=True)
-    vs = ecfr.versions(12, SINCE)
+    # The version window follows the stream (confirm-1 starts 2024-01-01); SINCE stays the floor for smoke runs.
+    vs = ecfr.versions(12, min([SINCE] + sorted(dates)))
     board_changes = {(v["identifier"], v["date"]) for v in vs if v["part"] in ecfr.TWINS.values()}
     rows = []
     for issued in dates:
@@ -84,14 +86,22 @@ def main(run: str, dates: list[str]) -> None:
             prev = (date.fromisoformat(on) - timedelta(days=1)).isoformat()
             parts = (sec.split(".")[0], ecfr.TWINS[sec.split(".")[0]])
             new_h, new_t, new_ann = handle(store, sec, on, issued)
-            old_h, old_t, old_ann = handle(store, sec, prev, issued)
+            try:
+                old_h, old_t, old_ann = handle(store, sec, prev, issued)
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                # The section didn't exist the day before: the amendment created it (first seen in
+                # confirm-1's 2024 dates). Recorded as new, never as a crash or a silent empty text.
+                old_h, old_t, old_ann = None, "", []
             tw = ecfr.twin(sec)
             board_vs = {v2["identifier"] for v2 in vs if v2["part"] == parts[1]}
             row = {"issue_date": issued, "amendment_date": on, "section": sec, "twin": tw,
                    "cfpb_new": new_h, "cfpb_before": old_h, "board": None,
                    "ratio_before": None, "ratio_after": None,
                    "cfpb_self_ratio": round(ratio(old_t, new_t, parts), 4),
-                   "announced_new": sorted(set(new_ann) - set(old_ann))}
+                   "announced_new": sorted(set(new_ann) - set(old_ann)),
+                   "new_section": old_h is None}
             board = None
             if tw is not None:
                 try:

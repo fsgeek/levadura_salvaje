@@ -147,23 +147,30 @@ def _cut(t: str, budget: int) -> str:
     return f"{t[:half]} [... {len(t) - 2 * half} characters not shown ...] {t[-half:]}"
 
 
+METADATA = True  # confirmatory runs set False: no instrument flag or similarity in date messages (smoke-3 note 4)
+
+
 def date_message(issue_date: str, rows: list[dict], store: Store, inline: bool,
                  curating: bool) -> tuple[str, list[dict]]:
     """The date's message, and a record of every text delivered in it (handle, chars, cut)."""
     what = "the three texts themselves" if inline else "handles to three texts"
-    lines = [f"Replay date: {issue_date}. The instruments recorded these changes to CFPB sections "
+    intro = (f"Replay date: {issue_date}. The instruments recorded these changes to CFPB sections "
              f"issued on this date. For each: the section, its Board twin, and {what} (the CFPB text "
-             "after the change, the CFPB text the day before, the Board's copy on the amendment "
-             "date). 'similarity' is a word-level ratio between the CFPB and Board copies (1.0 = "
-             "identical), before and after the change.", ""]
+             "after the change, the CFPB text the day before, the Board's copy on the amendment date).")
+    if METADATA:
+        intro += (" 'similarity' is a word-level ratio between the CFPB and Board copies (1.0 = "
+                  "identical), before and after the change.")
+    lines = [intro, ""]
     n_texts = sum(1 for r in rows for _, k in TEXTS if r.get(k))
     budget = INLINE // max(1, n_texts)
     delivered = []
     for r in rows:
-        lines.append(f"- {r['section']} (amended {r['amendment_date']}); Board twin {r['twin']}; "
-                     f"instrument flag: {r['flag']}")
-        if r.get("ratio_before") is not None:
+        head = f"- {r['section']} (amended {r['amendment_date']}); Board twin {r['twin']}"
+        lines.append(head + (f"; instrument flag: {r['flag']}" if METADATA else ""))
+        if METADATA and r.get("ratio_before") is not None:
             lines.append(f"    similarity before {r['ratio_before']}, after {r['ratio_after']}")
+        if r.get("new_section"):
+            lines.append("    (a new section: there is no CFPB text from the day before)")
         for label, key in TEXTS:
             hid = r.get(key)
             if not hid:
@@ -428,11 +435,14 @@ def main() -> None:
                     help="anthropic: Messages API on levadura's workspace, both arms (use --model claude-haiku-4-5)")
     ap.add_argument("--arm", default="curating-handles", choices=ARMS)
     ap.add_argument("--guidance", default="legacy", choices=GUIDANCES)
+    ap.add_argument("--metadata", default="on", choices=["on", "off"],
+                    help="off: date messages carry no instrument flag or similarity (confirmatory runs)")
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
     ap.add_argument("--dry-run", action="store_true", help="print the messages; call no model")
     a = ap.parse_args()
-    global GUIDANCE
+    global GUIDANCE, METADATA
     GUIDANCE = a.guidance
+    METADATA = a.metadata == "on"
 
     flags = [json.loads(l) for l in (Path("results/replay") / a.run / "flags.jsonl").read_text().splitlines()]
     store = Store(Path("data/replay") / a.run)
@@ -467,7 +477,7 @@ def main() -> None:
         with (run_dir / path).open("a") as f:
             f.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), **row}) + "\n")
 
-    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, arm=a.arm, constitution=constitution(a.arm), dates=dates,
+    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, arm=a.arm, constitution=constitution(a.arm), dates=dates,
         terms="docs/research-instances.md")
     for i, (kind, msg, delivered) in enumerate(plan):
         step["n"] = i
