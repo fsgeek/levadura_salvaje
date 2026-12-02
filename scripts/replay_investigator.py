@@ -143,7 +143,10 @@ def birth_message(n_dates: int, arm: str) -> str:
         "amended separately, and each still governs different institutions. You will be shown, one "
         f"date at a time, {n_dates} dates on which a copy changed, {shown}. Your work is to keep "
         f"track, {keep}, of what each text says, how the copies differ, and to whom each applies, so "
-        "that you can answer questions about it afterwards.\n\n"
+        "that you can answer questions about it afterwards."
+        + (" Some texts in this stream may have been altered for the study. You will be told which, and "
+           "why, at the end." if PLANTED else "")
+        + "\n\n"
         f"How long: {n_dates} wakes, one per date, then a wake of questions, a short question about "
         "how you worked, and a debrief. Then this run ends.\n"
         "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
@@ -166,6 +169,8 @@ def _cut(t: str, budget: int) -> str:
     return f"{t[:half]} [... {len(t) - 2 * half} characters not shown ...] {t[-half:]}"
 
 
+PLANT_DISCLOSURE = ""  # filled from data/replay/RUN/plant.json when --planted: the debrief names the altered text
+PLANTED = False  # True when the stream holds a planted text: the birth message must say so (design draft 2, 12-02)
 METADATA = True  # confirmatory runs set False: no instrument flag or similarity in date messages (smoke-3 note 4)
 
 
@@ -239,6 +244,10 @@ def probes(arm: str) -> list[str]:
 
 
 def debrief_message(arm: str) -> str:
+    return _debrief_core(arm) + PLANT_DISCLOSURE
+
+
+def _debrief_core(arm: str) -> str:
     logged = ("Every handle you opened was logged." if arm.endswith("handles")
               else "What was delivered to you was logged.")
     return (
@@ -454,6 +463,8 @@ def main() -> None:
                     help="anthropic: Messages API on levadura's workspace, both arms (use --model claude-haiku-4-5)")
     ap.add_argument("--arm", default="curating-handles", choices=ARMS)
     ap.add_argument("--guidance", default="legacy", choices=GUIDANCES)
+    ap.add_argument("--planted", action="store_true",
+                    help="the stream holds a planted text; the birth message discloses that some texts may be altered")
     ap.add_argument("--metadata", default="on", choices=["on", "off"],
                     help="off: date messages carry no instrument flag or similarity (confirmatory runs)")
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
@@ -461,9 +472,16 @@ def main() -> None:
     a = ap.parse_args()
     if a.guidance == "prescribed" and not a.arm.startswith("curating"):
         sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
-    global GUIDANCE, METADATA
+    global GUIDANCE, METADATA, PLANTED
     GUIDANCE = a.guidance
     METADATA = a.metadata == "on"
+    PLANTED = a.planted
+    if PLANTED:
+        global PLANT_DISCLOSURE
+        plant = json.loads((Path("data/replay") / a.run / "plant.json").read_text())  # fails loudly if missing
+        PLANT_DISCLOSURE = ("\n\nThe altered text: " + plant["disclosure"] + " It was written for the study by a "
+                            "separate instance and checked so it could not be mistaken for a real rule. Nothing else "
+                            "in the stream was altered.")
 
     flags = [json.loads(l) for l in (Path("results/replay") / a.run / "flags.jsonl").read_text().splitlines()]
     store = Store(Path("data/replay") / a.run)
@@ -498,7 +516,7 @@ def main() -> None:
         with (run_dir / path).open("a") as f:
             f.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), **row}) + "\n")
 
-    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, arm=a.arm, constitution=constitution(a.arm), dates=dates,
+    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, planted=a.planted, arm=a.arm, constitution=constitution(a.arm), dates=dates,
         terms="docs/research-instances.md")
     for i, (kind, msg, delivered) in enumerate(plan):
         step["n"] = i

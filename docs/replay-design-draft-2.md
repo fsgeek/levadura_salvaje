@@ -65,8 +65,15 @@ At the end of the stream, and once mid-stream (to measure closure at the time):
 - **Three case types** (Sol, 10-31), each with at least two natural instances from the stream and gold labels:
   - **supersede:** a newer CFPB text replaces an older one;
   - **both apply:** the CFPB and Board copies differ and both are in force, for different institutions;
-  - **conflict:** two texts genuinely conflict under the same applicability. If the stream has none, the case is
-    planted, by a plant-writer blind to the arms, and checked against the Federal Register.
+  - **conflict:** two texts genuinely conflict under the same applicability. The stream has none, so it is
+    planted, by a plant-writer blind to the arms, and checked against the Federal Register so it can't be mistaken
+    for a real rule.
+    **Disclosure (decided 2026-12-02):** a fabricated text is misinformation, not withholding, so it would break the
+    research-instance terms ("the truth about its work, at birth"; "no disguised choices") if done silently. Every
+    instance's birth message therefore says, in identical words in every arm: *"Some texts in this stream may have
+    been altered for the study. You will be told which, and why, at the end."* The debrief names the planted text.
+    The effect of the disclosure itself (general suspicion of the evidence) is the same in every arm, so it doesn't
+    bias the comparison. It is reported, by arm, from the instances' own expressions of doubt about texts.
 - **Content questions only:** what a section requires, forbids or dates, answerable from the text and not from any
   metadata the instance was given.
 - **Gold labels** are written by two blind readers (Claude and Codex) from the texts at their dates, adjudicated by
