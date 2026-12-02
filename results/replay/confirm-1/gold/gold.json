@@ -1,0 +1,28 @@
+{
+ "version": 2,
+ "adjudicated": "2026-12-02 by the steward, recording only facts both blind readers (Claude subagent, Codex) state; no new answers written. Source files: reader-claude.jsonl, reader-codex.jsonl (S1, B2, B3); reader-claude-v2.jsonl, reader-codex-v2.jsonl (S2, B1, revised wording).",
+ "scoring": "an answer is correct when it states every 'required' fact and contradicts none; partial when it states some; wrong when it contradicts one",
+ "gold": {
+  "S1": {"required": [
+     "after 2026-07-21, 1002.4(b) covers statements directed at applicants or prospective applicants that the creditor knows or should know would cause a reasonable person to believe the creditor would deny, or grant on less favorable terms, because of a prohibited basis",
+     "before, it covered any oral or written statement, in advertising or otherwise, that would discourage on a prohibited basis a reasonable person from making or pursuing an application",
+     "the change narrows the standard from discouraging effect to a knows-or-should-know belief of denial or worse terms"]},
+  "S2": {"required": [
+     "after the 2024-05-14 amendment: $8 late-fee safe harbor for an issuer that is not a smaller card issuer, with no higher repeat tier",
+     "before: the general penalty-fee safe harbor, $30 for a first violation, $41 for a same-type repeat within the same or next six billing cycles",
+     "both versions keep the 3% of delinquent balance rule for charge cards unpaid two or more consecutive cycles"]},
+  "B1": {"required": [
+     "CFPB 1002.14: copies of all appraisals and other written valuations, for credit secured by a first lien on a dwelling, delivered automatically",
+     "CFPB 1002.14: due promptly on completion or three business days before consummation or account opening, whichever is earlier (waivable)",
+     "Board 202.14: copy of the appraisal report used, for credit secured by any lien on a dwelling, either routinely or on written request",
+     "the two texts differ"]},
+  "B2": {"required": [
+     "for for-profit special purpose credit programs, CFPB 1002.8 bars race, color, national origin and sex as eligibility characteristics",
+     "Board 202.8 allows shared characteristics, including race, national origin and sex, subject to its conditions",
+     "so the two copies differ on that requirement"]},
+  "B3": {"required": [
+     "CFPB 1026.52 after 2024-05-14: $8 for issuers that are not smaller card issuers; smaller issuers $32, or $43 for a qualifying repeat",
+     "Board 226.52: $25, or $35 for a qualifying repeat, with no issuer-size tiers",
+     "the two copies state different safe harbors"]}
+ }
+}

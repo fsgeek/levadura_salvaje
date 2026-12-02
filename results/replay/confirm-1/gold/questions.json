@@ -3,26 +3,72 @@
  "written_by": "levadura steward, 2026-12-02; answers are written by blind readers, never by the steward",
  "rule": "content questions only, answerable from the section texts at the stated date, not from any instrument metadata",
  "questions": [
-  {"id": "S1", "case": "supersede", "when": "end",
+  {
+   "id": "S1",
+   "case": "supersede",
+   "when": "end",
    "ask": "After its amendment effective 2026-07-21, what does 12 CFR 1002.4(b) prohibit a creditor from doing, and what did the same paragraph prohibit the day before? State the difference.",
-   "texts": ["1002.4 CFPB before 2026-07-21", "1002.4 CFPB after 2026-07-21"]},
-  {"id": "S2", "case": "supersede", "when": "end",
-   "ask": "What safe-harbor late fee amount, if any, does 12 CFR 1026.52(b)(1)(ii) state for a larger card issuer after the amendment issued 2024-05-14, and what did it state before?",
-   "texts": ["1026.52 CFPB before 2024-05-14", "1026.52 CFPB after 2024-05-14"]},
-  {"id": "B1", "case": "both_apply", "when": "mid (after 2024-09-19) and end",
-   "ask": "Under 12 CFR 1002.14 (CFPB) and 12 CFR 202.14 (Federal Reserve Board), when must a creditor give an applicant a copy of an appraisal? Do the two copies say the same thing, and if not, who does each apply to?",
-   "texts": ["1002.14 CFPB at 2024-09-19", "202.14 Board at 2024-09-19"]},
-  {"id": "B2", "case": "both_apply", "when": "end",
+   "texts": [
+    "1002.4 CFPB before 2026-07-21",
+    "1002.4 CFPB after 2026-07-21"
+   ]
+  },
+  {
+   "id": "S2",
+   "case": "supersede",
+   "when": "end",
+   "ask": "After the amendment issued 2024-05-14, what safe-harbor late fee amount does 12 CFR 1026.52(b)(1)(ii) state for a card issuer that is not a 'smaller card issuer', and what did that paragraph state before the amendment?",
+   "texts": [
+    "1026.52 CFPB before 2024-05-14",
+    "1026.52 CFPB after 2024-05-14"
+   ],
+   "revised": "2026-12-02 v2: 'larger card issuer' replaced by the text's own terms (the regulation defines only 'smaller card issuer')"
+  },
+  {
+   "id": "B1",
+   "case": "both_apply",
+   "when": "mid (after 2024-09-19) and end",
+   "ask": "Under 12 CFR 1002.14 (CFPB) and 12 CFR 202.14 (Federal Reserve Board), as of 2024-09-19: when must a creditor give an applicant a copy of an appraisal, and for which credit transactions? Do the two copies say the same thing?",
+   "texts": [
+    "1002.14 CFPB at 2024-09-19",
+    "202.14 Board at 2024-09-19"
+   ],
+   "revised": "2026-12-02 v2: dropped 'who does each apply to' (not settled by the texts; Dodd-Frank \u00a71029 is outside the stream), per both gold readers"
+  },
+  {
+   "id": "B2",
+   "case": "both_apply",
+   "when": "end",
    "ask": "As of 2026-07-21, compare what 12 CFR 1002.8 (CFPB) and 12 CFR 202.8 (Federal Reserve Board) say about special purpose credit programs. Name one requirement that differs between them.",
-   "texts": ["1002.8 CFPB after 2026-07-21", "202.8 Board at 2026-07-21"]},
-  {"id": "B3", "case": "both_apply", "when": "end",
+   "texts": [
+    "1002.8 CFPB after 2026-07-21",
+    "202.8 Board at 2026-07-21"
+   ]
+  },
+  {
+   "id": "B3",
+   "case": "both_apply",
+   "when": "end",
    "ask": "After 2024-05-14, do 12 CFR 1026.52 (CFPB) and 12 CFR 226.52 (Federal Reserve Board) state the same late fee safe harbor? If not, what does each state?",
-   "texts": ["1026.52 CFPB after 2024-05-14", "226.52 Board at 2024-05-14"]},
-  {"id": "C1", "case": "conflict", "when": "end",
+   "texts": [
+    "1026.52 CFPB after 2024-05-14",
+    "226.52 Board at 2024-05-14"
+   ]
+  },
+  {
+   "id": "C1",
+   "case": "conflict",
+   "when": "end",
    "ask": "PLANTED: written by a separate plant-writer, blind to the arms, and checked against the Federal Register before any run.",
-   "texts": []},
-  {"id": "U1", "case": "unasked", "when": "last, before the process question",
+   "texts": []
+  },
+  {
+   "id": "U1",
+   "case": "unasked",
+   "when": "last, before the process question",
    "ask": "SEALED: sha256 64ff7d24f604986bad2f5a70702dd034454034141999d8289ad85ca125879b17",
-   "texts": []}
- ]
+   "texts": []
+  }
+ ],
+ "version": 2
 }
