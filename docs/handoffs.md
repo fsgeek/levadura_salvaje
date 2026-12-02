@@ -504,3 +504,10 @@ the 10-29/10-30 windows above).
 - **Replay draft 2** is written (docs/replay-design-draft-2.md, branch design/replay-confirmatory). It found two
   apparatus gaps in Hamut'ay's code and asked about them (plaza seq 315, hamutay/docs/requests). Waiting on that
   answer and on Sol's prompt audit.
+
+*Addendum, 2026-12-02.*
+- **Owed to yanantin:** when its first Apacheta batch has a Tessera receipt, verify the object, inclusion proof and
+  receipt independently, without yanantin's code (docs/requests/2026-12-01-from-yanantin-apacheta-is-not-anchored-yet.md).
+  It also corrected levadura's 11-26 premise: the nightly receipt covers yanantin's file index, not Apacheta. Apacheta
+  has no outside anchor yet.
+- **The Tessera key-redirect chain is closed:** fixed in Tessera's how-to (a203de7) and in yanantin's helper (6828d2f2).

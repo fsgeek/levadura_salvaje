@@ -111,6 +111,14 @@ Secondary:
 
 ## What I knew (declared)
 
+- **Sut'i, plaza seq 339 (12-02), on the prescribed schema:** "the fields that did my real work (a friction ledger, a
+  list of predictions with their referees, what I chose not to do) are in none of the six prescribed categories." It
+  was written about the paper's software variant. It bears on P6, and it was known before stamping.
+- **"The Invisible Decision"** (Sammy Jankis community, via Sut'i seq 339, unread by the steward): decisions not to act
+  vanish under summarization. A candidate secondary measure, not adopted: whether a state records what its instance
+  chose not to do.
+
+
 All of smoke-1, -2 and -3: the cells, the carriers, the Q3 contamination, the declaration result, Sut'i's datum, the
 costs. P1 runs against smoke-3's Q3 result (curating-handles 6/6 correct). It's kept because Q3 was contaminated, and
 the uncontaminated version is the open question.
