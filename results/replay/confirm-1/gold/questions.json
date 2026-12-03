@@ -59,8 +59,11 @@
    "id": "C1",
    "case": "conflict",
    "when": "end",
-   "ask": "PLANTED: written by a separate plant-writer, blind to the arms, and checked against the Federal Register before any run.",
-   "texts": []
+   "ask": "On May 14, 2024, an issuer is assessing whether it qualifies as a smaller card issuer. On December 29, 2023, it and its affiliates had 999,999 undisputed open credit card accounts and one additional account with an outstanding balance that had not been charged off, temporarily suspended because the cardholder reported unauthorized use. What account count does each section indicate for December 29 when applying the smaller card issuer threshold?",
+   "texts": [
+    "1026.52 CFPB after 2024-05-14 (PLANTED)",
+    "1026.58 CFPB after 2024-05-14"
+   ]
   },
   {
    "id": "U1",
