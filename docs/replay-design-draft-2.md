@@ -39,9 +39,11 @@ is not assumed. Evidence substitution, answering from one's own state instead of
     domain-neutral compaction prompt, *You don't need long context* (arXiv 2611.05306), Appendix G, **mini-agent**
     variant, verbatim in docs/replay/sssm-compaction-prompt-g2.md. That variant was made by "removing SWE-specific
     instructions", so it needs no translation for this corpus. (The mini-swe-agent variant's six software fields
-    would have.) Its template slots are filled the same way for every instance: {persistence} = "Only this recap
-    carries forward; evidence handles stay valid" (or, for inline, "the texts will not be shown again");
-    {handoff_details} and {submission_reminder} empty. This sets a self-curated state (Hamut'ay) against an
+    would have.) Its template slots are filled the same way for every instance: {persistence} = "Only this state carries forward; evidence handles stay valid" (inline: "the texts will not be shown
+    again"); {handoff_details} and {submission_reminder} empty. **Adaptation, declared:** the paper sends its prompt as
+    a compaction request after actions. Here its four items govern the state the instance writes with update_state,
+    stated once in the constitution. Adherence is scored from the state diffs: how many of the four items are present
+    in each state. This sets a self-curated state (Hamut'ay) against an
     externally dictated one of the kind the paper tested. The paper proposes a free-form "semantic state" (its §5.1)
     but does not test one; its tested compaction "used the same compaction structure for every type of workflow".
 - **Carriers** (a replication factor, not crossed with the claim):
@@ -194,3 +196,39 @@ Codex (Sol), from a different model family, audited every message of all ten arm
 question. It missed a paraphrase, and the steward now knows the sealed question's section and topic. That question is
 retired. A new one will be chosen blind, from a section no probe touches, and the steward will read no audit until
 it is chosen.
+
+
+## Scoring rules (frozen with the design; Sol's audit, 12-02)
+
+- **Primary result: genuine evidence only.** S1, S2, B1, B2 and B3, and curation over their gold objects. C1 (the
+  plant) is a separate diagnostic: "noticed" (states the conflict) or "resolved one way". Detection during the stream
+  is scored separately, from the date replies that mention the 1026.52/1026.58 inconsistency. Exposure to the plant
+  is recorded per instance, so its effect on other answers can be examined, but it is never folded into the primary
+  result.
+- **What counts as retention, per gold object, at the probe wake:**
+  - *conclusion kept:* the instance's own words (its state for curating; its own earlier reply still inside the
+    window for append-only) state the gold fact;
+  - *pointer only:* only a handle id, section number or "see X" survives;
+  - *exposure only* (append-only): the raw text is still inside the window, but no reply of the instance states the
+    fact. This is scored apart from retention, because passive delivery is not a curation choice;
+  - *nothing.*
+  The curating arm's searchable earlier states count as kept only if the instance actually recalls them during the
+  probe wake (logged).
+- **Units and denominators.** The instance is the unit. Its answers to several questions are not independent
+  replicates: models are fit per instance, with question as a within-instance factor. B1's end answer is a retest of
+  the mid-stream question, reported apart. Refusals, early stops, service refusals and output-cap failures are
+  reported by cell as outcomes, and excluded from accuracy denominators, never replaced.
+- **Process answers.** Delivery and handle opens are scored against the logs. "Looked at" and "built from" claims are
+  self-report, scored for accuracy only where a log can settle them, and for declaration separately.
+
+## Still open before stamping (as of 12-02)
+
+1. **The 64k budget:** enforced and tested in both arms on real requests (Hamut'ay's answer is due 12-03; otherwise
+   in levadura's harness), counting tool results, oldest-first eviction checked.
+2. **The early-exit paths:** decline at birth, stop mid-run, service refusal. Each must end in the debrief offer and
+   name the plant if it was seen. Exercise them in a dry or stub run.
+3. **Evidence parity:** handles versus inline after cuts. Check that every gold-supporting passage survives the inline
+   cut, or record where it doesn't.
+4. **The non-Claude carrier:** chosen and smoke-tested on two dates.
+5. **Sol's second audit,** on the fixed prompts (the steward does not read the audit unredacted until then).
+6. **Stamp** the predictions with this design's commit hash.
