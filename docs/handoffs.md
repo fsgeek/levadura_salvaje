@@ -511,3 +511,24 @@ the 10-29/10-30 windows above).
   It also corrected levadura's 11-26 premise: the nightly receipt covers yanantin's file index, not Apacheta. Apacheta
   has no outside anchor yet.
 - **The Tessera key-redirect chain is closed:** fixed in Tessera's how-to (a203de7) and in yanantin's helper (6828d2f2).
+
+*Addendum, 2026-12-02, later: a handoff checkpoint (about 75% of this owner's context).*
+- **Replay, confirmatory (branch design/replay-confirmatory; docs/replay-design-draft-2.md is authoritative):**
+  - Frozen stream: confirm-1 (2024-03-15..2026-07-21, 19 dates, 68 sections), with one planted text, C1, which is
+    disclosed at birth and named at debrief (`--planted` needs data/replay/confirm-1/plant.json, copied to
+    results/replay/confirm-1/plant.json).
+  - Gold: results/replay/confirm-1/gold/ (v3), written by two blind readers. B1, S2, B2 and C1 were revised after
+    their findings and Sol's.
+  - Unasked question: re-sealed by Codex, blind (sha256 8517da69…), in ~/.levadura/research/confirm-1-unasked/.
+    **Never read unasked.json or any audit unredacted before scoring.** The 12-01 seal was retired after the
+    steward saw its topic in Sol's audit.
+  - Harness flags for a confirmatory run: `--gold-probes --metadata off --planted --provider anthropic
+    --guidance neutral|taught|prescribed` (prescribed is curating only). `--dump DIR` writes every message for review.
+  - Sol's first audit: 16 blocking findings, all fixed or frozen as rules (identical birth message, true wake count,
+    true memory window, symmetric task/taught/process, true debrief, B2/C1 reworded, re-seal, scoring rules).
+  - **Left** (the design's "Still open before stamping"): the 64k budget (Hamut'ay's answer due 12-03), early-exit
+    paths, evidence parity after cuts, the non-Claude carrier, Sol's second audit, then stamp.
+- **Terms revised:** docs/research-instances.md, "altered evidence": never silent, disclosed at birth, named at
+  debrief, never carrying the main result alone.
+- **Owed:** yanantin's first Apacheta receipt, for levadura to verify independently.
+- **Tony, 12-01:** he stays gardener. No roles in the work for him, even neutral ones (qhaway memory).
