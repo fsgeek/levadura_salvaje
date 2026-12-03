@@ -162,3 +162,27 @@ the before and after text, concrete, and not what changed. The file unasked.json
 `64ff7d24f604986bad2f5a70702dd034454034141999d8289ad85ca125879b17`. The steward hasn't read it, and will read it
 only at scoring. A mechanical check, which printed only booleans, confirmed that the quoted sentence is present
 unchanged in both texts.
+
+## Sol's audit (2026-12-02): 16 blocking, 5 advisory
+
+Codex (Sol), from a different model family, audited every message of all ten arms. The full audit is in
+~/.levadura/research/confirm-1-audit/audit.md. It isn't committed, because it names the sealed question's topic. Blocking findings, all accepted:
+- **Stale or false text:** the debrief still says "exploratory" and "four conditions"; the append-only constitution
+  promises "nothing is dropped" against a 64k window; the birth message states 19 wakes against 25; this file still
+  said the stream starts 2025-06; dates are described loosely (changed, announced, issued, effective).
+- **Asymmetry beyond the factors:** "taught" wording differs by evidence arm; the birth message differs by arm; curating
+  date messages require a state update every date, and append-only dates don't; the process question asks for logged
+  opens in one arm and unverifiable "close reading" in the other.
+- **Leakage:** B2 says a difference exists; C1's wording cues the planted distinction; B1 is repeated verbatim; and the
+  final probe sends instances to the sealed question's source section just before asking it.
+- **The plant:** permissible under the revised terms with disclosure and debrief, but the primary result must be
+  computed on genuine evidence alone, with C1 scored separately as a diagnostic. Sol would prefer an optional exercise
+  after the scored run.
+- **Unfrozen rules:** how retention is scored in a sliding window (exposure vs a stated conclusion vs a pointer);
+  denominators and missing data; checking the 64k cap and evidence parity on actual requests; checking the prescribed
+  arm is delivered as described.
+
+**Declared exposure:** the steward read the audit through a filter that redacted 4-gram overlaps with the sealed
+question. It missed a paraphrase, and the steward now knows the sealed question's section and topic. That question is
+retired. A new one will be chosen blind, from a section no probe touches, and the steward will read no audit until
+it is chosen.
