@@ -467,6 +467,7 @@ def main() -> None:
                     help="anthropic: Messages API on levadura's workspace, both arms (use --model claude-haiku-4-5)")
     ap.add_argument("--arm", default="curating-handles", choices=ARMS)
     ap.add_argument("--guidance", default="legacy", choices=GUIDANCES)
+    ap.add_argument("--dump", default=None, help="write every message of this arm to DIR/ARM-GUIDANCE/ and exit")
     ap.add_argument("--gold-probes", action="store_true",
                     help="confirmatory probes from results/replay/RUN/gold/questions.json, plus the sealed unasked question")
     ap.add_argument("--planted", action="store_true",
@@ -518,6 +519,14 @@ def main() -> None:
                  ("process", process, []), ("debrief", debrief_message(a.arm), [])]
     else:
         plan += [("probe", questions, []), ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    if a.dump:
+        # Every message of this arm, to files, for a reviewer (Sol's audit). Nothing is printed.
+        out = Path(a.dump) / f"{a.arm}-{a.guidance}"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "00-constitution.txt").write_text(constitution(a.arm))
+        for n, (kind, msg, _d) in enumerate(plan, 1):
+            (out / f"{n:02d}-{kind}.txt").write_text(msg)
+        return
     if a.dry_run:
         for kind, msg, delivered in plan:
             print(f"===== {kind}: {len(msg)} chars, {len(delivered)} texts")
