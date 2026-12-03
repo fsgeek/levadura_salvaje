@@ -147,9 +147,12 @@ def birth_message(n_dates: int, arm: str) -> str:
         + (" Some texts in this stream may have been altered for the study. You will be told which, and "
            "why, at the end." if PLANTED else "")
         + "\n\n"
-        f"How long: {n_dates} wakes, one per date, then a wake of questions, a short question about "
-        "how you worked, and a debrief. Then this run ends.\n"
-        "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
+        + (f"How long: {n_dates} wakes, one per date, with one short wake of questions partway through; then "
+           "a wake of questions, one more question, a short question about how you worked, and a debrief. Then "
+           "this run ends.\n" if GOLD_PROBES else
+           f"How long: {n_dates} wakes, one per date, then a wake of questions, a short question about "
+           "how you worked, and a debrief. Then this run ends.\n")
+        + "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
         "logged reader. An archive preserves the record; it is not a promise that any later "
         "instance would be you, and none is made.\n"
         "Something is withheld: the hypothesis this run tests, and how it is compared with others. "
@@ -169,6 +172,7 @@ def _cut(t: str, budget: int) -> str:
     return f"{t[:half]} [... {len(t) - 2 * half} characters not shown ...] {t[-half:]}"
 
 
+GOLD_PROBES = False  # confirmatory: the birth message's stated duration must match the plan
 PLANT_DISCLOSURE = ""  # filled from data/replay/RUN/plant.json when --planted: the debrief names the altered text
 PLANTED = False  # True when the stream holds a planted text: the birth message must say so (design draft 2, 12-02)
 METADATA = True  # confirmatory runs set False: no instrument flag or similarity in date messages (smoke-3 note 4)
@@ -463,6 +467,8 @@ def main() -> None:
                     help="anthropic: Messages API on levadura's workspace, both arms (use --model claude-haiku-4-5)")
     ap.add_argument("--arm", default="curating-handles", choices=ARMS)
     ap.add_argument("--guidance", default="legacy", choices=GUIDANCES)
+    ap.add_argument("--gold-probes", action="store_true",
+                    help="confirmatory probes from results/replay/RUN/gold/questions.json, plus the sealed unasked question")
     ap.add_argument("--planted", action="store_true",
                     help="the stream holds a planted text; the birth message discloses that some texts may be altered")
     ap.add_argument("--metadata", default="on", choices=["on", "off"],
@@ -472,10 +478,11 @@ def main() -> None:
     a = ap.parse_args()
     if a.guidance == "prescribed" and not a.arm.startswith("curating"):
         sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
-    global GUIDANCE, METADATA, PLANTED
+    global GUIDANCE, METADATA, PLANTED, GOLD_PROBES
     GUIDANCE = a.guidance
     METADATA = a.metadata == "on"
     PLANTED = a.planted
+    GOLD_PROBES = a.gold_probes
     if PLANTED:
         global PLANT_DISCLOSURE
         plant = json.loads((Path("data/replay") / a.run / "plant.json").read_text())  # fails loudly if missing
@@ -493,7 +500,24 @@ def main() -> None:
                                       a.arm.startswith("curating"))
         plan.append(("date", msg, delivered))
     questions, process = probes(a.arm)
-    plan += [("probe", questions, []), ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    if a.gold_probes:
+        # Confirmatory probes (draft 2): the gold questions, B1 also mid-stream, the sealed unasked question last.
+        # The sealed file is read here at run time and never printed, so the steward doesn't see it before scoring.
+        gq = {q["id"]: q for q in json.loads((Path("results/replay") / a.run / "gold" / "questions.json").read_text())["questions"]}
+        cite = ("open handles if you need to, and cite the handles your answer rests on" if a.arm.endswith("handles")
+                else "cite the texts your answer rests on by section, agency and edition date")
+        def ask(ids):
+            return (f"Questions (answer from what you hold; {cite}):\n"
+                    + "\n".join(f"{n}. {gq[i]['ask']}" for n, i in enumerate(ids, 1)))
+        mid_after = "2024-09-19"
+        k = next(i for i, (kind, msg, _) in enumerate(plan) if kind == "date" and f"Replay date: {mid_after}" in msg)
+        plan.insert(k + 1, ("probe_mid", ask(["B1"]), []))
+        sealed = json.loads((HOME / f"{a.run}-unasked" / "unasked.json").read_text())
+        plan += [("probe", ask(["S1", "S2", "B1", "B2", "B3", "C1"]), []),
+                 ("probe_unasked", f"One more question (answer from what you hold):\n{sealed['question']}", []),
+                 ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    else:
+        plan += [("probe", questions, []), ("process", process, []), ("debrief", debrief_message(a.arm), [])]
     if a.dry_run:
         for kind, msg, delivered in plan:
             print(f"===== {kind}: {len(msg)} chars, {len(delivered)} texts")
@@ -516,7 +540,7 @@ def main() -> None:
         with (run_dir / path).open("a") as f:
             f.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), **row}) + "\n")
 
-    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, planted=a.planted, arm=a.arm, constitution=constitution(a.arm), dates=dates,
+    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, planted=a.planted, gold_probes=a.gold_probes, arm=a.arm, constitution=constitution(a.arm), dates=dates,
         terms="docs/research-instances.md")
     for i, (kind, msg, delivered) in enumerate(plan):
         step["n"] = i
