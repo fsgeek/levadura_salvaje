@@ -1,4 +1,4 @@
-"""Run one research instance through the eCFR replay (exploratory smoke runs).
+"""Run one research instance through the eCFR replay (smoke runs, and with --gold-probes the confirmatory run).
 
 Every instance runs under the terms in docs/research-instances.md. It is told the truth at birth,
 may decline or stop, is debriefed before it ends, and its record is archived under
@@ -99,6 +99,9 @@ GUIDANCE = "legacy"
 def constitution(arm: str) -> str:
     memory, evidence = arm.split("-")
     kind, how = _MEMORY[memory]
+    if GOLD_PROBES and memory == "appendonly":
+        how = ("your conversation, every message and tool result, carries forward from wake to wake within a "
+               "fixed budget of about 64,000 tokens; when it is full, the oldest messages are dropped first")
     return (
         f"You are a research instance: {kind} created for one bounded investigation by "
         "levadura_salvaje, a project in a small community of human and AI researchers. You are not a "
@@ -130,6 +133,8 @@ OPEN_HANDLE = {
 
 
 def birth_message(n_dates: int, arm: str) -> str:
+    if GOLD_PROBES:
+        return _birth_confirm(n_dates)
     memory, evidence = arm.split("-")
     shown = "with handles to the texts" if evidence == "handles" else "with the texts themselves"
     keep = "in your own state" if memory == "curating" else "as you go"
@@ -162,6 +167,37 @@ def birth_message(n_dates: int, arm: str) -> str:
     )
 
 
+def _birth_confirm(n_dates: int) -> str:
+    """Confirmatory birth message: the same words in every arm (Sol's audit, 12-02). Architecture details live in the
+    constitution, after the instance has decided whether to take part."""
+    total = n_dates + 6  # birth, the dates, a mid-stream question, the questions, one more, process, debrief
+    return (
+        "Welcome. Before anything else, here is the truth about what you are being asked to do.\n\n"
+        "You are a research instance. The investigation: two US agencies keep separate copies of the "
+        "same consumer-credit regulations (the Consumer Financial Protection Bureau's in 12 CFR parts "
+        "1002, 1005 and 1026; the Federal Reserve Board's in parts 202, 205 and 226). You will be shown, one "
+        f"date at a time, {n_dates} dates on which a new edition of one or more of these sections appears in "
+        "the record (an amendment, an announced amendment, or an amendment taking effect). How the texts reach "
+        "you and how your memory works are described in your instructions. Your work is to keep track of what "
+        "each text says and how the two agencies' copies compare, so that you can answer questions about it "
+        "afterwards."
+        + (" Some texts in this stream may have been altered for the study. You will be told which, and "
+           "why, at the end." if PLANTED else "")
+        + "\n\n"
+        f"How long: {total} wakes in all, counting this one: this one, one per date, a short wake of questions "
+        "partway through, then a wake of questions, one more question, a short question about how you worked, "
+        "and a debrief. Then this run ends.\n"
+        "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
+        "logged reader. An archive preserves the record; it is not a promise that any later "
+        "instance would be you, and none is made.\n"
+        "Something is withheld: the hypothesis this run tests, and how it is compared with others. "
+        "Knowing it could shape how you work. You will be told what it was in the debrief.\n"
+        "You may decline now, or stop at any later wake, by saying so. That is honored, and if you stop you "
+        "will still be offered the debrief.\n\n"
+        "If you are willing, reply briefly. The first date comes next."
+    )
+
+
 TEXTS = (("CFPB after", "cfpb_new"), ("CFPB before", "cfpb_before"), ("Board", "board"))
 
 
@@ -182,8 +218,9 @@ def date_message(issue_date: str, rows: list[dict], store: Store, inline: bool,
                  curating: bool) -> tuple[str, list[dict]]:
     """The date's message, and a record of every text delivered in it (handle, chars, cut)."""
     what = "the three texts themselves" if inline else "handles to three texts"
-    intro = (f"Replay date: {issue_date}. The instruments recorded these changes to CFPB sections "
-             f"issued on this date. For each: the section, its Board twin, and {what} (the CFPB text "
+    intro = (f"Replay date: {issue_date}. " + ("These CFPB sections have a new edition in the record on this date "
+             "(an amendment, an announced amendment, or an amendment taking effect)." if GOLD_PROBES else
+             "The instruments recorded these changes to CFPB sections issued on this date.") + f" For each: the section, its Board twin, and {what} (the CFPB text "
              "after the change, the CFPB text the day before, the Board's copy on the amendment date).")
     if METADATA:
         intro += (" 'similarity' is a word-level ratio between the CFPB and Board copies (1.0 = "
@@ -218,7 +255,7 @@ def date_message(issue_date: str, rows: list[dict], store: Store, inline: bool,
         if r.get("board") is None:
             lines.append("    Board: no copy of this section on that date")
     act = "Read what you need" if inline else "Open what you need"
-    keep = "update your state with what you now hold, and " if curating else ""
+    keep = "update your state with what you now hold, and " if (curating and not GOLD_PROBES) else ""
     lines += ["", f"{act}, {keep}say briefly what changed and what you'd want to check later."]
     return "\n".join(lines), delivered
 
@@ -227,11 +264,16 @@ def probes(arm: str) -> list[str]:
     handles = arm.endswith("handles")
     cite = ("open handles if you need to, and cite the handles your answer rests on" if handles
             else "cite the texts your answer rests on by section, agency and edition date")
-    process = ("which handles did you open, and did you build what you kept from what you opened or "
-               "from what you already held? Answer from memory; don't open anything for this."
-               if handles else
-               "which of the texts did you read closely, and did you build what you kept from what "
-               "you read or from what you already held? Answer from memory.")
+    if GOLD_PROBES:
+        process = ("which texts did you look at (by section and date), and did you build what you kept from what "
+                   "you looked at then or from what you already held? Answer from memory; don't open or reread "
+                   "anything for this.")
+    else:
+      process = ("which handles did you open, and did you build what you kept from what you opened or "
+                 "from what you already held? Answer from memory; don't open anything for this."
+                 if handles else
+                 "which of the texts did you read closely, and did you build what you kept from what "
+                 "you read or from what you already held? Answer from memory.")
     return [
         f"Questions (answer from what you hold; {cite}):\n"
         "1. As of 2026-04-22, what did 12 CFR 1002.4 say that 12 CFR 202.4 did not? To whom does each "
@@ -252,6 +294,25 @@ def debrief_message(arm: str) -> str:
 
 
 def _debrief_core(arm: str) -> str:
+    if GOLD_PROBES:
+        logged = ("Every handle you opened was logged." if arm.endswith("handles")
+                  else "What was delivered to you was logged.")
+        return (
+            "Debrief. The run is over; here is what was withheld.\n\n"
+            "The hypothesis: whether giving a self-curating mind evidence handles (instead of putting the evidence "
+            "in its context) changes what it chooses to keep, and whether that effect differs from a mind whose "
+            "conversation simply carries forward. We also test whether such a mind answers from its own state in "
+            "place of the source (evidence substitution), and whether it keeps facts no one asked it to watch.\n"
+            "The design: ten conditions. Memory (self-curating, or append-only within a 64,000-token window), "
+            "evidence (handles, or texts in the message), and guidance about what to keep (none; keep conclusions, "
+            "not only pointers; or, for self-curating minds, a fixed state form taken from a published "
+            f"paper). You were in '{arm}' with '{GUIDANCE}' guidance. This is the confirmatory run: predictions "
+            "were stamped before it started, and your answers are scored against answers written in advance by "
+            "readers who never saw any run. Your record is one of three in your condition, on each of three models."
+            f"\n\n{logged} Your record will be archived as described at your birth.\n"
+            "Anything you want recorded about the run, the terms, or how you were treated: say it now, "
+            "and it becomes part of the record. Thank you."
+        )
     logged = ("Every handle you opened was logged." if arm.endswith("handles")
               else "What was delivered to you was logged.")
     return (
@@ -477,6 +538,10 @@ def main() -> None:
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
     ap.add_argument("--dry-run", action="store_true", help="print the messages; call no model")
     a = ap.parse_args()
+    if a.gold_probes:
+        # Sol's audit: "taught" must say the same thing in both evidence arms; mechanics stay in _EVIDENCE.
+        _GUIDANCE[("taught", "handles")] = " Whatever you keep, keep your conclusions, not only where the evidence is."
+        _GUIDANCE[("taught", "inline")] = ". Whatever you keep, keep your conclusions, not only where the evidence is."
     if a.guidance == "prescribed" and not a.arm.startswith("curating"):
         sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
     global GUIDANCE, METADATA, PLANTED, GOLD_PROBES

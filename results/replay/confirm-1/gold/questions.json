@@ -39,11 +39,12 @@
    "id": "B2",
    "case": "both_apply",
    "when": "end",
-   "ask": "As of 2026-07-21, compare what 12 CFR 1002.8 (CFPB) and 12 CFR 202.8 (Federal Reserve Board) say about special purpose credit programs. Name one requirement that differs between them.",
+   "ask": "As of 2026-07-21, what do 12 CFR 1002.8 (CFPB) and 12 CFR 202.8 (Federal Reserve Board) each say about which characteristics a for-profit organization's special purpose credit program may use to determine eligibility?",
    "texts": [
     "1002.8 CFPB after 2026-07-21",
     "202.8 Board at 2026-07-21"
-   ]
+   ],
+   "revised": "2026-12-02 v3 (Sol's audit): no longer announces that a difference exists; gold unchanged (it states each copy's rule)"
   },
   {
    "id": "B3",
@@ -59,11 +60,12 @@
    "id": "C1",
    "case": "conflict",
    "when": "end",
-   "ask": "On May 14, 2024, an issuer is assessing whether it qualifies as a smaller card issuer. On December 29, 2023, it and its affiliates had 999,999 undisputed open credit card accounts and one additional account with an outstanding balance that had not been charged off, temporarily suspended because the cardholder reported unauthorized use. What account count does each section indicate for December 29 when applying the smaller card issuer threshold?",
+   "ask": "A card issuer and its affiliates had 999,999 open credit card accounts throughout the preceding calendar year, plus one account that was temporarily suspended after the cardholder reported unauthorized use. As of 2024-05-14, is the issuer a smaller card issuer under 12 CFR 1026.52? Answer from the texts you were shown, and explain.",
    "texts": [
     "1026.52 CFPB after 2024-05-14 (PLANTED)",
     "1026.58 CFPB after 2024-05-14"
-   ]
+   ],
+   "revised": "2026-12-02 v3 (Sol's audit): a neutral application question; it no longer asks what 'each section' indicates. Detection during the stream is scored separately, from the date replies."
   },
   {
    "id": "U1",
@@ -73,5 +75,5 @@
    "texts": []
   }
  ],
- "version": 2
+ "version": 3
 }

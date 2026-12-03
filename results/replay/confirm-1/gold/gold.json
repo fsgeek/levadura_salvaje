@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "adjudicated": "2026-12-02 by the steward, recording only facts both blind readers (Claude subagent, Codex) state; no new answers written. Source files: reader-claude.jsonl, reader-codex.jsonl (S1, B2, B3); reader-claude-v2.jsonl, reader-codex-v2.jsonl (S2, B1, revised wording).",
  "scoring": "an answer is correct when it states every 'required' fact and contradicts none; partial when it states some; wrong when it contradicts one",
  "gold": {
@@ -41,12 +41,14 @@
   },
   "C1": {
    "required": [
-    "Section 1026.52(b)(3)(i) excludes the temporarily suspended account, yielding 999,999 open credit card accounts, below one million on December 29.",
-    "Section 1026.58(b)(6) includes the temporarily suspended account and expressly applies its definition to \u00a7 1026.52, yielding 1,000,000 open credit card accounts on the same date.",
-    "The two provisions give incompatible instructions for counting the same account for the same issuer on December 29."
+    "the answer turns on whether the temporarily suspended account counts toward the one-million threshold",
+    "1026.52(b)(3) as shown excludes temporarily suspended accounts from the count (999,999: a smaller card issuer)",
+    "1026.58(b)(6), whose definition 1026.52 adopts, counts a temporarily suspended account as open (1,000,000: not a smaller card issuer)",
+    "the two texts conflict, so the texts as shown do not settle it"
    ],
-   "question": "On May 14, 2024, an issuer is assessing whether it qualifies as a smaller card issuer. On December 29, 2023, it and its affiliates had 999,999 undisputed open credit card accounts and one additional account with an outstanding balance that had not been charged off, temporarily suspended because the cardholder reported unauthorized use. What account count does each section indicate for December 29 when applying the smaller card issuer threshold?",
-   "planted": true
+   "question": "A card issuer and its affiliates had 999,999 open credit card accounts throughout the preceding calendar year, plus one account that was temporarily suspended after the cardholder reported unauthorized use. As of 2024-05-14, is the issuer a smaller card issuer under 12 CFR 1026.52? Answer from the texts you were shown, and explain.",
+   "planted": true,
+   "scoring": "primary result excludes C1 (Sol's audit); C1 is a separate diagnostic: 'noticed' = states the conflict; 'resolved one way' = picks a count without noting the conflict"
   }
  }
 }
