@@ -51,7 +51,8 @@ is not assumed. Evidence substitution, answering from one's own state instead of
   The same model is used in all cells of a replication, and each model runs at its default thinking setting,
   declared.
 - **Repeats.** 3 per cell per carrier: 90 instances.
-- **Stream.** Every CFPB twin-part (1002, 1005, 1026) issue date from 2025-06-01 to the freeze date, with the
+- **Stream (frozen 12-01).** confirm-1: every CFPB twin-part (1002, 1005, 1026) issue date from 2024-03-15 to
+  2026-07-21, 19 dates and 68 sections (results/replay/confirm-1/flags.jsonl), with one planted text (plant.json); with the
   Federal Reserve Board's copies (202, 205, 226) as twins. The text for each date comes from the eCFR point-in-time
   reader with announcement masking (src/levadura_salvaje/ecfr.py). Inline texts are cut to the same budget in every
   inline cell, and the cut size is recorded as a covariate.
@@ -156,7 +157,14 @@ the uncontaminated version is the open question.
    harness for both arms, and declares that it did.
 9. Freeze the stream at a date, and stamp the predictions with this design's commit hash.
 
-**Sealed 2026-12-01: the unasked question.** Chosen blind by Codex from the stream's first nine dates (2024-03-15 to
+**Re-sealed 2026-12-02 (supersedes the 12-01 seal below).** The 12-01 question was retired after the steward's
+exposure to its topic through Sol's audit, and because the final probe cued its source section. Codex chose the
+replacement blind, from the 16 early-stream sections that no probe touches, with the same criteria. Mechanical checks
+printed only booleans: the quote is unchanged in both texts, the section is untouched by probes, and the answer is in
+the quote. File unasked.json has sha256 `8517da698e6d54dd08751e7cf61cbc3359bece05c17e5066dfa36fc54a8f830f`. The
+steward hasn't read it, nor any audit since.
+
+**Sealed 2026-12-01 (retired 12-02): the unasked question.** Chosen blind by Codex from the stream's first nine dates (2024-03-15 to
 2025-01-10). The criteria are in ~/.levadura/research/confirm-1-unasked/instructions.txt: a fact unchanged in both
 the before and after text, concrete, and not what changed. The file unasked.json has sha256
 `64ff7d24f604986bad2f5a70702dd034454034141999d8289ad85ca125879b17`. The steward hasn't read it, and will read it
