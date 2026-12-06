@@ -16,3 +16,6 @@ P6. At least one of the two Tessera promises flagged in "What I knew" (an answer
 
 What I knew: the sizing survey's ten quoted claims (design, "What I knew"); the letters' sizes and file count; no
 letter has been read in full for this study.
+
+*Correction, 2026-12-06T15:59:08Z:* "about 16:05Z" above was typed from memory. The readers started just after the freeze
+(15:58:19Z); this file was committed at 15:58:58Z (818a41c) with results/promises/rung1/gold/ still empty.
