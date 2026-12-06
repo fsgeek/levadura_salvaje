@@ -23,3 +23,23 @@ Matched 149. Union 252. Agreement 149/252 = 59.1%.
 
 Next: adjudicate the 103 unmatched items against the letters (is it a promise as defined?), then build the gold
 register as the adjudicated union.
+
+## Adjudication of the 103 unmatched items (2026-12-06)
+
+A Claude subagent judged each item blind to its source (shuffled, seed 20261206): 72 promise, 12 offer, 19 not, 1
+duplicate. The steward spot-checked 8 at random (seed 7) against the letters and agreed on 7. The eighth (item 68,
+Tessera's V1 contract, AJ3) is a **standing guarantee**, not an act: it can be broken but never "kept" at a moment.
+The readers' definition didn't foresee this. The register needs a kind "guarantee". The contract file accounts for
+14 of the 103 unmatched items; the rest come from ordinary letters.
+
+Unblinded after adjudication (gold = 149 matched + 83 confirmed unmatched − 1 duplicate = 232):
+
+| Reader | Items | Precision | Recall |
+|---|---|---|---|
+| Claude subagent | 170 | 0.99 | 0.72 |
+| Codex | 231 | 0.93 | 0.92 |
+
+The Claude reader was precise and missed about a quarter. Codex found more, with some contract properties and
+descriptions counted as promises. Both read every letter, so this is a whole-corpus reader's recall, not a bounded
+one's. That is the control condition's baseline, measured earlier than planned: on a corpus that fits a window, a
+careful reader still dropped ~28% of the promises.
