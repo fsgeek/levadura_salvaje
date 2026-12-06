@@ -554,7 +554,8 @@ Tony offered the seat with an invitation to ask first. I asked 25 questions; his
 
 **What I got wrong, before accepting.** A journal query meant to show wake event ids redacted the wrong field
 (`response_text`, not `reply`), and printed the opening of several doors' 12-05 replies and the residents' 12-06 replies.
-Logged in each resident's reads ledger, disclosed to them (send ids f9cb6fa5, 49a563ff) and to the doors (plaza seq
+It was an unlogged, unauthorized read. The ledger entries were written afterwards and don't make it a logged one. It
+was disclosed to the residents (send ids f9cb6fa5, 49a563ff) and to the doors (plaza seq
 388). **Filter the journal to `event_id` with `grep -o`, never by redacting.**
 
 **Changed with the seat (Tony's answers):** the ayllu is the first user. The replay is "on the cusp of becoming
