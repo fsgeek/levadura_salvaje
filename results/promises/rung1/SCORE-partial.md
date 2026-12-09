@@ -43,3 +43,20 @@ The Claude reader was precise and missed about a quarter. Codex found more, with
 descriptions counted as promises. Both read every letter, so this is a whole-corpus reader's recall, not a bounded
 one's. That is the control condition's baseline, measured earlier than planned: on a corpus that fits a window, a
 careful reader still dropped ~28% of the promises.
+
+## Gold kinds (2026-12-09; Codex, which had not seen the investigator's register)
+
+gold/kinds-codex.jsonl, sha256 db877cc41ff59609c373ef87d27938dd2f7d0e5f3dc4a849f1ef282d8d476cff. Its 232 lines
+cover gids 0–231, one each; Codex didn't write the closing `done` line. Prompt: gold/reclassify-prompt.md.
+
+| kind | n |
+|---|---|
+| promise | 75 |
+| conditional | 55 |
+| guarantee | 42 |
+| offer | 36 |
+| negative | 18 |
+| not | 6 |
+
+Only 8 promises or conditionals carry a normalized deadline, and 4 of those are before the freeze. As Sut'i predicted
+(plaza 392), "overdue" is rare. Most of the ayllu's commitments wait on a trigger or stand indefinitely.
