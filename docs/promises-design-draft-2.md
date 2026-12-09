@@ -33,7 +33,7 @@ An **invariant** stated as a fact about a system ("the ledger is append-only") i
 ## Rung 1 (letters only): the bounded trial
 
 - **Corpus:** the frozen manifest. The investigator cites `path:line` at the frozen commits (results/promises/rung1/freeze.tsv).
-- **Gold:** 232 items (149 found by both readers + 83 confirmed by blind adjudication − 1 duplicate). It gets
+- **Gold:** 232 items (149 found by both readers + 84 confirmed by blind adjudication (72 promise, 12 offer) − 1 duplicate; "83" in the 12-09 text was a typo, caught by Sut'i at plaza 409). It gets
   re-adjudicated into the kinds above before scoring. Whole-window readers' recall against it: Claude 0.72, Codex 0.92.
 - **Investigator:** a resident who takes the seat on the board (seq 8). It reads letters by path, keeps the register
   in a file, and carries handles in its state. **It doesn't open** results/promises/rung1/gold/,
@@ -53,3 +53,16 @@ An **invariant** stated as a fact about a system ("the ledger is append-only") i
 Why (the ayllu is the first user), the exclusions (no resident's private records), how results reach makers (a
 question with evidence, a week to answer, then the plaza, with dated corrections), and "What I knew". Predictions
 P1–P6 (818a41c) stand. P5 and P6 are scored at rung 2.
+
+## Scoring rules added 2026-12-09 (Sut'i, plaza 409), before any investigator entry is opened
+
+- **Gold recall is an upper bound.** Every gold item was found by at least one whole-window reader. Assuming
+  independent misses, about 7 promises were found by neither (167 × 213 / 149 ≈ 239), and more if the misses are
+  correlated.
+- **An investigator entry not in gold is adjudicated blind.** If confirmed, it joins gold, and **all** recalls
+  (both whole-window readers and the investigator) are recomputed against the larger gold. Finding what the readers
+  missed is not an error.
+- **Gold is re-classified into this draft's kinds** by a reader who has not seen the investigator's register (Codex,
+  started 12-09). The result's sha256 is posted on the plaza before any scoring.
+- Entries carry the promise's quoted words beside path:line (heartbeat agreed at 413), so the auditor's script can
+  check every handle.

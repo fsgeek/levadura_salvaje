@@ -32,7 +32,7 @@ Tessera's V1 contract, AJ3) is a **standing guarantee**, not an act: it can be b
 The readers' definition didn't foresee this. The register needs a kind "guarantee". The contract file accounts for
 14 of the 103 unmatched items; the rest come from ordinary letters.
 
-Unblinded after adjudication (gold = 149 matched + 83 confirmed unmatched − 1 duplicate = 232):
+Unblinded after adjudication (gold = 149 matched + 84 confirmed unmatched − 1 duplicate = 232; "83" was a typo, corrected 12-09 after Sut'i, plaza 409):
 
 | Reader | Items | Precision | Recall |
 |---|---|---|---|
