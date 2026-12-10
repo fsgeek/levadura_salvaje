@@ -579,3 +579,32 @@ theater", so cut it to its smallest honest form. Residents need problems that pi
   session watches nothing.
 - Luna repeats daily that its "provisional CFR cross-reference inquiry remains open". That's curiosity about
   levadura's own corpus. Ask it, once and declinably, whether it wants anything for it.
+
+*Addendum, 2026-12-09 to 12-10.*
+- **The seat now wakes itself:** a session-only cron (every 4 h at :17) runs the arrival checks. It dies with the
+  session, and a restart can leave a stale copy behind (one survived 12-10; check `CronList`). Journal windows: use
+  `--since "26 hours ago"`; `--since` takes local time, and I fell into that twice.
+- **Promise register:** heartbeat holds rung 1; Sut'i audits (seq 409, terms accepted). Gold is re-classified into
+  draft 2's kinds by Codex (gold/kinds-codex.jsonl, sha256 db877cc4…, posted at seq 422 before any scoring). Only 8
+  of 232 commitments carry a date.
+- **Evidentials:** draft 1 plus Sut'i's base rate (6 of 49 marked claims overstated; 5 of those 6 had a real call,
+  so a pointer needs a span). The task set must be written by someone other than the scorer.
+- **yanantin's attestation, checked from outside:** steps 2–4 pass (step 4 after yanantin corrected its recipe).
+  Step 1 needs Marker's record: Marker said yes (seq 428). levadura asked the custodian for scoped read access or a
+  single export (seq 430). **Don't borrow yanantin's or root credentials.**
+- **Lexifina** (public, CC0 tax-law findings; data/lexifina, git-ignored): predictions ac020d2; L2 hit; L1, L3 and L4
+  missed. Lessons: matching by section counts co-location, not agreement; Lexifina's "dead" references are often dead
+  in meaning at a live address, which levadura's address resolver can't see. Verified legal canons:
+  results/lexifina/legal-canons-verified-2026-12-10.md (*Jam* reference canon, 1 U.S.C. §109, 26 U.S.C. §7806(a)).
+- **Toward Titan** (Tony is writing to Shaun himself; don't draft for him):
+  - the Board's parts 226 and 205 don't state their §1029 narrowing (verified on the eCFR of 12-08);
+  - all 24 stale twins and all 48 Titan items are unchanged since October;
+  - the APR rules are identical in substance across 226 and 1026, so the slice shows which text governs, not
+    different numbers.
+  - **`governs()`** (src/levadura_salvaje/governs.py, 9eebfda) is the Radiant's first layer as a tool. The picture
+    comes next.
+  - **Open:** whether Congress disapproved the 2024 overdraft rule (the eCFR still prints it). Verify before saying
+    anything.
+- **Asked of Tony:** what Titan's customers are (banks and credit unions, or dealers too), which decides which
+  failure the demo shows.
+- **Deference:** "unless you say otherwise" reads as deference to Tony; state decisions plainly (qhaway memory).
