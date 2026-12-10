@@ -1,0 +1,55 @@
+"""governs(): which copy of Regulation Z, E or B governs a section, for whom, as of when."""
+
+import pytest
+
+from levadura_salvaje.governs import governs, NotModeled
+
+
+def test_bank_gets_the_cfpb_copy_even_when_asked_by_the_board_number():
+    r = governs("12 CFR 226.3", institution="bank", as_of="2026-12-08")
+    assert r["governing"] == "12 CFR 1026.3"
+    assert r["other_copy"] == "12 CFR 226.3"
+    assert r["copies_differ"] is True  # one of the 24 stale twins
+    assert r["asked_for_non_governing_copy"] is True
+
+
+def test_dealer_gets_the_board_copy_and_is_told_it_differs():
+    r = governs("1026.3", institution="motor_vehicle_dealer_1029", as_of="2026-12-08")
+    assert r["governing"] == "12 CFR 226.3"
+    assert r["copies_differ"] is True
+    assert r["asked_for_non_governing_copy"] is True
+
+
+def test_identical_twin_reports_no_difference():
+    r = governs("1002.2", institution="credit_union", as_of="2026-12-08")
+    assert r["governing"] == "12 CFR 1002.2"
+    assert r["copies_differ"] is False
+    assert r["asked_for_non_governing_copy"] is False
+
+
+def test_every_answer_carries_its_sources_and_data_date():
+    r = governs("205.10", institution="bank", as_of="2026-12-08")
+    assert r["governing"] == "12 CFR 1005.10"
+    assert r["data_as_of"] == "2026-12-08"
+    assert r["coverage_source"].startswith("https://www.ecfr.gov/")
+
+
+def test_dates_before_the_cfpb_copies_are_not_modeled():
+    with pytest.raises(NotModeled):
+        governs("226.3", institution="bank", as_of="2010-01-01")
+
+
+def test_unknown_institution_is_refused_not_guessed():
+    with pytest.raises(ValueError):
+        governs("226.3", institution="pawnshop", as_of="2026-12-08")
+
+
+def test_section_outside_the_three_regulations_is_refused():
+    with pytest.raises(ValueError):
+        governs("12 CFR 217.10", institution="bank", as_of="2026-12-08")
+
+
+def test_the_readers_blind_labels_are_decoded_not_passed_through_bare():
+    # The audit randomized which copy was "A". A note quoted without its key can name the wrong agency.
+    r = governs("226.3", institution="bank", as_of="2026-12-08")
+    assert r["difference_labels"] == {"A": "12 CFR 1026.3 (CFPB)", "B": "12 CFR 226.3 (Board)"}
