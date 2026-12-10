@@ -1,0 +1,610 @@
+(7) Symbols. The symbols used to express the terms of a trans-
+
+action in the equation set forth in paragraph (b)(8) of this section are
+defined as follows:
+
+ 
+
+A = The amount of the kth advante.
+
+k
+
+q = The number of full unit-periods from the beginning of
+k the term of the transaction to the kth advance.
+
+e = The fraction of a unit-period in the time interval
+
+k from the beginning of the term of the transaction
+to the kth advance.
+
+m = The number of advances.
+P = The amount of the jth payment.
+
+J
+
+t = The number of full unit-periods from the beginning
+
+3 of the term of the transaction to the jth payment.
+f = The fraction of a unit-period in the time interval
+
+j from the beginning of the term of the transaction
+
+to the jth payment.
+
+n = The number of payments.
+i = The percentage rate of finance charge per unit~period,
+
+expressed as a decimal equivalent.
+
+Symbols used in the examples shown in this appendix are defined as follows:
+
+a = The present value of 1 per unit-period for x unit-
+x! periods, first payment due immediately.
+
+= 1 + 1 + 1 +. 0 © eo ew eo ew wo ow + 1
+(1+1) 2 x-1
+(1+1) (1+1)
+
+ 
+
+ 
+
+w ™ The number of unit-peritods per year.
+
+I = wi x 100 = The nominal annual percentage rate.
+(8) General equation. The following equation sets forth the
+relationship among the terms of a transaction:
+
+ 
+
+ 
+
+A A A
+1 + 2 +... eo + m =
+q q q
+(l+te i)(1+i) 1 (lte 1)Cl1+i) 2 (1l+e 1)C1+i) m
+1 2 m
+P P P
+1 + 2 +... oe + n
+t t gt
+C1+f i)C1+i) 1 (1+£ i)Citi) 2 (1+£ i)(1+i) n
+1 2 n
+
+(9) Solution of general equation by iteration process. (i) The
+
+general equation in paragraph (b)(8) of this section, when applied to a
+simple transaction in which a loan of $1000 is repaid by 36 monthly payments
+
+of $33.61 each, takes the spectal forum:
+
+33.61 a
+A= 36|
+(1+1)
+Step 1: Let I = estimated annual percentage rate = 12.50 %
+1
+Evaluate expression for A, letting i = I /(100w) = -010416667
+1
+Result (referred to as A')= 1004.674391
+Step 2: Let I =I + .1 = 12.60 Z
+2 1
+Evaluate expression for A, letting i = I /(100w) = -010500000
+2
+Result (referred to as A'') = 1003.235366
+
+Step 3: Interpolate for I (annual percentage rate):
+
+I=I + .1/(A - a |
+
+1 (A''=-A')
+= 12.50 + .1)}(1000.000000 - 1004674591)]- 12.82483042 %
+(1003.235366 - 1004.674391)
+Step 4: First iteration, let I = 12.82483042 % and repeat
+Steps 1, 2, and 3 obtaining a new I = 12.82557859 %
+Second iteration, let I = 12.82557859 Z% and repeat
+Steps 1, 2, and 3 obtaining anew l = 12.82557529 %
+
+In this case, no further iterations are required to obtain the annual
+percentage rate correat to two decimal places, 12.83%.
+(ii) When the iteration approach is used, it is expected that
+calculators or computers will be programmed to carry all available decimals
+throughout the calculation and that enough iterations will be performed to
+make virtually certain that the annual percentage rate obtained, when rounded
+to 2 decimals, is correct. Annual percentage rates in the examples below
+
+were obtained by using a 10 digit programmable calculator and the iteration
+procedure described above.
+
+(ce) Examples for the actuarial method. (1) Single advance trans~
+action, with or without an odd first period, and ptherwise regular. The
+
+general equation in paragraph (b)(8) “of this section can be put in the
+following special form for this type of transaction:
+
+ 
+
+ 
+
+A = 1 P
+t nl
+
+(1+f1)C1+1)
+
+ 
+
+Example (i): Monthly payments (regular first period)
+
+Amount advanced (A) = $5000. Payment (P) = $230.
+Number of payments (n) = 24,
+
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+Advance, 1-10-78. First payment, 2-10-78.
+From 1-10-78 through 2-10-78 = 1 unit-pertod. (t = 1; f= 0)
+
+Annual percentage rate (1) = wi = .0969 = 9.69 %
+Example (ii): Monthly payments (long first period)
+
+Amount advanced (A) = $6000. Payment (P) = $200.
+Number of payments (n) = 36.
+
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+Advance, 2-10-78. First payment, 4-1-78.
+
+From 3-1-78 through 4-1-78 = 1 unit—period. (t = 1)
+From 2-10-78 through 3-1-78 = 19 days. (f = 19/30)
+Annual percentage rate (1) = wi = .1182 = 11.822
+
+Example (iii): Semimonthly payments (short first period)
+
+Amount advanced (A) = $5000. Payment (P) = $219.17.
+Number of payments (n) =
+
+Unit-period = 1/2 month. Unit-periods per year (w) = 24.
+Advance, 2-23-78. First payment, 3-1-78. Payments made
+on lst and 16th of each month.
+
+From 2-23-78 through 3-1-78 = 6 days. (t = 0; f£ = 6/15)
+Annual percentage rate (1) = wi = .1034 = 10.34 %
+
+Example (iv): Quarterly payments (long first period)
+
+Amount advanced (A) 2 $10,000. Payment (P) = $385.
+Number of payments (n) = 40.
+
+Unit-period = 3 months. Unit-periods per year (w) = 4.
+Advance, 5-23-78. First payment, 10-1-78.
+
+From 7-1-78 through 10-1-78 = 1 unit-period. (t = 1)
+From 6-1-78 through 7-1-78 = 1 month = 30 days. From
+5-23-78 through 6-1-78 = 9 days. (f = 39/90)
+
+Annual percentage rate (1) = wi.= .0897 = 8.97 %
+Example (v): Weekly payments (long first period)
+
+Amount advanced (A) = $500. Payment (P) = $17.60.
+Number of payments (n) = 30.
+
+Unit-period = 1 week. Unit-periods per year (w) = 52.
+Advance, 3-20-78. First payment, 4-21-78.
+
+From 3-24-78 through 4-21-78 = 4 unit-periods. (t = 4)
+From 3-20-78 through 3-24-78 = 4 days. (f = 4/7)
+Annual percentage rate (1) = wi = .1496 = 14.96 %
+
+(2) Single advance transaction, with an odd first payment, with
+
+or without an odd first period, and otherwise regular. The general equation
+in paragraph (b)(8) of this section can be put in the following special
+
+form for this type of transaction:
+
+oe
+
+A= 1 P + n-1|
+t 1
+(1+fi)(C1+i) C1+1)
+
+Example (i): Monthly payments (regular first period and irregular
+first payment)
+
+Amount advanced (A) $5000. First payment (P \- $250.
+1
+
+Regular payment (P) = $230. Number of payments (n)
+
+Unit~period = 1 month. Unit-periods per year (w) =
+
+Advance, 1-10-78. First payment, 2-10-78.
+
+From 1-10-78 through 2-10-78 = 1 unit-period. (t = 1; f = 0)
+
+Annual percentage rate (1) = wi = .1008 = 10.08%
+
+12
+
+Example (ii): Payments every 4 weeks (long first period and
+irregular first payment)
+
+Amount advanced (A) = $400. First payment (? \: $39.50.
+1
+
+Regular payment (P) = $38.31. Number of payments (n) = 12.
+Unit-period = 4 weeks. Unit-periods per year (w) = 52/4 = 13.
+Advance, 3-18-78. First payment, 4-20-78.
+
+From 3-23-78 through 4-20-78 = 1 unit-period. (t = 1)
+
+From 3-18-78 through 3-23-78 = 5 days. (f = 5/28)
+
+Annual percentage rate (1) = wi = .2850 = 28.502
+
+(3) Single advance transaction, with an odd final payment, with
+or without an odd first period, and otherwise regular. The general equation
+
+in paragraph (b)(8) of this section can be put in the following special
+form for this type of transaction:
+
+A= 1 P a + Pn
+
+(1+£1)(1+i) (1+1)
+Example (i): Monthly payments (regular first period and irreg-
+ular final payment)
+
+ 
+
+ 
+
+Amount advanced (A) = $5000. Regular payment (P) = $230.
+Final payment (? \ $280. Number of payments (n) = 24,
+n
+
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+Advance, 1-10-78. First payment, 2-10-78.
+
+From 1-10-78 through 2-10-78 = 1 unit—period. (t
+Annual percentage rate (I) = wi = .1050 = 10.50%
+
+it
+
+1; f = 0)
+
+Example (ii): Payments every 2 weeks (short first period and irreg-
+ular final payment)
+
+ 
+
+Amount advanced (A) = $200. Regular payment (P) = $9.50.
+Final payment (? y $30. Number of payments (n) = 20.
+n
+
+Unit-period = 2 weeks. Unit-periods per year (w) = 52/2 = 26.
+Advance, 4-3-78. First payment, 4-11-78.
+
+From 4-3~78 through 4-11-78 = 8 days. (t = 0; £ = 8/14)
+Annual percentage rate (I) = wi = .1222 = 12.22%
+
+(4) Single advance transaction, with an odd first payment, odd
+final payment, with or without an odd first period, and otherwise regular.
+The general equation in paragraph (b)(8) of this section can be put in the
+
+following special form for this type of transaction:
+
+ae
+
+P P
+A = 1 P + n~2\|+ n
+t 1 n-1
+(1+f£1)C1+1) (1+i) (1+i)
+
+Example (i): Monthly payments (regular first period, irregular
+first payment, and irregular final payment)
+
+Amount advanced (A) = $5000. First payment (? \" $250.
+1
+
+Regular payment (P) = $230. Final payment (? 7 $280.
+n
+
+Number of payments (n) = 24. Unit-period = 1 month.
+Unit-periods per year (w) = 12.
+
+Advance, 1-10-78. First payment, 2-10-78.
+
+From 1-10-78 through 2~10-78 = 1 unit-period. (t = 1; f = 0)
+Annual percentage rate (1) = wi = .1090 = 10.90%
+
+Example (ii): Payments every two months (short first period, irreg-
+ular first payment, and irregular final payment)
+
+Amount advanced (A) = $8000. First payment ( P ) = $449.36.
+1
+Regular payment (P) = $465. Final payment ( F \ $200.
+n
+
+Number of payments (n) = 20. Unit-period = 2 months.
+Unit-periods per year (w) = 12/2 = 6.
+
+Advance, 1-10-78. First payment, 3-1-78.
+
+From 2-1-78 through 3-1-78 = 1 month. From 1-10-78
+through 2-1-78 = 22 days. (t = 0; f = 52/60)
+
+Annual percentage rate (I) = wi = .6730 = 7.30%
+(5) Single advance, single payment transaction. The general
+equation in paragraph (b)(8) of this section can be put in the spectal
+forms below for single advance, single payment transactions. Forms 1
+through 3 are for the direct determination of the annual percentage rate
+under special conditions. Form 4 requires the use of the iteration procedure
+
+of paragraph (b)(9) of this section and can be used for all single advance,
+single payment transactions regardless of term.
+
+ 
+
+Form 1 - Term less than 1 year:
+
+I = 100w/ P - ,
+A
+
+Form 2 - Term more than 1 year but less than 2 years:
+
+a 2 1/2
+I = 50 fave * ae 3) - (1+ £)
+f
+
+Form 3 — Term equal to exactly a year or exact multiple of a year:
+1/t
+
+I = 100 2 - 1
+A
+
+Form 4 - Special form for iteration procedure (no restriction on term):
+
+ 
+
+A= P
+t
+(1 + f£1)(1 + 1)
+
+Example (i): Single advance, single payment (term of less than
+1 year, measured in days)
+
+Amount advanced (A) = $1000. Payment (P) = $1080.
+
+Unit-period = 255 days. Unit-periods per year (w) = 365/255.
+Advance, 1-3-78. Payment, 9-15-78.
+
+From 1-3-78 through 9-15-78 = 255 days. (t = 1; f = 0)
+
+Annual percentage rate (I) = wi = .1145 = 11.45%. (Use Form 1 or 4.)
+
+Example (ii): Single advance, single payment (term of less than
+1 year, measured in exact calendar months)
+
+Amount advanced (A) = $1000. Payment (P) = $1044.
+
+Unit-period = 6 months. Unit-periods per year (w) = 2.
+
+Advance, 7-15-78. Payment, 1-15-79.
+
+From 7-15-78 through 1-15-79 = 6 mos. (t= 1; f = 0)
+
+Annual percentage rate (I) = wi = .0880 = 8.80%. (Use Form 1 or 4.)
+
+Example (iii): Single advance, single payment (term of more than
+1 year but less than 2 years, fraction measured in exact months)
+
+Amount advanced (A) = $1000. Payment (P) = $1135.19.
+Unit-period = 1 year. Unit-periods per year (w) = l.
+Advance, 7-17-78. Payment, 1-17-80.
+
+From 1-17-79 through 1-17-80 = 1 unit-period. (t = 1)
+From 7-17-78 through 1-17-79 = 6 mos. (f = 6/12)
+Annual percentage rate (1) = wi = .0876 = 8.764. (Use Form 2 or 4.)
+Example (iv): Single advance, single payment (term of exactly
+2 years)
+
+Amount advanced (A) = $1000. Payment (P) = $1240.
+
+Unit-period = 1 year. Unit-periods per year (w) = l.
+
+Advance, 1-3-78. Payment, 1-3~-380.
+
+From 1-3-78 through 1-3-79 = 1 unit-period. (t = 2; f£ = 0)
+
+Annual percentage rate (1) = wi = .1136 = 11.36%. (Use Form 3 or 4.)
+
+(6) Complex single advance transaction.
+
+ 
+
+Example (i): Skipped payment loan (payments every 4 weeks)
+
+A loan of $2135 is advanced on 1-25-78. It is to be repaid
+by 24 payments of $100 each. Payments are due every 4 weeks
+beginning 2-20-78. However, in those months in which 2 pay-
+ments would be due, only the first of the 2 payments is made
+and the following payment is delayed by 2 weeks to place it in
+the next month.
+Unit-period = 4 weeks. Unit~periods per year (w) = 52/4 = 13.
+First series of payments begins 26 days after 1-25-78.
+(t = 0; £ = 26/28)
+
+1 1
+
+Second series of payments begins 9 unit-periods plus 2 weeks
+after start of first series. (t = 10; £ = 12/28)
+2 2
+
+Third series of payments begins 6 unit-periods plus 2 weeks
+after start of second series. (t = 16; f = 26/28)
+
+3 3
+
+Last series of payments begins 6 unit-periods plus 2 weeks
+after start of third series. (t = 23; £ = 12/28)
+4 4
+
+The general equation in paragraph (b)(8) of this section can be
+written in the special form:
+
+100 ‘a 100 &
+2135 = 9\ + 6l +
+
+10
+
+(14+(26/28)i) (14(12/28)41) C141)
+100 4 100 ‘a
+6 | + 3I
+16 23
+(1+(26/28)i)(14+1) (14+(12/28)i1)C 141)
+
+Annual percentage rate (1) = wi = .1200 = 12.002
+Example (ii): Skipped payment loan plus single payments
+
+A loan of $7350 on 3-3-78 is to be repaid by 3 monthly payments
+
+of $1000 each beginning 9-15-78, plus a single payment of $2000
+on 3-15-79, plus 3 more monthly payments of $750 each beginning
+
+9-15-79, plus a final payment of $1000 on 2-1-80.
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+First series of payments begins 6 unit-periods plus 12 days after
+3-3-78. (t = 6; £ = 12/30)
+1 1
+
+Second series of payments (single payment) occurs 12 unit-periods
+
+plus 12 days after 3-3-78. (t = 12; £ = 12/30)
+2 2
+
+Third series of payments begins 18 unit-periods plus 12 days after
+3-3-78. (t = 18; £ = 12/30)
+3 3
+
+Final payment oceurs 22 unit-periods plus 29 days after 3-3-78.
+(t = 22; £ = 29/30)
+4 4
+
+The general equation in paragraph (b)(8) of this section can be
+written in the special form:
+
+1000 ‘a 2000
+7350 = 3) + +
+6 12
+(14+(12/30)4)(1+4) (14(12/30)1)( 141)
+750 a 1000
+31 +
+18 22
+(14+(12/30)i)(1+1) (14+(29/30)1)(1+i)
+
+Annual percentage rate (1) = wi = .1022 = 10.22%
+
+Example (iii): Mortgage with varying payments
+
+A loan of $39,688.56 (net) on 4-10-78 is to be repaid by 360
+monthly payments beginning 6-1-78. Payments are the same for
+12 months at a time as follows:
+Monthly Monthly Monthly
+
+ 
+
+ 
+
+Year payment Year payment Year payment
+1 $291.81 11 $385.76 21 $380.43
+2 300.18 12 385.42 22 379.60
+3 308.78 13 385.03 23 378.68
+4 317.61 14 384.62 24 377.69
+5 326.65 15 384.17 25 376.60
+6 335.92 16 383.67 26 375.42
+7 345.42 17 383.13 2/7 374.13
+8 355.15 18 382.54 28 372.72
+9 365.12 19 381.90 29 371.18
+
+10 375.33 20 381.20 30 369.50
+
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+From 5-1-78 through 6-1-78 = 1 unit-period. (t = 1)
+From 4-10-78 through 5-1-78 = 21 days. (f = 21/30)
+
+The general equation in paragraph (b)(8) of this section can be
+written in the special form:
+
+39,688.56 = 12\ 291.81 + 300.18 + 308.78 +....
+(i+ (21730)1) (1+1) 12 24
+(1+i) (1+i)
+ee ew + 369250
+348
+(+4)
+
+Annual percentage rate (1) = wi = .0980 = 9.80%
+
+(7) Multiple advance transactions.
+
+ 
+
+Example (i): Construction loan
+
+Three advances of $20,000 each are made on 4-10-79, 6-12-79, and
+9-18-79. Repayment is by 240 monthly payments of $612.36 each
+beginning 12-10-79.
+
+Unit-period = 1 month. _Unit-periods per year (w) = 12.
+
+From 4-10-79 through 6-12-79 = (2+2/30) unit-periods.
+
+From 4-10-79 through 9-18-79 = (5+8/30) unit-periods.
+
+From 4-10-79 through 12-10-79 = (8) unit-periods.
+
+The general equation in paragraph (b)(8) of this section is
+changed to the single advance mode by treating the 2nd and
+3rd advances as negative payments:
+612.36 a
+20,000 = 240) - 20,000 - 20,000
+8 2 5
+(144) (14+(2/30)4) (144) (14+(8/30)4)(1+4)
+
+Annual percentage rate (I) = wi = .1025 = 10.25%
+
+Example (ii): Student loan
+
+A student loan consists of 8 advances: $1800 on 9-5-78, 9-5-79,
+9-5-80, and 9-5-81; plus $1000 on 1-5-79, 1-5-80, 1-5-81, and
+1-5-82. The borrower is to make 50 monthly payments of $240
+
+each beginning 7-1-78 (prior to first advance).
+
+Unit-period = 1 month. Unit-periods per year (w) = 12.
+
+Zero point is date of first payment since it precedes first advance.
+From 7-1-78 to 9-5-78 = (2 + 4/30) unit-periods.
+
+nm 95-79 = (14 + 4/30) °
+""  "  9-5-80 = (26 + 4/30)
+" 9-5-81 = (38 + 4/30) "
+" " "  4-5-79 = (6 + 4/30)
+" 425-80 = (18 + 4/30) :
+" ™ 4-5-81 = (30 + 4/30)
+" 45-89 = (42 + 4/30) :
+
+Since the zero point is date of first payment, the general equation
+in paragraph (b)(8) of this section is written in the single
+advance form below by treating the first payment as a negative
+advance and the 8 advances as negative payments:
+
+240 °a
+- 240 = 49] - 1800 1 +
+(1+i) (1+(4/30)1) 2
+(1+1i)
+1 + 1 + 1
+14 26 38
+(1+i) (1+i) (1+i)
+- 1000 1 + 1 + 1 + 1
+(1+(4/30)1) 6 18 30 42
+(1+i) (1+1) (1+1) (1+1)
+
+Annual percentage rate (1) = wi = .3204 = 32.04%
+
+(46 FR 20892, Apr. 7, 1981, as amended at 46 FR 29246, June 1, 1981]
+
