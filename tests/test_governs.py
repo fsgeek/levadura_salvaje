@@ -53,3 +53,10 @@ def test_the_readers_blind_labels_are_decoded_not_passed_through_bare():
     # The audit randomized which copy was "A". A note quoted without its key can name the wrong agency.
     r = governs("226.3", institution="bank", as_of="2026-12-08")
     assert r["difference_labels"] == {"A": "12 CFR 1026.3 (CFPB)", "B": "12 CFR 226.3 (Board)"}
+
+
+def test_text_congress_nullified_is_flagged_where_it_is_still_printed():
+    # Pub. L. 119-10 (2025-05-09) disapproved the 2024 overdraft rule; the eCFR of 2026-12-08 still prints it in §1026.4.
+    r = governs("1026.4", institution="bank", as_of="2026-12-08")
+    assert r["void_text"]["law"] == "Pub. L. 119-10"
+    assert governs("1026.3", institution="bank", as_of="2026-12-08")["void_text"] is None

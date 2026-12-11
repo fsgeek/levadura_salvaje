@@ -33,6 +33,16 @@ COVERAGE_SOURCE = {
 INSTITUTIONS = {"bank", "credit_union", "nonbank_creditor", "motor_vehicle_dealer_1029"}
 
 
+# Text still printed in the eCFR that has "no force or effect" (results/twins-authority/overdraft-cra-check.md,
+# verified on the eCFR of 2026-12-08). Keyed by section; the value names the law and what is void.
+VOID = {
+    sec: {"law": "Pub. L. 119-10", "signed": "2025-05-09",
+          "what": "the 2024 overdraft rule's text (89 FR 106837): 'above breakeven overdraft credit' and § 1026.62",
+          "source": "https://www.govinfo.gov/app/details/PLAW-119publ10"}
+    for sec in ("1026.4", "1026.62")
+}
+
+
 class NotModeled(Exception):
     """The question is outside what this tool's sources cover."""
 
@@ -97,5 +107,6 @@ def governs(section: str, institution: str, as_of: str) -> dict:
                      else "CFPB copy: everyone except §1029(a) motor vehicle dealers"),
         "coverage_source": COVERAGE_SOURCE[reg],
         "board_text_states_its_narrowing": False,
+        "void_text": VOID.get(f"{gov_part}.{rest}"),
         "data_as_of": DATA_AS_OF,
     }
