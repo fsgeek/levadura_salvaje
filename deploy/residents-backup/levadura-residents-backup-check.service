@@ -1,5 +1,7 @@
 [Unit]
 Description=levadura: is the residents' backup alive? (fails if the last run is not ok or older than 26 h)
+# Both timers catch up together after a reboot; check only after the backup has had its run (2026-12-11 race).
+After=levadura-residents-backup.service
 
 [Service]
 Type=oneshot
