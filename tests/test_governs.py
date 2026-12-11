@@ -75,3 +75,11 @@ def test_court_vacated_text_still_printed_is_flagged_with_its_court():
     v = governs("1026.52", institution="bank", as_of="2026-12-08")["void_text"]
     assert v["how"] == "court vacatur" and "N.D. Tex." in v["law"]
     assert governs("1026.4", institution="bank", as_of="2026-12-08")["void_text"]["how"] == "congressional disapproval"
+
+
+def test_same_number_different_rule_is_not_paired():
+    # §226.43 is the Board's appraisal rule for higher-priced mortgages; §1026.43 is the CFPB's ability-to-repay rule.
+    # Found by Grok's audit, 12-11. A dealer asking about ability-to-repay must not be sent to the appraisal rule.
+    r = governs("1026.43", institution="motor_vehicle_dealer_1029", as_of="2026-12-08")
+    assert r["other_copy"] is None and r["governing"] == "12 CFR 1026.43"
+    assert "226.43" in r["numbering_note"]

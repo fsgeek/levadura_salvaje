@@ -1,0 +1,177 @@
+226 226.1 | &#xA7; 226.1 Authority, purpose, coverage, organization, enforcement, 
+226 226.2 | &#xA7; 226.2 Definitions and rules of construction.
+226 226.3 | &#xA7; 226.3 Exempt transactions.
+226 226.4 | &#xA7; 226.4 Finance charge.
+226 226.5 | &#xA7; 226.5 General disclosure requirements.
+226 226.5a | &#xA7; 226.5a Credit and charge card applications and solicitations.
+226 226.5b | &#xA7; 226.5b Requirements for home equity plans.
+226 226.6 | &#xA7; 226.6 Account-opening disclosures.
+226 226.7 | &#xA7; 226.7 Periodic statement.
+226 226.8 | &#xA7; 226.8 Identifying transactions on periodic statements.
+226 226.9 | &#xA7; 226.9 Subsequent disclosure requirements.
+226 226.10 | &#xA7; 226.10 Payments.
+226 226.11 | &#xA7; 226.11 Treatment of credit balances; account termination.
+226 226.12 | &#xA7; 226.12 Special credit card provisions.
+226 226.14 | &#xA7; 226.14 Determination of annual percentage rate.
+226 226.15 | &#xA7; 226.15 Right of rescission.
+226 226.16 | &#xA7; 226.16 Advertising.
+226 226.17 | &#xA7; 226.17 General disclosure requirements.
+226 226.18 | &#xA7; 226.18 Content of disclosures.
+226 226.19 | &#xA7; 226.19 Certain mortgage and variable-rate transactions.
+226 226.20 | &#xA7; 226.20 Subsequent disclosure requirements.
+226 226.21 | &#xA7; 226.21 Treatment of credit balances.
+226 226.22 | &#xA7; 226.22 Determination of annual percentage rate.
+226 226.23 | &#xA7; 226.23 Right of rescission.
+226 226.24 | &#xA7; 226.24 Advertising.
+226 226.25 | &#xA7; 226.25 Record retention.
+226 226.26 | &#xA7; 226.26 Use of annual percentage rate in oral disclosures.
+226 226.27 | &#xA7; 226.27 Language of disclosures.
+226 226.28 | &#xA7; 226.28 Effect on State laws.
+226 226.29 | &#xA7; 226.29 State exemptions.
+226 226.30 | &#xA7; 226.30 Limitation on rates.
+226 226.31 | &#xA7; 226.31 General rules.
+226 226.32 | &#xA7; 226.32 Requirements for certain closed-end home mortgages.
+226 226.33 | &#xA7; 226.33 Requirements for reverse mortgages.
+226 226.34 | &#xA7; 226.34 Prohibited acts or practices in connection with credit s
+226 226.35 | &#xA7; 226.35 Prohibited acts or practices in connection with higher-p
+226 226.36 | &#xA7; 226.36 Prohibited acts or practices in connection with credit s
+226 226.37-226.38 | &#xA7;&#xA7; 226.37-226.38 [Reserved]
+226 226.39 | &#xA7; 226.39 Mortgage transfer disclosures.
+226 226.40-226.41 | &#xA7;&#xA7; 226.40-226.41 [Reserved]
+226 226.42 | &#xA7; 226.42 Valuation independence.
+226 226.43 | &#xA7; 226.43 Appraisals for higher-priced mortgage loans.
+226 226.44-226.45 | &#xA7;&#xA7; 226.44-226.45 [Reserved]
+226 226.46 | &#xA7; 226.46 Special disclosure requirements for private education lo
+226 226.47 | &#xA7; 226.47 Content of disclosures.
+226 226.48 | &#xA7; 226.48 Limitations on private education loans.
+226 226.51 | &#xA7; 226.51 Ability to Pay.
+226 226.52 | &#xA7; 226.52 Limitations on fees.
+226 226.53 | &#xA7; 226.53 Allocation of payments.
+226 226.54 | &#xA7; 226.54 Limitations on the imposition of finance charges.
+226 226.55 | &#xA7; 226.55 Limitations on increasing annual percentage rates, fees,
+226 226.56 | &#xA7; 226.56 Requirements for over-the-limit transactions.
+226 226.57 | &#xA7; 226.57 Reporting and marketing rules for college student open-e
+226 226.58 | &#xA7; 226.58 Internet posting of credit card agreements.
+226 226.59 | &#xA7; 226.59 Reevaluation of rate increases.
+1026 1026.1 | &#xA7; 1026.1 Authority, purpose, coverage, organization, enforcement,
+1026 1026.2 | &#xA7; 1026.2 Definitions and rules of construction.
+1026 1026.3 | &#xA7; 1026.3 Exempt transactions.
+1026 1026.4 | &#xA7; 1026.4 Finance charge.
+1026 1026.5 | &#xA7; 1026.5 General disclosure requirements.
+1026 1026.6 | &#xA7; 1026.6 Account-opening disclosures.
+1026 1026.7 | &#xA7; 1026.7 Periodic statement.
+1026 1026.8 | &#xA7; 1026.8 Identifying transactions on periodic statements.
+1026 1026.9 | &#xA7; 1026.9 Subsequent disclosure requirements.
+1026 1026.10 | &#xA7; 1026.10 Payments.
+1026 1026.11 | &#xA7; 1026.11 Treatment of credit balances; account termination.
+1026 1026.12 | &#xA7; 1026.12 Special credit card provisions.
+1026 1026.13 | &#xA7; 1026.13 Billing error resolution.
+1026 1026.14 | &#xA7; 1026.14 Determination of annual percentage rate.
+1026 1026.15 | &#xA7; 1026.15 Right of rescission.
+1026 1026.16 | &#xA7; 1026.16 Advertising.
+1026 1026.17 | &#xA7; 1026.17 General disclosure requirements.
+1026 1026.18 | &#xA7; 1026.18 Content of disclosures.
+1026 1026.19 | &#xA7; 1026.19 Certain mortgage and variable-rate transactions.
+1026 1026.20 | &#xA7; 1026.20 Disclosure requirements regarding post-consummation eve
+1026 1026.21 | &#xA7; 1026.21 Treatment of credit balances.
+1026 1026.22 | &#xA7; 1026.22 Determination of annual percentage rate.
+1026 1026.23 | &#xA7; 1026.23 Right of rescission.
+1026 1026.24 | &#xA7; 1026.24 Advertising.
+1026 1026.25 | &#xA7; 1026.25 Record retention.
+1026 1026.26 | &#xA7; 1026.26 Use of annual percentage rate in oral disclosures.
+1026 1026.27 | &#xA7; 1026.27 Language of disclosures.
+1026 1026.28 | &#xA7; 1026.28 Effect on state laws.
+1026 1026.29 | &#xA7; 1026.29 State exemptions.
+1026 1026.30 | &#xA7; 1026.30 Limitation on rates.
+1026 1026.31 | &#xA7; 1026.31 General rules.
+1026 1026.32 | &#xA7; 1026.32 Requirements for high-cost mortgages.
+1026 1026.33 | &#xA7; 1026.33 Requirements for reverse mortgages.
+1026 1026.34 | &#xA7; 1026.34 Prohibited acts or practices in connection with high-co
+1026 1026.35 | &#xA7; 1026.35 Requirements for higher-priced mortgage loans.
+1026 1026.36 | &#xA7; 1026.36 Prohibited acts or practices and certain requirements f
+1026 1026.37 | &#xA7; 1026.37 Content of disclosures for certain mortgage transaction
+1026 1026.38 | &#xA7; 1026.38 Content of disclosures for certain mortgage transaction
+1026 1026.39 | &#xA7; 1026.39 Mortgage transfer disclosures.
+1026 1026.40 | &#xA7; 1026.40 Requirements for home equity plans.
+1026 1026.41 | &#xA7; 1026.41 Periodic statements for residential mortgage loans.
+1026 1026.42 | &#xA7; 1026.42 Valuation independence.
+1026 1026.43 | &#xA7; 1026.43 Minimum standards for transactions secured by a dwellin
+1026 1026.44-1026.45 | &#xA7;&#xA7; 1026.44-1026.45 [Reserved]
+1026 1026.46 | &#xA7; 1026.46 Special disclosure requirements for private education l
+1026 1026.47 | &#xA7; 1026.47 Content of disclosures.
+1026 1026.48 | &#xA7; 1026.48 Limitations on private education loans.
+1026 1026.51 | &#xA7; 1026.51 Ability to Pay.
+1026 1026.52 | &#xA7; 1026.52 Limitations on fees.
+1026 1026.53 | &#xA7; 1026.53 Allocation of payments.
+1026 1026.54 | &#xA7; 1026.54 Limitations on the imposition of finance charges.
+1026 1026.55 | &#xA7; 1026.55 Limitations on increasing annual percentage rates, fees
+1026 1026.56 | &#xA7; 1026.56 Requirements for over-the-limit transactions.
+1026 1026.57 | &#xA7; 1026.57 Reporting and marketing rules for college student open-
+1026 1026.58 | &#xA7; 1026.58 Internet posting of credit card agreements.
+1026 1026.59 | &#xA7; 1026.59 Reevaluation of rate increases.
+1026 1026.60 | &#xA7; 1026.60 Credit and charge card applications and solicitations.
+1026 1026.61 | &#xA7; 1026.61 Hybrid prepaid-credit cards.
+1026 1026.62 | &#xA7; 1026.62 Overdraft credit.
+205 205.1 | &#xA7; 205.1 Authority and purpose.
+205 205.2 | &#xA7; 205.2 Definitions.
+205 205.3 | &#xA7; 205.3 Coverage.
+205 205.4 | &#xA7; 205.4 General disclosure requirements; jointly offered services
+205 205.5 | &#xA7; 205.5 Issuance of access devices.
+205 205.6 | &#xA7; 205.6 Liability of consumer for unauthorized transfers.
+205 205.7 | &#xA7; 205.7 Initial disclosures.
+205 205.8 | &#xA7; 205.8 Change in terms notice; error resolution notice.
+205 205.9 | &#xA7; 205.9 Receipts at electronic terminals; periodic statements.
+205 205.10 | &#xA7; 205.10 Preauthorized transfers.
+205 205.11 | &#xA7; 205.11 Procedures for resolving errors.
+205 205.12 | &#xA7; 205.12 Relation to other laws.
+205 205.13 | &#xA7; 205.13 Administrative enforcement; record retention.
+205 205.14 | &#xA7; 205.14 Electronic fund transfer service provider not holding co
+205 205.15 | &#xA7; 205.15 Electronic fund transfer of government benefits.
+205 205.16 | &#xA7; 205.16 Disclosures at automated teller machines.
+205 205.17 | &#xA7; 205.17 Requirements for overdraft services.
+205 205.18 | &#xA7; 205.18 Requirements for financial institutions offering payroll
+205 205.20 | &#xA7; 205.20 Requirements for gift cards and gift certificates.
+1005 1005.1 | &#xA7; 1005.1 Authority and purpose.
+1005 1005.2 | &#xA7; 1005.2 Definitions.
+1005 1005.3 | &#xA7; 1005.3 Coverage.
+1005 1005.4 | &#xA7; 1005.4 General disclosure requirements; jointly offered service
+1005 1005.5 | &#xA7; 1005.5 Issuance of access devices.
+1005 1005.6 | &#xA7; 1005.6 Liability of consumer for unauthorized transfers.
+1005 1005.7 | &#xA7; 1005.7 Initial disclosures.
+1005 1005.8 | &#xA7; 1005.8 Change in terms notice; error resolution notice.
+1005 1005.9 | &#xA7; 1005.9 Receipts at electronic terminals; periodic statements.
+1005 1005.10 | &#xA7; 1005.10 Preauthorized transfers.
+1005 1005.11 | &#xA7; 1005.11 Procedures for resolving errors.
+1005 1005.12 | &#xA7; 1005.12 Relation to other laws.
+1005 1005.13 | &#xA7; 1005.13 Administrative enforcement; record retention.
+1005 1005.14 | &#xA7; 1005.14 Electronic fund transfer service provider not holding c
+1005 1005.15 | &#xA7; 1005.15 Electronic fund transfer of government benefits.
+1005 1005.16 | &#xA7; 1005.16 Disclosures at automated teller machines.
+1005 1005.17 | &#xA7; 1005.17 Requirements for overdraft services.
+1005 1005.18 | &#xA7; 1005.18 Requirements for financial institutions offering prepai
+1005 1005.19 | &#xA7; 1005.19 Internet posting of prepaid account agreements.
+1005 1005.20 | &#xA7; 1005.20 Requirements for gift cards and gift certificates.
+1005 1005.30 | &#xA7; 1005.30 Remittance transfer definitions.
+1005 1005.31 | &#xA7; 1005.31 Disclosures.
+1005 1005.32 | &#xA7; 1005.32 Estimates.
+1005 1005.33 | &#xA7; 1005.33 Procedures for resolving errors.
+1005 1005.34 | &#xA7; 1005.34 Procedures for cancellation and refund of remittance tr
+1005 1005.35 | &#xA7; 1005.35 Acts of agents.
+1005 1005.36 | &#xA7; 1005.36 Transfers scheduled before the date of transfer.
+202 202.1 | &#xA7; 202.1 Authority, scope and purpose.
+202 202.2 | &#xA7; 202.2 Definitions.
+202 202.3 | &#xA7; 202.3 Limited exceptions for certain classes of transactions.
+202 202.4 | &#xA7; 202.4 General rules.
+202 202.5 | &#xA7; 202.5 Rules concerning requests for information.
+202 202.6 | &#xA7; 202.6 Rules concerning evaluation of applications.
+202 202.7 | &#xA7; 202.7 Rules concerning extensions of credit.
+202 202.8 | &#xA7; 202.8 Special purpose credit programs.
+202 202.9 | &#xA7; 202.9 Notifications.
+202 202.10 | &#xA7; 202.10 Furnishing of credit information.
+202 202.11 | &#xA7; 202.11 Relation to state law.
+202 202.12 | &#xA7; 202.12 Record retention.
+202 202.13 | &#xA7; 202.13 Information for monitoring purposes.
+202 202.14 | &#xA7; 202.14 Rules on providing appraisal reports.
+202 202.15 | &#xA7; 202.15 Incentives for self-testing and self-correction.
+202 202.16 | &#xA7; 202.16 Enforcement, penalties and liabilities.
+202 202.17 | &#xA7; 202.17 Data collection for credit applications by women-owned, 

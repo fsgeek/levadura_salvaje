@@ -56,6 +56,18 @@ VOID["1026.52"] = {
 }
 
 
+# Sections whose numbers match but whose rules don't (titles on the eCFR of 2026-12-08). Found by Grok's audit of the
+# public page, 12-11; the steward compared every pair's title, and this is the only one.
+NOT_TWIN = {
+    "1026.43": {
+        "note": ("§ 226.43 is a different rule (the Board's appraisals for higher-priced mortgage loans); "
+                 "§ 1026.43 is the CFPB's ability-to-repay rule. The CFPB's appraisal rule is § 1026.35(c)."),
+        "counterpart_of_board": "12 CFR 1026.35(c)",
+        "board_coverage": "Board copy: jointly issued appraisal rule, applying to Board-supervised creditors (§ 226.43(g))",
+    },
+}
+
+
 class NotModeled(Exception):
     """The question is outside what this tool's sources cover."""
 
@@ -106,8 +118,23 @@ def governs(section: str, institution: str, as_of: str) -> dict:
     cfpb, board = PARTS[reg]
     gov_side = "board" if institution == "motor_vehicle_dealer_1029" else "cfpb"
     gov_part, other_part = (board, cfpb) if gov_side == "board" else (cfpb, board)
+    note = NOT_TWIN.get(f"{cfpb}.{rest}")
+    if note:  # same number, different rule: never pair them
+        if asked_side == "board":
+            return {"regulation": reg, "governing": f"12 CFR {board}.{rest}", "other_copy": note["counterpart_of_board"],
+                    "asked_for_non_governing_copy": False, "copies_differ": None, "difference": None,
+                    "difference_labels": None, "text_similarity_2025": None, "coverage": note["board_coverage"],
+                    "coverage_source": COVERAGE_SOURCE[reg], "board_text_states_its_narrowing": False,
+                    "void_text": None, "numbering_note": note["note"], "data_as_of": DATA_AS_OF}
+        return {"regulation": reg, "governing": f"12 CFR {cfpb}.{rest}", "other_copy": None,
+                "asked_for_non_governing_copy": False, "copies_differ": None, "difference": None,
+                "difference_labels": None, "text_similarity_2025": None,
+                "coverage": "CFPB copy; the Board has no counterpart rule", "coverage_source": COVERAGE_SOURCE[reg],
+                "board_text_states_its_narrowing": False, "void_text": VOID.get(f"{cfpb}.{rest}"),
+                "numbering_note": note["note"], "data_as_of": DATA_AS_OF}
     stale = _stale().get(f"{cfpb}.{rest}")
     return {
+        "numbering_note": None,
         "regulation": reg,
         "governing": f"12 CFR {gov_part}.{rest}",
         "other_copy": f"12 CFR {other_part}.{rest}",
