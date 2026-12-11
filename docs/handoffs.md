@@ -624,3 +624,4 @@ theater", so cut it to its smallest honest form. Residents need problems that pi
   - yanantin's attestation passes steps 1–4 from outside (Marker's record, by consent).
 - **Backup check:** a post-reboot race (check before backup) failed it once on 12-11. Ordered After= the backup
   (3634672).
+- **Public:** Tony made the page public on 12-11 (anyone with the link). Treat every revision as a publication.
