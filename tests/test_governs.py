@@ -68,3 +68,10 @@ def test_every_section_amended_by_the_voided_rule_is_flagged():
         v = governs(sec, institution="bank", as_of="2026-12-08")["void_text"]
         assert v and v["law"] == "Pub. L. 119-10", sec
         assert "rest of the section" in v["what"]
+
+
+def test_court_vacated_text_still_printed_is_flagged_with_its_court():
+    # eCFR 2026-12-08 §1026.52 still prints the $8 safe harbor (89 FR 19202); vacated 2025-04-15, N.D. Tex. (Gemini audit, 12-11).
+    v = governs("1026.52", institution="bank", as_of="2026-12-08")["void_text"]
+    assert v["how"] == "court vacatur" and "N.D. Tex." in v["law"]
+    assert governs("1026.4", institution="bank", as_of="2026-12-08")["void_text"]["how"] == "congressional disapproval"

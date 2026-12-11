@@ -38,11 +38,21 @@ INSTITUTIONS = {"bank", "credit_union", "nonbank_creditor", "motor_vehicle_deale
 # Sections whose eCFR source notes cite the 2024 overdraft rule (89 FR 106836-106838), found by Codex's audit of
 # the public page and re-checked by the steward on 2026-12-11. Supplement I to parts 1026 and 1005 also carries it.
 VOID = {
-    sec: {"law": "Pub. L. 119-10", "signed": "2025-05-09",
+    sec: {"how": "congressional disapproval", "law": "Pub. L. 119-10", "signed": "2025-05-09",
           "what": ("amendments made by the 2024 overdraft rule (89 FR 106768), which Congress disapproved; those "
                    "amendments have no force or effect, and the rest of the section stands"),
           "source": "https://www.govinfo.gov/app/details/PLAW-119publ10"}
     for sec in ("1026.2", "1026.4", "1026.60", "1026.62", "1005.10")
+}
+# eCFR 2026-12-08 §1026.52 still prints the 2024 late-fee rule's $8 safe harbor (89 FR 19202). Vacated by consent
+# judgment, Chamber of Commerce v. CFPB, No. 4:24-cv-00213 (N.D. Tex. Apr. 15, 2025). Found by Gemini's audit; the
+# steward confirmed the eCFR text and the vacatur in secondary reports (ABA Banking Journal, Holland & Knight). The
+# docket itself was not read.
+VOID["1026.52"] = {
+    "how": "court vacatur", "law": "Chamber of Commerce v. CFPB (N.D. Tex.), judgment of 2025-04-15", "signed": "2025-04-15",
+    "what": ("the 2024 credit card late-fee amendments (89 FR 19128), including the $8 safe harbor, which a federal "
+             "court vacated; the rest of the section stands"),
+    "source": "https://bankingjournal.aba.com/2025/04/court-vacates-cfpb-credit-card-late-fee-rule/",
 }
 
 
