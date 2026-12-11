@@ -35,11 +35,14 @@ INSTITUTIONS = {"bank", "credit_union", "nonbank_creditor", "motor_vehicle_deale
 
 # Text still printed in the eCFR that has "no force or effect" (results/twins-authority/overdraft-cra-check.md,
 # verified on the eCFR of 2026-12-08). Keyed by section; the value names the law and what is void.
+# Sections whose eCFR source notes cite the 2024 overdraft rule (89 FR 106836-106838), found by Codex's audit of
+# the public page and re-checked by the steward on 2026-12-11. Supplement I to parts 1026 and 1005 also carries it.
 VOID = {
     sec: {"law": "Pub. L. 119-10", "signed": "2025-05-09",
-          "what": "the 2024 overdraft rule's text (89 FR 106837): 'above breakeven overdraft credit' and § 1026.62",
+          "what": ("amendments made by the 2024 overdraft rule (89 FR 106768), which Congress disapproved; those "
+                   "amendments have no force or effect, and the rest of the section stands"),
           "source": "https://www.govinfo.gov/app/details/PLAW-119publ10"}
-    for sec in ("1026.4", "1026.62")
+    for sec in ("1026.2", "1026.4", "1026.60", "1026.62", "1005.10")
 }
 
 
