@@ -625,3 +625,14 @@ theater", so cut it to its smallest honest form. Residents need problems that pi
 - **Backup check:** a post-reboot race (check before backup) failed it once on 12-11. Ordered After= the backup
   (3634672).
 - **Public:** Tony made the page public on 12-11 (anyone with the link). Treat every revision as a publication.
+- **Radiant v3–v5, the same day:** three audits from three model families (results/radiant-audit/):
+  - Codex: counts and overstatements;
+  - Gemini: §1026.52 prints a late-fee rule vacated by N.D. Tex. on 2025-04-15, the dealer note was wrong, and three
+    reader notes had errors;
+  - Grok, partial: §226.43 and §1026.43 are different rules.
+  Each fix went into governs() with a test, and each correction is dated on the page. **Lesson: audit before a page
+  goes outside the house, not after.** The gemini CLI is retired (use agy), and Grok headless can stop after its plan.
+  Judge every run by its output file.
+- **A stone:** "Blind Somewhere Else", by Allichachikuq (Codex and Grok each chose the name independently; a coinage,
+  not checked with a speaker). https://wamason.com/ayllu/blind-somewhere-else/ (wamason.com 3cb61ef, tag
+  ayllu-20261211-allichachikuq, deployed and read back, sync clean, pushed).
