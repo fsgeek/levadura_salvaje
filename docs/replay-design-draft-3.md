@@ -69,3 +69,16 @@ Draft 2's P1, P3 and P5, restated for one carrier:
   and B1 (2024-09-19, the 7th).
 
 With n = 3 per cell, a "hit" means the direction holds in the cell means. No significance test is claimed.
+
+## Addendum, 2026-12-16, after repeat 1 (written before any scoring; no reply has been read)
+
+- **An apparatus bug, found in repeat 1's metadata.** The append-only window (beb8e0f) estimated the prompt from the
+  previous request and left out the message just appended, so a ~25k-token date message got through unchecked.
+  Append-only peaks reached 100,842 (handles) and 83,661 (inline) tokens under a 64,000 limit. Fixed: the estimate
+  now covers everything about to be sent, at the last measured tokens-per-character rate, with a regression test.
+- **Decision:** repeat 1's two append-only instances are excluded from scoring and replaced by a run of those two
+  cells on the fixed harness (`--home-run confirm-1-r1b`). Their records stay in the archive as made. The exclusion
+  rests on the apparatus (peak above the limit), not on anything they answered.
+- **Declared, not fixed:** the curating arm's peak was 66,867 in repeat 1 (55,895 inline). Hamut'ay's ceiling is
+  reactive: it withdraws perception tools after a request passes the limit. Each cell's peak is reported beside its
+  results.

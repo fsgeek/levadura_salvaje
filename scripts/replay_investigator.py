@@ -434,23 +434,28 @@ def build_curating(run_dir: Path, model: str, store: Store, who: str, arm: str, 
     return session.exchange
 
 
-def evict_oldest(messages: list[dict], last_prompt_tokens: int, limit: int | None) -> tuple[list[dict], int]:
+def _msg_chars(m: dict) -> int:
+    return len(json.dumps({k: m.get(k) for k in ("content", "tool_calls")}))
+
+
+TOKENS_PER_CHAR_FALLBACK = 0.3  # before any request is measured; conservative for English and legal text
+
+
+def evict_oldest(messages: list[dict], tokens_per_char: float | None, limit: int | None) -> tuple[list[dict], int]:
     """The append-only arm's sliding window: drop whole exchanges (a user message and everything after it up to
     the next user message), oldest first, until the estimated prompt fits `limit`. The system message and the
-    current exchange are never dropped. There is no tokenizer on either path, so tokens are estimated from the
-    last request's reported prompt size, scaled by characters: the same ceiling-only policy Hamut'ay's
-    --context-limit applies to the curating arm (hamutay 24035dd). Returns (messages, exchanges dropped)."""
-    if not limit or last_prompt_tokens <= limit:
+    current exchange are never dropped. No tokenizer exists on this path, so the prompt is estimated as the
+    characters about to be sent times the tokens-per-character ratio of the last measured request (the
+    character count includes the message just appended; the first version, beb8e0f, scaled the previous
+    request's tokens instead and let peaks reach 1.5x the limit). Returns (messages, exchanges dropped)."""
+    if not limit:
         return messages, 0
-    def size(m: dict) -> int:
-        return len(json.dumps({k: m.get(k) for k in ("content", "tool_calls")}))
-    total = sum(size(m) for m in messages) or 1
-    per_char = last_prompt_tokens / total
+    rate = tokens_per_char or TOKENS_PER_CHAR_FALLBACK
+    chars = sum(_msg_chars(m) for m in messages)
     starts = [i for i, m in enumerate(messages) if i > 0 and m["role"] == "user"]
-    dropped, chars = 0, total
-    while dropped < len(starts) - 1 and chars * per_char > limit:
-        end = starts[dropped + 1]
-        chars -= sum(size(m) for m in messages[starts[dropped]:end])
+    dropped = 0
+    while dropped < len(starts) - 1 and chars * rate > limit:
+        chars -= sum(_msg_chars(m) for m in messages[starts[dropped]:starts[dropped + 1]])
         dropped += 1
     if not dropped:
         return messages, 0
@@ -481,7 +486,7 @@ class AppendOnly:
                                                          "parameters": OPEN_HANDLE["input_schema"]}}]
                       if arm.endswith("handles") else [])
         self.cycle = 0
-        self.last_prompt = 0
+        self.rate: float | None = None  # measured tokens per character of the last request
 
     def _chat(self) -> dict:
         body = {"model": self.model, "messages": self.messages, "max_tokens": self.max_tokens,
@@ -507,11 +512,13 @@ class AppendOnly:
         usage: dict = {}
         reply, status, peak, evicted = "", "ok", 0, 0
         for _turn in range(MAX_TURNS):
-            self.messages, n = evict_oldest(self.messages, self.last_prompt, CONTEXT_LIMIT)
+            self.messages, n = evict_oldest(self.messages, self.rate, CONTEXT_LIMIT)
             evicted += n
+            sent_chars = sum(_msg_chars(m) for m in self.messages)
             data = self._chat()
             u = data.get("usage") or {}
-            self.last_prompt = u.get("prompt_tokens") or self.last_prompt
+            if u.get("prompt_tokens") and sent_chars:
+                self.rate = u["prompt_tokens"] / sent_chars
             peak = max(peak, u.get("prompt_tokens") or 0)
             for k, v in u.items():
                 if isinstance(v, (int, float)):
