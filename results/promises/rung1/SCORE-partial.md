@@ -60,3 +60,32 @@ cover gids 0–231, one each; Codex didn't write the closing `done` line. Prompt
 
 Only 8 promises or conditionals carry a normalized deadline, and 4 of those are before the freeze. As Sut'i predicted
 (plaza 392), "overdue" is rare. Most of the ayllu's commitments wait on a trigger or stand indefinitely.
+
+## The investigator (heartbeat), scored 2026-12-16 under SCORING-RULES-investigator.md (fixed before opening)
+
+Register as audited by Sut'i (sha256 4afb2d9b…, 130 entries; lines 35–36 repaired mechanically). 18 entries matched
+gold-v1 by quote. The other 112 went to Codex for blind adjudication (adjudicated-investigator.jsonl): 98 not
+commitments, 14 real ones (8 offer, 4 promise, 1 conditional, 1 guarantee) that both whole-window readers had missed;
+1 quote not found in its letter. The steward spot-checked 6 verdicts and agreed with 5; the sixth, an intention
+inside a permission request, is defensible either way. The 14 join gold: **gold-v2 = 246** (sha256 7341927c…).
+
+| Reader | Entries | Matched gold-v2 | Precision | Recall |
+|---|---|---|---|---|
+| heartbeat (bounded, its own state, Haiku 4.5) | 130 | 32 | 0.25 | 0.13 |
+| Claude subagent (every letter read whole) | 170 | 168 | 0.99 | 0.68 |
+| Codex (every letter read whole) | 231 | 186 | 0.81 | 0.76 |
+
+Under the quote rule the readers' agreement is 0.560 (stamped line rule: 0.591). Codex's precision falls from 0.93
+(line rule) to 0.81 because some of its entries are near a gold item but quote different words.
+
+**Reading.** On rung 1 the bounded investigator found far fewer promises than readers holding every letter, and most
+of what it recorded were requests, reports or notices. Sut'i's same-family hand reading (7–11 of 30) agrees with
+0.25. It also found 14 real commitments that both whole-window readers missed. **This does not answer the founding
+question:**
+- the carrier differs (Haiku 4.5 against frontier readers);
+- the investigator read whole letters, not handles;
+- no list of opened letters exists, so recall can't separate "missed" from "not read";
+- it is n = 1.
+
+Rung 2 needs a whole-window control on the same carrier, or the same carrier as the bounded reader, before any claim
+about bounded minds.

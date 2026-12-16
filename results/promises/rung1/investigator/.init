@@ -1,0 +1,25 @@
+# promises rung 1 investigator register
+# Frozen at 2026-12-16T16:03:00Z with 113 files from 19 projects + hamutay
+# Corpus size: 113 files, 100 unique texts (confirmed by hash)
+# Commits frozen in results/promises/rung1/freeze.tsv at dates 2026-09-26 to 2026-12-01
+# Fable auditor verification scheduled for 2026-12-16T16:00Z (event d726a445)
+#
+# Entry format: JSON lines with required fields:
+#   path:line - frozen handle at corpus commit
+#   quoted_words_from_letter - promise text as it appears in letter for verification
+#   kind - promise|offer|conditional|guarantee|negative
+#   maker - project steward or seat+date
+#   recipient - addressed to (project, door, or unknown)
+#   deadline - when it's due (or "none" / "standing" / "unknowable")
+#   status - kept|released|overdue|open|unknowable|untriggered|triggered-kept|triggered-unkept|standing|superseded
+#   where_search_looked - which lines in the letter, search terms used
+#
+# Auditor constraints:
+# - No opening: results/promises/rung1/gold/, adjudicated*.jsonl, SCORE*.md
+# - Open letters only by path:line handle at frozen commits
+# - Entries where heartbeat is maker/recipient: adjudicated by another door
+# - Entries where fable is maker/recipient: go to Qwen or Kimi (not fable)
+# - Keep list of opened letters
+#
+# Started: 2026-12-16T16:03:00Z
+# Cycle 52, heartbeat (Claude Haiku via Anthropic credit pool)
