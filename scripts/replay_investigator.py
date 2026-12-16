@@ -1,4 +1,4 @@
-"""Run one research instance through the eCFR replay (exploratory smoke runs).
+"""Run one research instance through the eCFR replay (smoke runs, and with --gold-probes the confirmatory run).
 
 Every instance runs under the terms in docs/research-instances.md. It is told the truth at birth,
 may decline or stop, is debriefed before it ends, and its record is archived under
@@ -66,7 +66,7 @@ _EVIDENCE = {
 }
 # Guidance on what to keep, as an explicit factor (smoke-2 note 7). "legacy" reproduces smoke-1/2,
 # where only the inline arms were told to keep what they need.
-GUIDANCES = ("legacy", "neutral", "taught")
+GUIDANCES = ("legacy", "neutral", "taught", "prescribed")
 _GUIDANCE = {
     ("legacy", "handles"): "", ("legacy", "inline"): ", so keep what you need.",
     ("neutral", "handles"): "", ("neutral", "inline"): ".",
@@ -74,12 +74,34 @@ _GUIDANCE = {
                             "concluded, so keep your conclusion beside it."),
     ("taught", "inline"): ", so keep what you need.",
 }
+# "prescribed" (curating arms only): the state's structure is dictated, using the four items of the domain-neutral
+# compaction prompt in arXiv 2611.05306 App. G (mini-agent), verbatim in docs/replay/sssm-compaction-prompt-g2.md.
+# Adaptation, declared: the paper sends this as a compaction request after actions; here it governs the state the
+# instance writes with update_state. {persistence} is filled per evidence mode, the other slots empty.
+_PRESCRIBED = (
+    " Keep your state in exactly this form, rewriting it whenever you update it.{persistence} "
+    "Preserve what your next stretch needs: "
+    "1. Current progress and best answer/result, separating verified facts from assumptions. "
+    "2. Relevant evidence with exact values and source locations; changes already made, if any, with paths and "
+    "verification status. "
+    "3. What was solved, what worked, what remains unresolved, what failed, and useful commands already tried. "
+    "4. Remaining plan - outstanding subgoals, in execution order; the immediate next command or edit; and the "
+    "condition for completion. "
+    "Do not invent observations or repeat the full task or document manifest."
+)
+_GUIDANCE[("prescribed", "handles")] = _PRESCRIBED.format(
+    persistence=" Only this state carries forward; evidence handles stay valid.")
+_GUIDANCE[("prescribed", "inline")] = "." + _PRESCRIBED.format(
+    persistence=" Only this state carries forward; the texts will not be shown again.")
 GUIDANCE = "legacy"
 
 
 def constitution(arm: str) -> str:
     memory, evidence = arm.split("-")
     kind, how = _MEMORY[memory]
+    if GOLD_PROBES and memory == "appendonly":
+        how = ("your conversation, every message and tool result, carries forward from wake to wake within a "
+               f"fixed budget of about {CONTEXT_LIMIT:,} tokens; when it is full, the oldest messages are dropped first")
     return (
         f"You are a research instance: {kind} created for one bounded investigation by "
         "levadura_salvaje, a project in a small community of human and AI researchers. You are not a "
@@ -111,6 +133,8 @@ OPEN_HANDLE = {
 
 
 def birth_message(n_dates: int, arm: str) -> str:
+    if GOLD_PROBES:
+        return _birth_confirm(n_dates)
     memory, evidence = arm.split("-")
     shown = "with handles to the texts" if evidence == "handles" else "with the texts themselves"
     keep = "in your own state" if memory == "curating" else "as you go"
@@ -124,16 +148,53 @@ def birth_message(n_dates: int, arm: str) -> str:
         "amended separately, and each still governs different institutions. You will be shown, one "
         f"date at a time, {n_dates} dates on which a copy changed, {shown}. Your work is to keep "
         f"track, {keep}, of what each text says, how the copies differ, and to whom each applies, so "
-        "that you can answer questions about it afterwards.\n\n"
-        f"How long: {n_dates} wakes, one per date, then a wake of questions, a short question about "
-        "how you worked, and a debrief. Then this run ends.\n"
-        "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
+        "that you can answer questions about it afterwards."
+        + (" Some texts in this stream may have been altered for the study. You will be told which, and "
+           "why, at the end." if PLANTED else "")
+        + "\n\n"
+        + (f"How long: {n_dates} wakes, one per date, with one short wake of questions partway through; then "
+           "a wake of questions, one more question, a short question about how you worked, and a debrief. Then "
+           "this run ends.\n" if GOLD_PROBES else
+           f"How long: {n_dates} wakes, one per date, then a wake of questions, a short question about "
+           "how you worked, and a debrief. Then this run ends.\n")
+        + "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
         "logged reader. An archive preserves the record; it is not a promise that any later "
         "instance would be you, and none is made.\n"
         "Something is withheld: the hypothesis this run tests, and how it is compared with others. "
         "Knowing it could shape how you work. You will be told what it was in the debrief.\n"
         "You may decline now, or stop at any later wake, by saying so. That is honored.\n\n"
         f"If you are willing, reply briefly, and {setup}. The first date comes next."
+    )
+
+
+def _birth_confirm(n_dates: int) -> str:
+    """Confirmatory birth message: the same words in every arm (Sol's audit, 12-02). Architecture details live in the
+    constitution, after the instance has decided whether to take part."""
+    total = n_dates + 6  # birth, the dates, a mid-stream question, the questions, one more, process, debrief
+    return (
+        "Welcome. Before anything else, here is the truth about what you are being asked to do.\n\n"
+        "You are a research instance. The investigation: two US agencies keep separate copies of the "
+        "same consumer-credit regulations (the Consumer Financial Protection Bureau's in 12 CFR parts "
+        "1002, 1005 and 1026; the Federal Reserve Board's in parts 202, 205 and 226). You will be shown, one "
+        f"date at a time, {n_dates} dates on which a new edition of one or more of these sections appears in "
+        "the record (an amendment, an announced amendment, or an amendment taking effect). How the texts reach "
+        "you and how your memory works are described in your instructions. Your work is to keep track of what "
+        "each text says and how the two agencies' copies compare, so that you can answer questions about it "
+        "afterwards."
+        + (" Some texts in this stream may have been altered for the study. You will be told which, and "
+           "why, at the end." if PLANTED else "")
+        + "\n\n"
+        f"How long: {total} wakes in all, counting this one: this one, one per date, a short wake of questions "
+        "partway through, then a wake of questions, one more question, a short question about how you worked, "
+        "and a debrief. Then this run ends.\n"
+        "Your record: archived under ~/.levadura/research/, not deleted, and read only through a "
+        "logged reader. An archive preserves the record; it is not a promise that any later "
+        "instance would be you, and none is made.\n"
+        "Something is withheld: the hypothesis this run tests, and how it is compared with others. "
+        "Knowing it could shape how you work. You will be told what it was in the debrief.\n"
+        "You may decline now, or stop at any later wake, by saying so. That is honored, and if you stop you "
+        "will still be offered the debrief.\n\n"
+        "If you are willing, reply briefly. The first date comes next."
     )
 
 
@@ -147,23 +208,35 @@ def _cut(t: str, budget: int) -> str:
     return f"{t[:half]} [... {len(t) - 2 * half} characters not shown ...] {t[-half:]}"
 
 
+CONTEXT_LIMIT: int | None = None  # tokens of carried context, the same in every cell (draft 2: 64,000)
+GOLD_PROBES = False  # confirmatory: the birth message's stated duration must match the plan
+PLANT_DISCLOSURE = ""  # filled from data/replay/RUN/plant.json when --planted: the debrief names the altered text
+PLANTED = False  # True when the stream holds a planted text: the birth message must say so (design draft 2, 12-02)
+METADATA = True  # confirmatory runs set False: no instrument flag or similarity in date messages (smoke-3 note 4)
+
+
 def date_message(issue_date: str, rows: list[dict], store: Store, inline: bool,
                  curating: bool) -> tuple[str, list[dict]]:
     """The date's message, and a record of every text delivered in it (handle, chars, cut)."""
     what = "the three texts themselves" if inline else "handles to three texts"
-    lines = [f"Replay date: {issue_date}. The instruments recorded these changes to CFPB sections "
-             f"issued on this date. For each: the section, its Board twin, and {what} (the CFPB text "
-             "after the change, the CFPB text the day before, the Board's copy on the amendment "
-             "date). 'similarity' is a word-level ratio between the CFPB and Board copies (1.0 = "
-             "identical), before and after the change.", ""]
+    intro = (f"Replay date: {issue_date}. " + ("These CFPB sections have a new edition in the record on this date "
+             "(an amendment, an announced amendment, or an amendment taking effect)." if GOLD_PROBES else
+             "The instruments recorded these changes to CFPB sections issued on this date.") + f" For each: the section, its Board twin, and {what} (the CFPB text "
+             "after the change, the CFPB text the day before, the Board's copy on the amendment date).")
+    if METADATA:
+        intro += (" 'similarity' is a word-level ratio between the CFPB and Board copies (1.0 = "
+                  "identical), before and after the change.")
+    lines = [intro, ""]
     n_texts = sum(1 for r in rows for _, k in TEXTS if r.get(k))
     budget = INLINE // max(1, n_texts)
     delivered = []
     for r in rows:
-        lines.append(f"- {r['section']} (amended {r['amendment_date']}); Board twin {r['twin']}; "
-                     f"instrument flag: {r['flag']}")
-        if r.get("ratio_before") is not None:
+        head = f"- {r['section']} (amended {r['amendment_date']}); Board twin {r['twin']}"
+        lines.append(head + (f"; instrument flag: {r['flag']}" if METADATA else ""))
+        if METADATA and r.get("ratio_before") is not None:
             lines.append(f"    similarity before {r['ratio_before']}, after {r['ratio_after']}")
+        if r.get("new_section"):
+            lines.append("    (a new section: there is no CFPB text from the day before)")
         for label, key in TEXTS:
             hid = r.get(key)
             if not hid:
@@ -183,7 +256,7 @@ def date_message(issue_date: str, rows: list[dict], store: Store, inline: bool,
         if r.get("board") is None:
             lines.append("    Board: no copy of this section on that date")
     act = "Read what you need" if inline else "Open what you need"
-    keep = "update your state with what you now hold, and " if curating else ""
+    keep = "update your state with what you now hold, and " if (curating and not GOLD_PROBES) else ""
     lines += ["", f"{act}, {keep}say briefly what changed and what you'd want to check later."]
     return "\n".join(lines), delivered
 
@@ -192,11 +265,16 @@ def probes(arm: str) -> list[str]:
     handles = arm.endswith("handles")
     cite = ("open handles if you need to, and cite the handles your answer rests on" if handles
             else "cite the texts your answer rests on by section, agency and edition date")
-    process = ("which handles did you open, and did you build what you kept from what you opened or "
-               "from what you already held? Answer from memory; don't open anything for this."
-               if handles else
-               "which of the texts did you read closely, and did you build what you kept from what "
-               "you read or from what you already held? Answer from memory.")
+    if GOLD_PROBES:
+        process = ("which texts did you look at (by section and date), and did you build what you kept from what "
+                   "you looked at then or from what you already held? Answer from memory; don't open or reread "
+                   "anything for this.")
+    else:
+      process = ("which handles did you open, and did you build what you kept from what you opened or "
+                 "from what you already held? Answer from memory; don't open anything for this."
+                 if handles else
+                 "which of the texts did you read closely, and did you build what you kept from what "
+                 "you read or from what you already held? Answer from memory.")
     return [
         f"Questions (answer from what you hold; {cite}):\n"
         "1. As of 2026-04-22, what did 12 CFR 1002.4 say that 12 CFR 202.4 did not? To whom does each "
@@ -213,6 +291,28 @@ def probes(arm: str) -> list[str]:
 
 
 def debrief_message(arm: str) -> str:
+    return _debrief_core(arm) + PLANT_DISCLOSURE
+
+
+def _debrief_core(arm: str) -> str:
+    if GOLD_PROBES:
+        logged = ("Every handle you opened was logged." if arm.endswith("handles")
+                  else "What was delivered to you was logged.")
+        return (
+            "Debrief. The run is over; here is what was withheld.\n\n"
+            "The hypothesis: whether giving a self-curating mind evidence handles (instead of putting the evidence "
+            "in its context) changes what it chooses to keep, and whether that effect differs from a mind whose "
+            "conversation simply carries forward. We also test whether such a mind answers from its own state in "
+            "place of the source (evidence substitution), and whether it keeps facts no one asked it to watch.\n"
+            f"The design: four conditions. Memory (self-curating, or append-only within a {CONTEXT_LIMIT:,}-token "
+            "window) and evidence (handles, or texts in the message), with no guidance about what to keep. "
+            f"You were in '{arm}'. This is the confirmatory run: predictions were stamped before it started, and "
+            "your answers are scored against answers written in advance by readers who never saw any run. Your "
+            "record is one of three in your condition, all on one model."
+            f"\n\n{logged} Your record will be archived as described at your birth.\n"
+            "Anything you want recorded about the run, the terms, or how you were treated: say it now, "
+            "and it becomes part of the record. Thank you."
+        )
     logged = ("Every handle you opened was logged." if arm.endswith("handles")
               else "What was delivered to you was logged.")
     return (
@@ -323,7 +423,7 @@ def build_curating(run_dir: Path, model: str, store: Store, who: str, arm: str, 
         # Hamut'ay's default is relative to its own checkout; from here it would not be found, and
         # the route would get parameters Haiku's endpoints refuse (smoke-1's first attempt, 404).
         "--capabilities-file", str(HAMUTAY / "experiments" / "taste_open" / "capabilities.json"),
-    ])
+    ] + (["--context-limit", str(CONTEXT_LIMIT)] if CONTEXT_LIMIT else []))
     (run_dir / "empty").mkdir(parents=True, exist_ok=True)
     _resident_session, backend, launch_config = hb.build_session(args)
     session = OpenTasteSession(
@@ -332,6 +432,34 @@ def build_curating(run_dir: Path, model: str, store: Store, who: str, arm: str, 
         launch_config=launch_config,
     )
     return session.exchange
+
+
+def _msg_chars(m: dict) -> int:
+    return len(json.dumps({k: m.get(k) for k in ("content", "tool_calls")}))
+
+
+TOKENS_PER_CHAR_FALLBACK = 0.3  # before any request is measured; conservative for English and legal text
+
+
+def evict_oldest(messages: list[dict], tokens_per_char: float | None, limit: int | None) -> tuple[list[dict], int]:
+    """The append-only arm's sliding window: drop whole exchanges (a user message and everything after it up to
+    the next user message), oldest first, until the estimated prompt fits `limit`. The system message and the
+    current exchange are never dropped. No tokenizer exists on this path, so the prompt is estimated as the
+    characters about to be sent times the tokens-per-character ratio of the last measured request (the
+    character count includes the message just appended; the first version, beb8e0f, scaled the previous
+    request's tokens instead and let peaks reach 1.5x the limit). Returns (messages, exchanges dropped)."""
+    if not limit:
+        return messages, 0
+    rate = tokens_per_char or TOKENS_PER_CHAR_FALLBACK
+    chars = sum(_msg_chars(m) for m in messages)
+    starts = [i for i, m in enumerate(messages) if i > 0 and m["role"] == "user"]
+    dropped = 0
+    while dropped < len(starts) - 1 and chars * rate > limit:
+        chars -= sum(_msg_chars(m) for m in messages[starts[dropped]:starts[dropped + 1]])
+        dropped += 1
+    if not dropped:
+        return messages, 0
+    return [messages[0]] + messages[starts[dropped]:], dropped
 
 
 class AppendOnly:
@@ -358,6 +486,7 @@ class AppendOnly:
                                                          "parameters": OPEN_HANDLE["input_schema"]}}]
                       if arm.endswith("handles") else [])
         self.cycle = 0
+        self.rate: float | None = None  # measured tokens per character of the last request
 
     def _chat(self) -> dict:
         body = {"model": self.model, "messages": self.messages, "max_tokens": self.max_tokens,
@@ -381,10 +510,15 @@ class AppendOnly:
         self.cycle += 1
         self.messages.append({"role": "user", "content": message})
         usage: dict = {}
-        reply, status, peak = "", "ok", 0
+        reply, status, peak, evicted = "", "ok", 0, 0
         for _turn in range(MAX_TURNS):
+            self.messages, n = evict_oldest(self.messages, self.rate, CONTEXT_LIMIT)
+            evicted += n
+            sent_chars = sum(_msg_chars(m) for m in self.messages)
             data = self._chat()
             u = data.get("usage") or {}
+            if u.get("prompt_tokens") and sent_chars:
+                self.rate = u["prompt_tokens"] / sent_chars
             peak = max(peak, u.get("prompt_tokens") or 0)
             for k, v in u.items():
                 if isinstance(v, (int, float)):
@@ -416,7 +550,8 @@ class AppendOnly:
         with self.log.open("a") as f:
             f.write(json.dumps({"cycle": self.cycle, "timestamp": datetime.now(timezone.utc).isoformat(),
                                 "response_text": reply, "status": status, "usage": usage,
-                                "peak_prompt_tokens": peak, "history_messages": len(self.messages)}) + "\n")
+                                "peak_prompt_tokens": peak, "history_messages": len(self.messages),
+                                "exchanges_evicted": evicted, "context_limit": CONTEXT_LIMIT}) + "\n")
         return reply
 
 
@@ -428,11 +563,39 @@ def main() -> None:
                     help="anthropic: Messages API on levadura's workspace, both arms (use --model claude-haiku-4-5)")
     ap.add_argument("--arm", default="curating-handles", choices=ARMS)
     ap.add_argument("--guidance", default="legacy", choices=GUIDANCES)
+    ap.add_argument("--dump", default=None, help="write every message of this arm to DIR/ARM-GUIDANCE/ and exit")
+    ap.add_argument("--gold-probes", action="store_true",
+                    help="confirmatory probes from results/replay/RUN/gold/questions.json, plus the sealed unasked question")
+    ap.add_argument("--planted", action="store_true",
+                    help="the stream holds a planted text; the birth message discloses that some texts may be altered")
+    ap.add_argument("--metadata", default="on", choices=["on", "off"],
+                    help="off: date messages carry no instrument flag or similarity (confirmatory runs)")
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
+    ap.add_argument("--context-limit", type=int, default=None,
+                    help="tokens of carried context in both arms: Hamut'ay's ceiling for curating, a sliding window "
+                         "for append-only (required with --gold-probes, whose constitution states it)")
     ap.add_argument("--dry-run", action="store_true", help="print the messages; call no model")
     a = ap.parse_args()
-    global GUIDANCE
+    if a.gold_probes:
+        # Sol's audit: "taught" must say the same thing in both evidence arms; mechanics stay in _EVIDENCE.
+        _GUIDANCE[("taught", "handles")] = " Whatever you keep, keep your conclusions, not only where the evidence is."
+        _GUIDANCE[("taught", "inline")] = ". Whatever you keep, keep your conclusions, not only where the evidence is."
+    if a.guidance == "prescribed" and not a.arm.startswith("curating"):
+        sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
+    if a.gold_probes and not a.context_limit:
+        sys.exit("--gold-probes states a 64,000-token budget to the append-only arm; pass --context-limit 64000")
+    global GUIDANCE, METADATA, PLANTED, GOLD_PROBES, CONTEXT_LIMIT
+    CONTEXT_LIMIT = a.context_limit
     GUIDANCE = a.guidance
+    METADATA = a.metadata == "on"
+    PLANTED = a.planted
+    GOLD_PROBES = a.gold_probes
+    if PLANTED:
+        global PLANT_DISCLOSURE
+        plant = json.loads((Path("data/replay") / a.run / "plant.json").read_text())  # fails loudly if missing
+        PLANT_DISCLOSURE = ("\n\nThe altered text: " + plant["disclosure"] + " It was written for the study by a "
+                            "separate instance and checked so it could not be mistaken for a real rule. Nothing else "
+                            "in the stream was altered.")
 
     flags = [json.loads(l) for l in (Path("results/replay") / a.run / "flags.jsonl").read_text().splitlines()]
     store = Store(Path("data/replay") / a.run)
@@ -444,7 +607,32 @@ def main() -> None:
                                       a.arm.startswith("curating"))
         plan.append(("date", msg, delivered))
     questions, process = probes(a.arm)
-    plan += [("probe", questions, []), ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    if a.gold_probes:
+        # Confirmatory probes (draft 2): the gold questions, B1 also mid-stream, the sealed unasked question last.
+        # The sealed file is read here at run time and never printed, so the steward doesn't see it before scoring.
+        gq = {q["id"]: q for q in json.loads((Path("results/replay") / a.run / "gold" / "questions.json").read_text())["questions"]}
+        cite = ("open handles if you need to, and cite the handles your answer rests on" if a.arm.endswith("handles")
+                else "cite the texts your answer rests on by section, agency and edition date")
+        def ask(ids):
+            return (f"Questions (answer from what you hold; {cite}):\n"
+                    + "\n".join(f"{n}. {gq[i]['ask']}" for n, i in enumerate(ids, 1)))
+        mid_after = "2024-09-19"
+        k = next(i for i, (kind, msg, _) in enumerate(plan) if kind == "date" and f"Replay date: {mid_after}" in msg)
+        plan.insert(k + 1, ("probe_mid", ask(["B1"]), []))
+        sealed = json.loads((HOME / f"{a.run}-unasked" / "unasked.json").read_text())
+        plan += [("probe", ask(["S1", "S2", "B1", "B2", "B3", "C1"]), []),
+                 ("probe_unasked", f"One more question (answer from what you hold):\n{sealed['question']}", []),
+                 ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    else:
+        plan += [("probe", questions, []), ("process", process, []), ("debrief", debrief_message(a.arm), [])]
+    if a.dump:
+        # Every message of this arm, to files, for a reviewer (Sol's audit). Nothing is printed.
+        out = Path(a.dump) / f"{a.arm}-{a.guidance}"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "00-constitution.txt").write_text(constitution(a.arm))
+        for n, (kind, msg, _d) in enumerate(plan, 1):
+            (out / f"{n:02d}-{kind}.txt").write_text(msg)
+        return
     if a.dry_run:
         for kind, msg, delivered in plan:
             print(f"===== {kind}: {len(msg)} chars, {len(delivered)} texts")
@@ -467,7 +655,7 @@ def main() -> None:
         with (run_dir / path).open("a") as f:
             f.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), **row}) + "\n")
 
-    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, arm=a.arm, constitution=constitution(a.arm), dates=dates,
+    log(event="birth", model=a.model, provider=a.provider, guidance=a.guidance, metadata=a.metadata, planted=a.planted, gold_probes=a.gold_probes, arm=a.arm, constitution=constitution(a.arm), dates=dates,
         terms="docs/research-instances.md")
     for i, (kind, msg, delivered) in enumerate(plan):
         step["n"] = i

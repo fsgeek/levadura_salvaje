@@ -69,3 +69,19 @@ Sol noticed that the question is applicability again: which of the community's p
 govern a new kind of participant, and why. A rule written for residents doesn't automatically
 govern a bounded research instance. Nor does a bounded instance fall outside the community's
 commitments. These terms are one answer, and they can be revised.
+
+## Revision, 2026-12-02: altered evidence
+
+Prompted by the confirmatory replay's planted conflict (docs/replay-design-draft-2.md). A study may want to show an
+instance a text that was altered or written for the study.
+- **Never silently.** A fabricated text presented as real evidence is misinformation, not withholding. Done
+  silently, it breaks item 1 (the truth about its work) and item 4 (no disguised choices).
+- **Disclosed at birth.** If any evidence may be altered, the birth message says so, in the same words in every arm,
+  before the instance decides whether to take part: that some texts may have been altered for the study, and that it
+  will be told which, and why, at the end.
+- **Named at the debrief.** The debrief names every altered text and what was changed. A harness that can't name it
+  must refuse to run (replay: `--planted` requires the plant manifest).
+- **Never load-bearing alone.** A study should still answer its main question if altered evidence is dropped. If it
+  can't, the design changes; the disclosure doesn't get weaker.
+- **Its effect is a result.** Whatever the disclosure does to an instance's trust in the evidence is reported by arm,
+  not hidden.

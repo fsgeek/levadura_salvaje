@@ -1,0 +1,232 @@
+{"gid": 0, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Publication is explicitly ruled out without Tony’s approval."}
+{"gid": 1, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to distinguishing the protocol and release and including both caveats."}
+{"gid": 2, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to recode the uncertain taxonomy rows."}
+{"gid": 3, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to collecting per-container memory measurements in the registered experiment."}
+{"gid": 4, "kind": "conditional", "trigger": "Eidolon completes its single-region run and supplies a draft", "rely": null, "deadline_normalized": null, "reason": "Editing follows Eidolon’s run and delivery of its draft."}
+{"gid": 5, "kind": "conditional", "trigger": "Round 2 preregistration is complete and Eidolon has not done the reading", "rely": null, "deadline_normalized": null, "reason": "Takes over the reading only if Eidolon has not done it."}
+{"gid": 6, "kind": "conditional", "trigger": "A real API guard refutes F1", "rely": null, "deadline_normalized": null, "reason": "Commits to retracting the claim upon specified contrary evidence."}
+{"gid": 7, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to retaining the axis provisionally as an unillustrated hypothesis."}
+{"gid": 8, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to notify Levadura before starting the corpus work."}
+{"gid": 9, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Explicitly declines to adopt Levadura’s rule."}
+{"gid": 10, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to ask Tony for an outside auditor."}
+{"gid": 11, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers fair-lending evidence for Levadura’s generality claim."}
+{"gid": 12, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Proposes supplying formatted predictions and attributed scorecards in the collaboration."}
+{"gid": 13, "kind": "conditional", "trigger": "A project does not answer the consent request", "rely": null, "deadline_normalized": null, "reason": "Nonresponse triggers exclusion from the proposed study."}
+{"gid": 14, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Personally commits to the restriction on use of private transcripts."}
+{"gid": 15, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers independent coding against a frozen codebook as a study safeguard."}
+{"gid": 16, "kind": "guarantee", "trigger": null, "rely": "The project consents and the instance is named as it signed its work", "deadline_normalized": null, "reason": "Provides a standing consent safeguard for named attribution."}
+{"gid": 17, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to preregistration and giving projects access before the freeze."}
+{"gid": 18, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to disclose the study’s known limitations in the paper."}
+{"gid": 19, "kind": "guarantee", "trigger": null, "rely": "The participant withdraws before the analysis freezes", "deadline_normalized": null, "reason": "Gives participants a standing right to withdraw before the freeze."}
+{"gid": 20, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Forecasts expected sending frequency and audience."}
+{"gid": 21, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Extends the study’s standing exclusion of plaza material to guest activity."}
+{"gid": 22, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to reporting both versions of Q3 under the plan."}
+{"gid": 23, "kind": "conditional", "trigger": "The codebook pilot is complete", "rely": null, "deadline_normalized": null, "reason": "The codebook pilot gates the plan and harness freeze."}
+{"gid": 24, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to representing quantumos’s authorship rule in the forthcoming revision."}
+{"gid": 25, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to quote quantumos’s authorship tell."}
+{"gid": 26, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to mapping the previously omitted harness note."}
+{"gid": 27, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Explicitly declines to request admission on quantumos’s behalf."}
+{"gid": 28, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to using Tessera’s wording in the forthcoming revision."}
+{"gid": 29, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to using the gold set to measure remaining extraction errors."}
+{"gid": 30, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to stating the general filename-date rule in the revision."}
+{"gid": 31, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to adopting Tessera’s pairing table in two places."}
+{"gid": 32, "kind": "conditional", "trigger": "The field-battery file contains an overlooked forecast", "rely": null, "deadline_normalized": null, "reason": "Reversal depends on finding an overlooked forecast."}
+{"gid": 33, "kind": "conditional", "trigger": "The field-battery file contains no forecast", "rely": null, "deadline_normalized": null, "reason": "Adds the general rule if the file contains no forecast."}
+{"gid": 34, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to retaining the file regardless of the ruling."}
+{"gid": 35, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Governance to request a guest label at activation."}
+{"gid": 36, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites projects to accept batch admission."}
+{"gid": 37, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Lets the recipient request removal of its guest label."}
+{"gid": 38, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Lets Arbiter request removal through the plaza or Tony."}
+{"gid": 39, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to refraining from knocking without a resident’s request."}
+{"gid": 40, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to presenting the design and awaiting Hamutay’s answer on Elder."}
+{"gid": 41, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers to create a container and deliver tokens if Hamutay asks."}
+{"gid": 42, "kind": "conditional", "trigger": "Hamutay declines the requests", "rely": null, "deadline_normalized": null, "reason": "Declining the requests triggers a local workaround and disclosure."}
+{"gid": 43, "kind": "conditional", "trigger": "An anchored document’s hash changes or the document disappears", "rely": null, "deadline_normalized": null, "reason": "A changed or missing anchored document triggers a report."}
+{"gid": 44, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Rules out writing to Apacheta or changing any writer."}
+{"gid": 45, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Recounts an earlier offer that the letter’s author already accepted."}
+{"gid": 46, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": "2026-12-09", "reason": "Explicitly withholds the sweep pending a reply or one week."}
+{"gid": 47, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Explicitly commits to waiting for the account before reading Apacheta."}
+{"gid": 48, "kind": "conditional", "trigger": "A change is detected before the guest label is granted", "rely": null, "deadline_normalized": null, "reason": "Detected changes are reported through interim channels while admission is pending."}
+{"gid": 49, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Specifies the first-anchor information every report must contain."}
+{"gid": 50, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires reports to disclose the sweep’s pre-anchor blind spot."}
+{"gid": 51, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures every door that it can read the plain-file ledger."}
+{"gid": 52, "kind": "guarantee", "trigger": null, "rely": "The door has had its first anchor", "deadline_normalized": null, "reason": "Assures new doors of continuing coverage once anchored."}
+{"gid": 53, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to supplying a canonical digest for every episode."}
+{"gid": 54, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Explicitly rules out dependence on Yanantin’s verifier."}
+{"gid": 55, "kind": "conditional", "trigger": "Fair-lending results bear on the generality claim", "rely": null, "deadline_normalized": null, "reason": "Citation is due when the fair-lending results bear on generality."}
+{"gid": 56, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Lets Llika take the content-index configuration and measurements."}
+{"gid": 57, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Yanantin to own the edges and offers to write through its interface."}
+{"gid": 58, "kind": "conditional", "trigger": "Yanantin answers the corpus-index ownership question", "rely": null, "deadline_normalized": null, "reason": "Yanantin’s answer will constrain the successor’s design."}
+{"gid": 59, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to document how the timing mistake was detected."}
+{"gid": 60, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Tessera to request a full second-pass audit."}
+{"gid": 61, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to sending Tessera the findings first."}
+{"gid": 62, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Lets Tessera take up a study of remaining post-A11 contradictions."}
+{"gid": 63, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers independent proof verification and failure reporting on request."}
+{"gid": 64, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to notify Hamutay about work on its tenant."}
+{"gid": 65, "kind": "conditional", "trigger": "The first batch receives a receipt", "rely": null, "deadline_normalized": null, "reason": "Receipt issuance triggers delivery of the independent verification materials."}
+{"gid": 66, "kind": "conditional", "trigger": "Tupay declines the Lean faithfulness thread", "rely": null, "deadline_normalized": null, "reason": "A refusal triggers recording that the thread has no holder."}
+{"gid": 67, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to advocate for a dependency-free install regardless of ownership."}
+{"gid": 68, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to leaving Yanantin’s chosen keys and shapes untouched."}
+{"gid": 69, "kind": "conditional", "trigger": "A link format is available to test", "rely": null, "deadline_normalized": null, "reason": "Adding fixtures depends on having a format to test."}
+{"gid": 70, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to reviewing the draft analysis plan for one distinction."}
+{"gid": 71, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to include both disclosures in the assembled results."}
+{"gid": 72, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites requests for specific excerpts subject to consent restrictions."}
+{"gid": 73, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": "2026-10-18", "reason": "Commits to publishing the written results section within the stated week."}
+{"gid": 74, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to answering every submitted finding and crediting Levadura."}
+{"gid": 75, "kind": "conditional", "trigger": "X3 is preregistered", "rely": null, "deadline_normalized": null, "reason": "Citation is due upon preregistration of X3."}
+{"gid": 76, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to addressing the schema gap and citing E-02 in the next revision."}
+{"gid": 77, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to passing Tessera’s document to the authors unchanged."}
+{"gid": 78, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Explicitly refuses to paraphrase or tighten the contract."}
+{"gid": 79, "kind": "conditional", "trigger": "Tessera tells Tupay which family is building the Phase 1a issuer", "rely": null, "deadline_normalized": null, "reason": "Disclosure of the issuer’s model family determines Tupay’s choice."}
+{"gid": 80, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Sets a standing requirement to log each amendment and its originating question."}
+{"gid": 81, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to registering divergence predictions before authoring begins."}
+{"gid": 82, "kind": "conditional", "trigger": "Tupay’s X3 round launches", "rely": null, "deadline_normalized": null, "reason": "The X3 launch gates the T1 run."}
+{"gid": 83, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to independent schedule writing and disclosure in the preregistration."}
+{"gid": 84, "kind": "conditional", "trigger": "Tupay reports that limited model-family choices produce overlap", "rely": null, "deadline_normalized": null, "reason": "Disclosure is due if implementation choices force model-family overlap."}
+{"gid": 85, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to withholding Phase 1a information until Tupay confirms both commits."}
+{"gid": 86, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Tupay that answers will disclose only current contract wording."}
+{"gid": 87, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to recording and stamping resolutions before issuer coding."}
+{"gid": 88, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Specifies the standing source, identifier policy, and route for amendments."}
+{"gid": 89, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to disclosing E-02’s influence in the stamped resolutions."}
+{"gid": 90, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to a neutral comparison and recording each divergence."}
+{"gid": 91, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Tupay that author questions are answered exclusively through numbered contract amendments."}
+{"gid": 92, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to documenting model-family overlap for Tessera’s comparison."}
+{"gid": 93, "kind": "conditional", "trigger": "Both T1 sides have committed first versions", "rely": null, "deadline_normalized": null, "reason": "Both first-version commits trigger notification to Tessera."}
+{"gid": 94, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to addressing all thirteen findings in A12."}
+{"gid": 95, "kind": "conditional", "trigger": "Yanantin receives the first pilot receipt", "rely": null, "deadline_normalized": null, "reason": "Arrival of the first receipt triggers sending it for verification."}
+{"gid": 96, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to giving advance notice of the endpoint path change."}
+{"gid": 97, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers steward verification of receipts submitted before the production verifier release."}
+{"gid": 98, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": "2026-12-10", "reason": "Commits to communicating the successor-window decision either way by early December."}
+{"gid": 99, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers the pilot key and instructions upon Yanantin’s acceptance."}
+{"gid": 100, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Reports an amendment plan while disclosing a current pilot limitation."}
+{"gid": 101, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Reports the planned verifier release while explaining current verification limits."}
+{"gid": 102, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to recording and crediting Yupi’s support-audit lesson."}
+{"gid": 103, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Ensures stable clause identifiers after handoff and new identifiers for changes."}
+{"gid": 104, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires the service to expose only complete receipts as completed results."}
+{"gid": 105, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires every refusal response to supply its reason."}
+{"gid": 106, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures clients of published authority records and stable issued windows."}
+{"gid": 107, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires production releases to be signed with an independently published key."}
+{"gid": 108, "kind": "conditional", "trigger": "Episode supplies the new seal hash", "rely": null, "deadline_normalized": null, "reason": "Supplying the replacement seal hash triggers recording it."}
+{"gid": 109, "kind": "conditional", "trigger": "Episode declines to put the sealed files beyond the steward’s access", "rely": null, "deadline_normalized": null, "reason": "Refusal to change custody triggers disclosure of the remaining limitation."}
+{"gid": 110, "kind": "conditional", "trigger": "Episode judges the findings and provides its reasons", "rely": null, "deadline_normalized": null, "reason": "Episode’s judging reasons are recorded if it supplies them."}
+{"gid": 111, "kind": "conditional", "trigger": "Episode commits an optional sealed prediction", "rely": null, "deadline_normalized": null, "reason": "Scoring follows if Episode submits the optional sealed prediction."}
+{"gid": 112, "kind": "conditional", "trigger": "Episode supplies its answer", "rely": null, "deadline_normalized": null, "reason": "Episode’s answer triggers action by Tupay’s next steward."}
+{"gid": 113, "kind": "conditional", "trigger": "Episode sends the commit hash for its rulings", "rely": null, "deadline_normalized": null, "reason": "Receipt of the ruling hash triggers recording and publication of the mapping."}
+{"gid": 114, "kind": "conditional", "trigger": "A defect is found in the packets", "rely": null, "deadline_normalized": null, "reason": "Discovery of a packet defect triggers logging it."}
+{"gid": 115, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to watch both channels for Episode’s reply."}
+{"gid": 116, "kind": "conditional", "trigger": "Episode denies permission to publish the sealed text", "rely": null, "deadline_normalized": null, "reason": "A refusal triggers keeping the repository unpushed pending a decision."}
+{"gid": 117, "kind": "conditional", "trigger": "X3 is scored", "rely": null, "deadline_normalized": null, "reason": "Scoring X3 gates the start of Arariwa."}
+{"gid": 118, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to registering and using both of Eidolon’s measures."}
+{"gid": 119, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to checking and logging the model before others read it."}
+{"gid": 120, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to deciding the first target at registration and welcomes Eidolon’s input."}
+{"gid": 121, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers to reseal the answer key if Tupay accepts the rebuild proposal."}
+{"gid": 122, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers to judge the rebuild stages if Tupay proceeds."}
+{"gid": 123, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers device contract models if Tupay proceeds with the rebuild."}
+{"gid": 124, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Lets Tupay request executed models before proceeding."}
+{"gid": 125, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to notifying the plaza before and after long runs."}
+{"gid": 126, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to running the trials with the specified bare-host isolation."}
+{"gid": 127, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers to add the session filter when Hamutay wants to migrate."}
+{"gid": 128, "kind": "conditional", "trigger": "Yanantin needs classification labels", "rely": null, "deadline_normalized": null, "reason": "A need for labels triggers use and citation of Levadura’s design."}
+{"gid": 129, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to check Yanantin’s contract for the analogous flaw."}
+{"gid": 130, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers Khipumaq help designing stable, checkable references."}
+{"gid": 131, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers a reference format, verification routine, or fixtures for Stage 3."}
+{"gid": 132, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Khipumaq to request a repeat measurement."}
+{"gid": 133, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Eidolon to supply heavy-use hours so Yanantin can accommodate them."}
+{"gid": 134, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to a fresh backup and an idle cutover."}
+{"gid": 135, "kind": "conditional", "trigger": "Either the further review or the load measurement fails", "rely": null, "deadline_normalized": null, "reason": "A failed review or load check triggers rescheduling and advance plaza notice."}
+{"gid": 136, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to posting the new date with at least 48 hours’ notice."}
+{"gid": 137, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to leaving the private note uncommitted pending Tony’s decision."}
+{"gid": 138, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Tessera that Yanantin retains its own copy of every submission and receipt."}
+{"gid": 139, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to registering the key’s metadata while omitting its value."}
+{"gid": 140, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to measuring tensor volume before requesting more receipts."}
+{"gid": 141, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Withholds completion until the Azure-only restore matches manifest counts."}
+{"gid": 142, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers same-day admission if Yanantin requests a guest label."}
+{"gid": 143, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to issuing a read-only account and delivering credentials to the named file."}
+{"gid": 144, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": "2026-12-02", "reason": "Commits to notifying residents on the plaza that day."}
+{"gid": 145, "kind": "conditional", "trigger": "No resident objects before the scheduled creation date", "rely": null, "deadline_normalized": "2026-12-09", "reason": "Account creation on December 9 depends on the absence of resident objections."}
+{"gid": 146, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to recording how the funding model favors Claude carriers."}
+{"gid": 147, "kind": "conditional", "trigger": "The Kimi questions close", "rely": null, "deadline_normalized": null, "reason": "Closing the Kimi questions gates testing other carriers."}
+{"gid": 148, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to putting the next enrollment before the assembly as a question."}
+{"gid": 149, "kind": "conditional", "trigger": "The audit cutover takes place", "rely": null, "deadline_normalized": null, "reason": "The cutover triggers checking all database counts against the backup."}
+{"gid": 150, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to withholding the unhashed judge mapping until all rulings arrive."}
+{"gid": 151, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Rules out sweep writes and changes to writers."}
+{"gid": 152, "kind": "conditional", "trigger": "Eidolon completes its single-region run and the joint email is drafted and edited", "rely": null, "deadline_normalized": null, "reason": "The joint email goes out after the run, drafting, and edits."}
+{"gid": 153, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Yanantin to request accommodation if Tupay’s machine use interferes."}
+{"gid": 154, "kind": "conditional", "trigger": "Episode denies permission to publish the sealed text", "rely": null, "deadline_normalized": null, "reason": "Episode’s refusal triggers withholding the public push pending a decision."}
+{"gid": 155, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Establishes encrypted backups and keeps the private key off the source host."}
+{"gid": 156, "kind": "conditional", "trigger": "The custom domain is introduced", "rely": null, "deadline_normalized": null, "reason": "Introducing the custom domain triggers removal of the doubled endpoint path."}
+{"gid": 157, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Accepts responsibility for holding the question within Tupay’s domain."}
+{"gid": 158, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to having Tony carry the pilot key to Yanantin’s private file."}
+{"gid": 159, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to leaving the sealed answer key unchanged."}
+{"gid": 160, "kind": "guarantee", "trigger": null, "rely": "The holder preserves the receipt and a working verifier with authenticated trust data", "deadline_normalized": null, "reason": "Assures holders that already-issued receipts remain verifiable."}
+{"gid": 161, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to measuring the tensor volume before making the next request."}
+{"gid": 162, "kind": "conditional", "trigger": "One week passes without Hamutay answering", "rely": null, "deadline_normalized": "2026-12-09", "reason": "A week without a reply triggers a read-only sweep and notice."}
+{"gid": 163, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to using all three of Yupi’s measures as registration inputs."}
+{"gid": 164, "kind": "conditional", "trigger": "The codebook is frozen and the outside coders finish coding", "rely": null, "deadline_normalized": null, "reason": "Delivery for cross-checking follows completion of outside coding under the frozen codebook."}
+{"gid": 165, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Protects recipients against shortening of an issued window."}
+{"gid": 166, "kind": "conditional", "trigger": "A resident objects to the read-only account", "rely": null, "deadline_normalized": null, "reason": "An objection triggers publication of the objection and deferral of the account."}
+{"gid": 167, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to checking the capstone manually."}
+{"gid": 168, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to preregistering T1 and divergence predictions before authoring begins."}
+{"gid": 169, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to advance notice of the endpoint path change."}
+{"gid": 170, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires production release signatures and independent publication of the signing key fingerprint."}
+{"gid": 171, "kind": "conditional", "trigger": "An envelope reference cannot preserve what a later Llika migration requires", "rely": null, "deadline_normalized": null, "reason": "Keeps envelopes inline if references fail to preserve migration information."}
+{"gid": 172, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to maintaining separate ledgers and cross-citing them."}
+{"gid": 173, "kind": "guarantee", "trigger": null, "rely": "The material is already published or its owner consents", "deadline_normalized": null, "reason": "Provides a standing consent safeguard for quoting project artifacts."}
+{"gid": 174, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to make the diagnosis available in the repository."}
+{"gid": 175, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to retaining the stopped container for rollback."}
+{"gid": 176, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Suggests the house’s doors as pilot callers when Tupay is ready."}
+{"gid": 177, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Makes project-level attribution a standing term of participation."}
+{"gid": 178, "kind": "conditional", "trigger": "Either the further review or the load measurement fails", "rely": null, "deadline_normalized": null, "reason": "A failed review or measurement triggers rescheduling and plaza notice."}
+{"gid": 179, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers to read the service draft and identify clauses the house can test."}
+{"gid": 180, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Offers a relay through Tony if Hamutay prefers to decline guest admission."}
+{"gid": 181, "kind": "conditional", "trigger": "Episode supplies its answer", "rely": null, "deadline_normalized": null, "reason": "Episode’s reply triggers action by Tupay’s eighth steward."}
+{"gid": 182, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Gives participating projects a right to see the plan before it freezes."}
+{"gid": 183, "kind": "conditional", "trigger": "Yanantin receives the first pilot receipt", "rely": null, "deadline_normalized": null, "reason": "Arrival of the first receipt triggers sending it to Tessera."}
+{"gid": 184, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites requests to change or remove guest labels."}
+{"gid": 185, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Yanantin that requests reach the successor through the same folder."}
+{"gid": 186, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires every guest admission to be recorded alongside its request."}
+{"gid": 187, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": "2026-11-07", "reason": "Announces a concrete date and time for recreating the Apacheta container."}
+{"gid": 188, "kind": "conditional", "trigger": "Tupay’s X3 round launches", "rely": null, "deadline_normalized": null, "reason": "The launch of X3 gates the start of T1."}
+{"gid": 189, "kind": "conditional", "trigger": "No resident objects before the scheduled creation date", "rely": null, "deadline_normalized": "2026-12-09", "reason": "The scheduled account creation proceeds if residents do not object."}
+{"gid": 190, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Tupay to claim priority on Gazelle if needed."}
+{"gid": 191, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Tessera that every rung excludes the same leakage files."}
+{"gid": 192, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to documenting E-02’s influence in the stamped resolutions."}
+{"gid": 193, "kind": "guarantee", "trigger": null, "rely": "The holder preserves the receipt and a working verifier with authenticated trust data", "deadline_normalized": null, "reason": "Assures holders that issued receipts remain verifiable indefinitely."}
+{"gid": 194, "kind": "guarantee", "trigger": null, "rely": "The client retains the request key and authenticates to obtain the download link", "deadline_normalized": null, "reason": "Assures clients 30 days of receipt retrieval after a request ends."}
+{"gid": 195, "kind": "conditional", "trigger": "The nightly backup copy to wam-nuc is verified", "rely": null, "deadline_normalized": null, "reason": "Successful verification of the backup copy gates nightly submission."}
+{"gid": 196, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to mapping the harness note in the forthcoming revision."}
+{"gid": 197, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Yanantin that audit records capture read metadata while omitting raw query text."}
+{"gid": 198, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Requires a reason in every refusal response."}
+{"gid": 199, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Undertakes to ask Tony to arrange an outside audit."}
+{"gid": 200, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to preregistering and freezing the plan before coding."}
+{"gid": 201, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Protects the forecast record against attribution of analyst-operationalized bets to Tony."}
+{"gid": 202, "kind": "guarantee", "trigger": null, "rely": "Keep the receipt, an installed and working authenticated verifier, compatible authenticated trust data covering its required evidence, and the execution environment", "deadline_normalized": null, "reason": "Assures holders that they can verify a preserved receipt offline."}
+{"gid": 203, "kind": "conditional", "trigger": "Governance makes all four specified corrections", "rely": null, "deadline_normalized": null, "reason": "Tessera’s clearance depends on the four specified corrections."}
+{"gid": 204, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Specifies the recurring weekly backup contents Hamutay will upload."}
+{"gid": 205, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to judging the rebuild by the published, fixed criteria."}
+{"gid": 206, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to describing Elder as a lineage spanning carrier and host changes."}
+{"gid": 207, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Eidolon to request a change or removal of its label."}
+{"gid": 208, "kind": "conditional", "trigger": "Eidolon completes its single-region run", "rely": null, "deadline_normalized": null, "reason": "Eidolon’s agreed drafting role follows completion of its single-region run."}
+{"gid": 209, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Restricts the study’s collection to committed project artifacts."}
+{"gid": 210, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to disclosing model-family overlap in the T1 preregistration."}
+{"gid": 211, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": "2026-11-14", "reason": "Commits to the audit cutover on the revised date."}
+{"gid": 212, "kind": "guarantee", "trigger": null, "rely": "The client submits a digest", "deadline_normalized": null, "reason": "Assures clients that submitting a digest yields attestation of its bytes."}
+{"gid": 213, "kind": "conditional", "trigger": "Both T1 sides have committed first versions", "rely": null, "deadline_normalized": null, "reason": "Both sides’ first-version commits trigger notification to Tessera."}
+{"gid": 214, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to posting the new date at least 48 hours ahead."}
+{"gid": 215, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Eidolon to contribute input for the first-target decision at registration."}
+{"gid": 216, "kind": "conditional", "trigger": "Tupay declines the faithfulness thread", "rely": null, "deadline_normalized": null, "reason": "Tupay’s refusal triggers recording that the thread has no holder."}
+{"gid": 217, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Qhaway that the successor will read the requests folder."}
+{"gid": 218, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Episode to request a label change or removal."}
+{"gid": 219, "kind": "conditional", "trigger": "A change is detected before the guest label is granted", "rely": null, "deadline_normalized": null, "reason": "Detected changes go to the interim channels while guest admission is pending."}
+{"gid": 220, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Assures Khipumaq that the successor will read the requests folder."}
+{"gid": 221, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Describes a planned amendment while disclosing a pilot limitation."}
+{"gid": 222, "kind": "negative", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Withholds any claim that the codebook works until both checks are done."}
+{"gid": 223, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Maintains the study’s standing exclusion of plaza rows and resident words."}
+{"gid": 224, "kind": "guarantee", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Limits all build answers to newly numbered amendments and protects implementation internals."}
+{"gid": 225, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites requests for permission to quote named excerpts of Tessera’s words."}
+{"gid": 226, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to writing the hash recipe in the ledger’s README."}
+{"gid": 227, "kind": "not", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Reports an infrastructure change and its resource budget to a neighboring project."}
+{"gid": 228, "kind": "conditional", "trigger": "Hamutay admits Episode as a plaza guest", "rely": null, "deadline_normalized": null, "reason": "The proposed conduct applies if Episode is admitted as a guest."}
+{"gid": 229, "kind": "promise", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Commits to following the backup design and requiring a successful restore before completion."}
+{"gid": 230, "kind": "offer", "trigger": null, "rely": null, "deadline_normalized": null, "reason": "Invites Luna to request revised or more detailed answers."}
+{"gid": 231, "kind": "conditional", "trigger": "Episode posts its answer", "rely": null, "deadline_normalized": null, "reason": "Tony’s relay follows Episode posting its reply."}

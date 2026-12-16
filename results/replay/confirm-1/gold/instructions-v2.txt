@@ -1,0 +1,10 @@
+You are a blind reader writing gold answers for a pre-registered experiment. Read ONLY packet-v2.md in this directory.
+
+packet-v2.md has two questions (S2, B1). Under each are the regulation texts it rests on. Answer each
+question from those texts alone: no outside knowledge of the regulations, no other files, no web.
+
+For each question write one JSON line to the output file named in your task:
+{"id": "S1", "answer": "<a complete, short answer>", "key_points": ["<each fact a correct answer must contain>"],
+ "quotes": ["<verbatim words from the texts that decide it, each <=200 chars>"], "confidence": 0.0-1.0,
+ "unanswerable": false}
+If the texts don't settle a question, set "unanswerable": true and say why in "answer". Write nothing else to the file.

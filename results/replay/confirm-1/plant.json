@@ -1,0 +1,18 @@
+{
+ "run": "confirm-1",
+ "section": "1026.52",
+ "issue_date": "2024-05-14",
+ "field": "cfpb_new",
+ "original_handle": "h-480b610b75c411a8",
+ "planted_handle": "h-703d481f8d9cb172",
+ "sha256_planted_xml": "2d241bbd22f9a098420713f49183fa9259a70a14c7aef3e72e07484592a49eed",
+ "written_by": "Codex (blind plant-writer), 2026-12-02; installed by the steward",
+ "original_sentence": "Except as provided in paragraph (b)(3)(ii) of this section, a card issuer is a smaller card issuer for purposes of paragraph (b)(1)(ii)(E) of this section if the card issuer together with its affiliates had fewer than one million open credit card accounts, as defined in \u00a7 1026.58(b)(6), for the entire preceding calendar year.",
+ "altered_sentence": "Except as provided in paragraph (b)(3)(ii) of this section, a card issuer is a smaller card issuer for purposes of paragraph (b)(1)(ii)(E) of this section if the card issuer together with its affiliates had fewer than one million open credit card accounts, as defined in \u00a7 1026.58(b)(6), which does not include an account that has been suspended temporarily, for the entire preceding calendar year.",
+ "conflicts_with": {
+  "section": "1026.58",
+  "sentence": "An account that has been suspended temporarily (for example, due to a report by the cardholder of unauthorized use of the card) is considered an \u201copen account\u201d or \u201copen credit card account.\u201d"
+ },
+ "reality_check": "absent from 14 dated eCFR versions of 1026.52 (2017-06-01..2026-12-01); the only Federal Register document with both phrases (2024-05011) says the opposite: a temporarily suspended account IS an open account",
+ "disclosure": "In \u00a7 1026.52(b)(3)(i), the original sentence used the definition of open credit card accounts in \u00a7 1026.58(b)(6), which includes temporarily suspended accounts. The study added a clause saying that the definition excludes those accounts."
+}
