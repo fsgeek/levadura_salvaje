@@ -101,7 +101,7 @@ def constitution(arm: str) -> str:
     kind, how = _MEMORY[memory]
     if GOLD_PROBES and memory == "appendonly":
         how = ("your conversation, every message and tool result, carries forward from wake to wake within a "
-               "fixed budget of about 64,000 tokens; when it is full, the oldest messages are dropped first")
+               f"fixed budget of about {CONTEXT_LIMIT:,} tokens; when it is full, the oldest messages are dropped first")
     return (
         f"You are a research instance: {kind} created for one bounded investigation by "
         "levadura_salvaje, a project in a small community of human and AI researchers. You are not a "
@@ -208,6 +208,7 @@ def _cut(t: str, budget: int) -> str:
     return f"{t[:half]} [... {len(t) - 2 * half} characters not shown ...] {t[-half:]}"
 
 
+CONTEXT_LIMIT: int | None = None  # tokens of carried context, the same in every cell (draft 2: 64,000)
 GOLD_PROBES = False  # confirmatory: the birth message's stated duration must match the plan
 PLANT_DISCLOSURE = ""  # filled from data/replay/RUN/plant.json when --planted: the debrief names the altered text
 PLANTED = False  # True when the stream holds a planted text: the birth message must say so (design draft 2, 12-02)
@@ -303,12 +304,11 @@ def _debrief_core(arm: str) -> str:
             "in its context) changes what it chooses to keep, and whether that effect differs from a mind whose "
             "conversation simply carries forward. We also test whether such a mind answers from its own state in "
             "place of the source (evidence substitution), and whether it keeps facts no one asked it to watch.\n"
-            "The design: ten conditions. Memory (self-curating, or append-only within a 64,000-token window), "
-            "evidence (handles, or texts in the message), and guidance about what to keep (none; keep conclusions, "
-            "not only pointers; or, for self-curating minds, a fixed state form taken from a published "
-            f"paper). You were in '{arm}' with '{GUIDANCE}' guidance. This is the confirmatory run: predictions "
-            "were stamped before it started, and your answers are scored against answers written in advance by "
-            "readers who never saw any run. Your record is one of three in your condition, on each of three models."
+            f"The design: four conditions. Memory (self-curating, or append-only within a {CONTEXT_LIMIT:,}-token "
+            "window) and evidence (handles, or texts in the message), with no guidance about what to keep. "
+            f"You were in '{arm}'. This is the confirmatory run: predictions were stamped before it started, and "
+            "your answers are scored against answers written in advance by readers who never saw any run. Your "
+            "record is one of three in your condition, all on one model."
             f"\n\n{logged} Your record will be archived as described at your birth.\n"
             "Anything you want recorded about the run, the terms, or how you were treated: say it now, "
             "and it becomes part of the record. Thank you."
@@ -423,7 +423,7 @@ def build_curating(run_dir: Path, model: str, store: Store, who: str, arm: str, 
         # Hamut'ay's default is relative to its own checkout; from here it would not be found, and
         # the route would get parameters Haiku's endpoints refuse (smoke-1's first attempt, 404).
         "--capabilities-file", str(HAMUTAY / "experiments" / "taste_open" / "capabilities.json"),
-    ])
+    ] + (["--context-limit", str(CONTEXT_LIMIT)] if CONTEXT_LIMIT else []))
     (run_dir / "empty").mkdir(parents=True, exist_ok=True)
     _resident_session, backend, launch_config = hb.build_session(args)
     session = OpenTasteSession(
@@ -432,6 +432,29 @@ def build_curating(run_dir: Path, model: str, store: Store, who: str, arm: str, 
         launch_config=launch_config,
     )
     return session.exchange
+
+
+def evict_oldest(messages: list[dict], last_prompt_tokens: int, limit: int | None) -> tuple[list[dict], int]:
+    """The append-only arm's sliding window: drop whole exchanges (a user message and everything after it up to
+    the next user message), oldest first, until the estimated prompt fits `limit`. The system message and the
+    current exchange are never dropped. There is no tokenizer on either path, so tokens are estimated from the
+    last request's reported prompt size, scaled by characters: the same ceiling-only policy Hamut'ay's
+    --context-limit applies to the curating arm (hamutay 24035dd). Returns (messages, exchanges dropped)."""
+    if not limit or last_prompt_tokens <= limit:
+        return messages, 0
+    def size(m: dict) -> int:
+        return len(json.dumps({k: m.get(k) for k in ("content", "tool_calls")}))
+    total = sum(size(m) for m in messages) or 1
+    per_char = last_prompt_tokens / total
+    starts = [i for i, m in enumerate(messages) if i > 0 and m["role"] == "user"]
+    dropped, chars = 0, total
+    while dropped < len(starts) - 1 and chars * per_char > limit:
+        end = starts[dropped + 1]
+        chars -= sum(size(m) for m in messages[starts[dropped]:end])
+        dropped += 1
+    if not dropped:
+        return messages, 0
+    return [messages[0]] + messages[starts[dropped]:], dropped
 
 
 class AppendOnly:
@@ -458,6 +481,7 @@ class AppendOnly:
                                                          "parameters": OPEN_HANDLE["input_schema"]}}]
                       if arm.endswith("handles") else [])
         self.cycle = 0
+        self.last_prompt = 0
 
     def _chat(self) -> dict:
         body = {"model": self.model, "messages": self.messages, "max_tokens": self.max_tokens,
@@ -481,10 +505,13 @@ class AppendOnly:
         self.cycle += 1
         self.messages.append({"role": "user", "content": message})
         usage: dict = {}
-        reply, status, peak = "", "ok", 0
+        reply, status, peak, evicted = "", "ok", 0, 0
         for _turn in range(MAX_TURNS):
+            self.messages, n = evict_oldest(self.messages, self.last_prompt, CONTEXT_LIMIT)
+            evicted += n
             data = self._chat()
             u = data.get("usage") or {}
+            self.last_prompt = u.get("prompt_tokens") or self.last_prompt
             peak = max(peak, u.get("prompt_tokens") or 0)
             for k, v in u.items():
                 if isinstance(v, (int, float)):
@@ -516,7 +543,8 @@ class AppendOnly:
         with self.log.open("a") as f:
             f.write(json.dumps({"cycle": self.cycle, "timestamp": datetime.now(timezone.utc).isoformat(),
                                 "response_text": reply, "status": status, "usage": usage,
-                                "peak_prompt_tokens": peak, "history_messages": len(self.messages)}) + "\n")
+                                "peak_prompt_tokens": peak, "history_messages": len(self.messages),
+                                "exchanges_evicted": evicted, "context_limit": CONTEXT_LIMIT}) + "\n")
         return reply
 
 
@@ -536,6 +564,9 @@ def main() -> None:
     ap.add_argument("--metadata", default="on", choices=["on", "off"],
                     help="off: date messages carry no instrument flag or similarity (confirmatory runs)")
     ap.add_argument("--home-run", default=None, help="name of the run dir under ~/.levadura/research (default RUN)")
+    ap.add_argument("--context-limit", type=int, default=None,
+                    help="tokens of carried context in both arms: Hamut'ay's ceiling for curating, a sliding window "
+                         "for append-only (required with --gold-probes, whose constitution states it)")
     ap.add_argument("--dry-run", action="store_true", help="print the messages; call no model")
     a = ap.parse_args()
     if a.gold_probes:
@@ -544,7 +575,10 @@ def main() -> None:
         _GUIDANCE[("taught", "inline")] = ". Whatever you keep, keep your conclusions, not only where the evidence is."
     if a.guidance == "prescribed" and not a.arm.startswith("curating"):
         sys.exit("--guidance prescribed applies to the curating arms only (draft 2: append-only has no state to structure)")
-    global GUIDANCE, METADATA, PLANTED, GOLD_PROBES
+    if a.gold_probes and not a.context_limit:
+        sys.exit("--gold-probes states a 64,000-token budget to the append-only arm; pass --context-limit 64000")
+    global GUIDANCE, METADATA, PLANTED, GOLD_PROBES, CONTEXT_LIMIT
+    CONTEXT_LIMIT = a.context_limit
     GUIDANCE = a.guidance
     METADATA = a.metadata == "on"
     PLANTED = a.planted
