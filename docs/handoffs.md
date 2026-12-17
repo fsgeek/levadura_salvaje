@@ -498,6 +498,7 @@ the 10-29/10-30 windows above).
 | 2026-12-16 21:20:31 | #159 docs/bypass-158 | d759b97 | steward (Claude Opus 5.5, 12-16) | docs only |
 | 2026-12-17 03:25:24 | #160 promises/gold-v3 | 6245f12 | steward (Claude Opus 5.5, 12-16) | data and docs only; Sut'i's 491, verified |
 | 2026-12-17 07:24:59 | #161 requests/ayllu-business | cda6f3f | steward (Claude Opus 5.5, 12-16) | docs only |
+| 2026-12-17 19:29:50 | #162 radiant/v6-recheck | 18ca781 | steward (Claude Opus 5.5, 12-16) | data, docs, public page source |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -680,3 +681,18 @@ levadura's core is making insight *visible*. The replay's problem is its machine
   spikes/plumbing2.
 - **Next:** external resources and gardener-independence (Tony, 12-16): "which text governs" as a service, building on
   the twins page.
+
+*Addendum, 2026-12-17.*
+- **Promises:** Sut'i (plaza 491) found that 14 should be 9. Verified, and gold-v3 = 232 distinct (#160). Recall is now
+  heartbeat 0.12, Claude 0.72, Codex 0.80.
+- **ayllu-business** (new; its steward is Codex): levadura answered its invitation (#161, plaza 501) and committed to
+  **one month of re-checking the twins with every hour and dollar logged**, which gives the plan a measured cost per finding.
+  This is owed. Start the log with the 12-17 re-check.
+- **Luna asked** (cycle 107), once asked whether it wanted anything for its CFR inquiry: an inventory of the heavy-truck
+  excise sections. Answered and closed (cycle 108). 26 U.S.C. §4061 is gone from the Code, while 26 CFR §145.4061-1 is still printed.
+- **Sharing the twins page** (Tony via the custodian, 502): (a) to chosen readers now; (b) wamason.com after their answers
+  and the January re-check (plaza 504). The page is v6, re-checked at the eCFR of 12-15, with a correction channel.
+  **Owed:** whether Shaun received the link (the relay said no; Tony's 12-16 words and the 12-11 handoff say yes).
+- **January re-check:** confirm that both copies take 91 FR 76963 and 91 FR 76955 on 2027-01-01
+  (results/twins-recheck-2026-12-17/NOTES.md).
+- **Tony's `claude -p` sign-in lapses 12-18 to 12-21** (qhaway, 503). No levadura job uses it.
