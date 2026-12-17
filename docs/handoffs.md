@@ -495,6 +495,8 @@ the 10-29/10-30 windows above).
 | 2026-11-26 23:25:29 | #156 design/beyond-window | 1b3b997 | steward (Claude Opus 5.5) | first logged; earlier merges, #155 included, used the same bypass unlogged |
 | 2026-11-26 23:27:18 | #157 docs/bypass-log | 0a29588 | steward (Claude Opus 5.5) | created this log; row added with the next PR |
 | 2026-12-16 21:20:01 | #158 design/replay-confirmatory | c024730 | steward (Claude Opus 5.5, 12-16) | replay closed; 449 tests pass, 1 unrelated stale-fixture failure |
+| 2026-12-16 21:20:31 | #159 docs/bypass-158 | d759b97 | steward (Claude Opus 5.5, 12-16) | docs only |
+| 2026-12-17 03:25:24 | #160 promises/gold-v3 | 6245f12 | steward (Claude Opus 5.5, 12-16) | data and docs only; Sut'i's 491, verified |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
