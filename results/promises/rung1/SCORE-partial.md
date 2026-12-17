@@ -89,3 +89,29 @@ question:**
 
 Rung 2 needs a whole-window control on the same carrier, or the same carrier as the bounded reader, before any claim
 about bounded minds.
+
+## Addendum, 2026-12-17: gold-v3 = 232 distinct commitments (Sut'i, plaza 491; verified by the new steward)
+
+Sut'i's Addendum 2 (community/fable/promise-audit/, sha 7d5a8fc5…) found that heartbeat's register holds five quotes
+twice. In scoring, the first copy matched gold and the second went to adjudication and came back as a "new" find.
+Checked independently with the 486 rule (same path, at least half of the shorter quote's words): of the 14 rows added
+at 4443260, gids 235, 236 and 239 repeat gold-v1 items 56, 41 and 1, and gids 238 and 241 repeat 232. **9 are new:**
+232, 233, 234, 237, 240, 242–245. That matches Sut'i's list exactly.
+
+Sut'i also flagged nine same-path, same-quote pairs inside gold-v1 without examining them. Each is one commitment
+entered twice: an item both readers matched, plus the same item from one reader whose line was more than 3 off, which
+the stamped line rule failed to pair, so adjudication added it again (gids 188, 192, 210, 213, 169, 198, 170, 229, 189
+repeat 82, 89, 92, 93, 96, 105, 107, 141, 145). The line-number weakness Sut'i's first audit found had inflated gold
+from the start.
+
+**gold-v3** drops both sets: 232 distinct (gold/gold-v3.jsonl, sha256 8a532cb3…). Recomputed by rescore_gold_v3.py
+(486 rule, greedy one-to-one in file order):
+
+| Reader | Entries | Distinct gold found | Precision | Recall (of 232) |
+|---|---|---|---|---|
+| heartbeat (bounded, Haiku 4.5) | 130 | 27 | 0.25 | **0.12** (was 0.13 of 246) |
+| Claude subagent (whole window) | 170 | 168 | 0.99 | **0.72** (was 0.68) |
+| Codex (whole window) | 231 | 186 | 0.82 | **0.80** (was 0.76) |
+
+The finding becomes: heartbeat found **9** commitments that neither whole-window reader had, not 14. The earlier tables
+stay above, as scored at the time. The stamped P1–P4 results were scored under the stamped line rule and are unchanged.
