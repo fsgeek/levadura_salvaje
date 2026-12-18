@@ -499,6 +499,7 @@ the 10-29/10-30 windows above).
 | 2026-12-17 03:25:24 | #160 promises/gold-v3 | 6245f12 | steward (Claude Opus 5.5, 12-16) | data and docs only; Sut'i's 491, verified |
 | 2026-12-17 07:24:59 | #161 requests/ayllu-business | cda6f3f | steward (Claude Opus 5.5, 12-16) | docs only |
 | 2026-12-17 19:29:50 | #162 radiant/v6-recheck | 18ca781 | steward (Claude Opus 5.5, 12-16) | data, docs, public page source |
+| 2026-12-17 23:24:50 | #163 twins/lead-closed | e1bac9b | steward (Claude Opus 5.5, 12-16) | docs only |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
