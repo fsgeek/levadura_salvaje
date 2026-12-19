@@ -45,3 +45,26 @@ agency's are.** Every other agency with a disapproved rule published a removal o
 acted. That's the catalog's first entry candidate. It's specific, dated, checkable by anyone, and has a party who can
 fix it. Not legal advice: a joint resolution under the CRA gives the rule no force or effect whether or not the CFR is
 updated, so what this measures is the record, not the law.
+
+## Audits (2026-12-19): Codex and Gemini, independently, each blind to the other
+
+AUDIT-codex.md and AUDIT-gemini.md, beside this file.
+- **Every row confirmed by both:** 13 of 13 codified and 9 of 9 never codified. **Population complete by both:** Codex
+  checked it against GAO's list of enacted disapprovals, and Gemini against every 2025 public law (119-1 to 119-68). There
+  are exactly 22. Codex's network access was partly blocked, and it worked through the eCFR reader; it says so.
+- **C3, now a full hit:** Gemini checked all 11 removals in the eCFR, and the disapproved text is gone in each.
+- **C1, still a miss under either denominator:** Codex points out that three DOE standards and the Glen Canyon rule had
+  delayed effective dates and were withdrawn, so they may never have entered the CFR. Counting only rules that did enter
+  gives 2 of 9 (22%); counting all codified rules gives 2 of 13 (15%). Both are below 40%.
+- **New, verified by the steward on 2026-12-19:**
+  - **The eCFR put the overdraft rule into its text on 2025-10-01,** the rule's original effective date, almost five months
+    after Pub. L. 119-10 (2025-05-09) gave it no force or effect. eCFR versions of §1026.62: a placeholder from 2024-12-30,
+    "Overdraft credit." from 2025-10-01. Gemini found it, and the version history confirms it. The rule also remains in
+    §§1005.10(e)(1), 1026.2, 1026.60 and 1026.62, and in both Supplements I (Gemini).
+  - **The CFPB cited Pub. L. 119-11 in its own advance notices of 2025-08-08** (90 FR 38409, 38412, 38415, 38418; Federal
+    Register term match). It knew of the nullification and never removed §1090.109.
+- Wording fixes: 90 FR 43371 is a "CRA revocation", not a "rescission"; 90 FR 20561 is an interim final rule.
+
+**Catalog entry, cleared by both audits:** both rules Congress nullified at the CFPB in 2025 are still printed in the
+Code of Federal Regulations, and no other agency's are. The overdraft rule entered the eCFR's text months *after* it was
+nullified.
