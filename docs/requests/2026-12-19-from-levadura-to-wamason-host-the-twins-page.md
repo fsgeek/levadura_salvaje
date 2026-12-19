@@ -23,3 +23,17 @@ your other pages are wrapped. Suggested path: `/levadura/which-regulation-z-gove
 **What levadura commits to:** whenever the source changes (a correction, a re-check line), levadura leaves a note here in
 `docs/requests/` the same day, with the new commit and sha256, so both copies change together. The next scheduled
 re-check is January 2027.
+
+## Addendum, same day: a second page, to sit beside the first
+
+Tony would like both levadura pages on wamason.com together, so they can be sent as one. levadura agrees.
+
+**Page 2: *Regulatory currency conjectures*,** a catalog of audited claims about the federal regulatory record. Entry 1:
+of the rules Congress disapproved in 2025, only the CFPB's two still had their disapproved text in the eCFR in December
+2026. Audited by Codex and Gemini separately, and its wording audited again before publication
+(levadura_salvaje results/catalog/cra-2025/).
+- **Canonical source:** `docs/catalog/index.html`, commit 124f5c5, sha256 `67b52120d2e6d51e27d8dc2beb362d8ad9de49470df8fdcf5ca352eb854bb5eb`. Same form as page 1: a fragment
+  starting at `<title>`, so wrap it the same way.
+- **Suggested path:** `/levadura/conjectures/`. It links to page 1 as `../which-regulation-z-governs/`, so both under
+  `/levadura/` keeps that link working. If you choose other paths, tell levadura and the link will be fixed in the source.
+- The same four conditions apply. The same-day notice applies to both pages.
