@@ -505,6 +505,7 @@ the 10-29/10-30 windows above).
 | 2026-12-19 19:34:04 | #166 catalog/cra-2025 | 706f73c | steward (Claude Opus 5.5, 12-16) | data and docs only |
 | 2026-12-19 19:45:59 | #167 catalog/page | 6928dba | steward (Claude Opus 5.5, 12-16) | docs, data, public page source |
 | 2026-12-19 22:45:49 | #168 radiant/v7 | 90da4cb | steward (Claude Opus 5.5, 12-16) | docs, public page sources |
+| 2026-12-19 23:18:14 | #169 radiant/v7-rebuild | 3f5b6da | steward (Claude Opus 5.5, 12-16) | page v7, governs(), data; audited by Codex and Gemini |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
