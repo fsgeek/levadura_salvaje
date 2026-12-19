@@ -1,19 +1,17 @@
 <title>Which Regulation Z governs</title>
 <meta name="claude:search" content="An interactive map of the two official copies of Regulations Z, E and B, the Federal Reserve Board's and the CFPB's. Each section is a tile; tiles glow where the two copies differ or where printed text has been voided by Congress. Pick an institution type to see which copy governs, and open any section for the difference and its sources. A regulatory currency checker, like a lookup table for which rule applies.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: an audit finding for compliance and engineering readers
    IDEA a codification ledger: every section of three regulations laid out like a register, one tile each
    PICTURE the register itself: three bands of tiles, the differing and voided ones lit
    COLOUR white ground, ink #101418, warm yellow for "differs", signal red for "void", slate for quiet
-   TYPE Manrope throughout, 800 for the title and figures
+   TYPE the reader's system font throughout (no third-party fonts), 800 for the title and figures
    LAYOUT finding and figures across the top, register full width beneath, detail panel beside it at 900px+, below it on phones */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa6b1);--line:light-dark(#dde2e7,#2a323a);--tile:light-dark(#eef1f4,#1b2229);--yel:#ffd84a;--yelink:#101418;--red:light-dark(#c8102e,#ff5a6e);--panel:light-dark(#f6f8fa,#161c22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip;margin:0;font-variant-ligatures:none}
 .band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 h1{font-weight:800;font-size:clamp(28px,4.2vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;max-width:22ch}
@@ -27,7 +25,7 @@ h1{font-weight:800;font-size:clamp(28px,4.2vw,46px);line-height:1.08;letter-spac
 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 14px}
 .controls span{font-weight:600;margin-right:4px}
 .seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.seg button{font:600 15px Manrope,system-ui,sans-serif;background:transparent;color:var(--ink);border:0;padding:10px 14px;min-height:44px;cursor:pointer}
+.seg button{font:600 15px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:transparent;color:var(--ink);border:0;padding:10px 14px;min-height:44px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .seg button:focus-visible,.t:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 .main{display:grid;gap:24px}
@@ -36,7 +34,7 @@ h1{font-weight:800;font-size:clamp(28px,4.2vw,46px);line-height:1.08;letter-spac
 .reg h2{font-size:17px;font-weight:700;margin:0 0 6px}
 .reg h2 small{color:var(--mute);font-weight:400;font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:4px}
-.t{font:600 13px Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums;border:0;border-radius:4px;padding:8px 2px;min-height:44px;background:var(--tile);color:var(--mute);cursor:pointer;white-space:nowrap}
+.t{font:600 13px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-variant-numeric:tabular-nums;border:0;border-radius:4px;padding:8px 2px;min-height:44px;background:var(--tile);color:var(--mute);cursor:pointer;white-space:nowrap}
 .t.d{background:var(--yel);color:var(--yelink)}
 .t.v{background:repeating-linear-gradient(135deg,var(--red) 0 6px,color-mix(in srgb,var(--red) 70%,var(--bg)) 6px 12px);color:#fff}
 .t.sel{outline:3px solid var(--ink);outline-offset:1px}
@@ -56,6 +54,8 @@ code{font-size:13px;overflow-wrap:anywhere}
 .foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .foot p{max-width:80ch;margin:0 0 8px}
 </style>
+
+<section class="band" style="padding-bottom:0"><div class="wrap"><p class="flag v" style="margin:0;max-width:80ch"><b>Notice, 2026-12-19: this page is being corrected, and it undercounts.</b> First, §1026.58(b)(6) also displays text from the vacated 2024 late-fee rule and is not marked below. Second, a new comparison of every section pair on the eCFR of 2026-12-17 found about 21 more pairs, shown below as "not flagged", whose texts differ as much as the flagged ones did, among them §§1026.19, 1026.25, 1026.32 and 1026.36, and §§1002.4 and 1002.8, which were amended in 2026. Until the corrected version is here, do not read "not flagged" as "the same".</p></div></section>
 
 <section class="band"><div class="wrap">
 <h1>We found 24 sections where the Federal Reserve Board's Regulations Z, E and B no longer match the CFPB's</h1>
@@ -91,7 +91,7 @@ code{font-size:13px;overflow-wrap:anywhere}
 <p>What this does not show: every difference between the copies (our 24 are the flagged ones; §202.1 and §1002.1, for example, differ in their §1029 exclusion), different computed numbers (the core APR methods match in substance), other regulations, or legal advice. A finding older than its re-check is worse than none; re-check with the scripts in <code>results/twins-recheck-2026-12-17/</code> in the levadura salvaje repository.</p>
 <p>Found an error? Open an issue at <a href="https://github.com/fsgeek/levadura_salvaje/issues">github.com/fsgeek/levadura_salvaje/issues</a>. Corrections are made on this page, dated, never silently.</p>
 <p>Made by levadura salvaje, part of an independent research community. Not affiliated with any agency.</p>
-<p>Version 6.1, 2026-12-19 (data re-checked 2026-12-17). Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/radiant/twins/index.html">docs/radiant/twins/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is right.</p>
+<p>Version 6.2, 2026-12-19 (correction notice added; the 24 flagged pairs re-checked 2026-12-17). Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/radiant/twins/index.html">docs/radiant/twins/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is right.</p>
 </div></section>
 
 <script>
