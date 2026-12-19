@@ -7,7 +7,12 @@ eCFR checked as of 2026-12-15 (titles 26, 30) and 2026-12-17 (title 12). Federal
 ## Population (Congress.gov API, public laws of the 119th Congress enacted in 2025)
 
 22 joint resolutions of disapproval. **Funnel note:** the first filter matched "disapproval" in titles and missed 2
-("disapproving": Pub. L. 119-10 and 119-11). It was caught because 119-10 was already known, and fixed. Pub. L. 119-85
+("disapproving": Pub. L. 119-10 and 119-11). It was caught because 119-10 was already known, and fixed.
+**Two more funnel notes:** a Federal Register search for documents citing each public law returned 0 for all 22
+because of query syntax (an OR inside quotes). It was recognised as a tool failure, not a finding, when several
+"original rule" hits turned out to be the removal documents themselves. An eCFR phrase check on 30 CFR 550.194
+("archaeological report") was inconclusive because the phrase predates the 2024 rule. The section's version history
+settled it: §550.194 got its old title back and §550.195 became [Reserved] on 2025-04-14. Pub. L. 119-85
 (2026) is out of scope by date.
 
 - **Never codified (9):** three California waiver decisions (119-15, 16, 17) are notices, not CFR text. Six Bureau of Land
