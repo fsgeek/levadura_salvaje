@@ -1,0 +1,242 @@
+[
+ {
+  "cfpb": "1026.1",
+  "board": "226.1",
+  "summary_on_page": "B is the 2010 text lacking the later RESPA/TILA integrated-disclosure, FIRREA, high-cost mortgage and section 1029 coverage amendments that A has taken, along with older cross-references (N.5a/N.5b).",
+  "key": {
+   "A": "12 CFR 1026.1 (CFPB)",
+   "B": "12 CFR 226.1 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.3",
+  "board": "226.3",
+  "summary_on_page": "A has paragraph (h), the 2013 partial exemption for certain subordinate-lien housing-assistance loans, plus a note on a 2024 paragraph (i), while B stops at (g) with a 2011 citation; the other differences are wording.",
+  "key": {
+   "A": "12 CFR 1026.3 (CFPB)",
+   "B": "12 CFR 226.3 (Board)"
+  },
+  "correction_on_page": "Correction (2026-12-11): paragraph (i) is now in force (effective 2025-10-01), not only a note."
+ },
+ {
+  "cfpb": "1026.13",
+  "board": "226.13",
+  "summary_on_page": "A's paragraph (i) carries the prepaid-account/hybrid prepaid-credit card amendments and cites 12 CFR 1005.11 and 1005.18(e), while B keeps the 2010 text citing 12 CFR 205.11 with no prepaid provisions.",
+  "key": {
+   "A": "12 CFR 1026.13 (CFPB)",
+   "B": "12 CFR 226.13 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.17",
+  "board": "226.17",
+  "summary_on_page": "B has the integrated mortgage disclosure (N.19(e), (f), (g)) carve-outs and the N.20(d) separate-document requirement, which A lacks; A seems older.",
+  "key": {
+   "A": "12 CFR 226.17 (Board)",
+   "B": "12 CFR 1026.17 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.20",
+  "board": "226.20",
+  "summary_on_page": "B keeps the 1987 variable-rate adjustment notice (25-120 days, footnote 45c), while A has the 2013 ARM rate-adjustment disclosure rules with coverage, exemptions, 60-120 day timing and tabular format; B appears older.",
+  "key": {
+   "A": "12 CFR 1026.20 (CFPB)",
+   "B": "12 CFR 226.20 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.23",
+  "board": "226.23",
+  "summary_on_page": "A keeps the expired 1993-1994 disaster-area rescission waivers, the old footnote structure and a material-disclosures cross-reference to N.35(b)(2), and lacks the 2013-era N.43(g) reference and total-of-payments tolerances that B has; A appears older.",
+  "key": {
+   "A": "12 CFR 226.23 (Board)",
+   "B": "12 CFR 1026.23 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.28",
+  "board": "226.28",
+  "summary_on_page": "B has the 2013 amendment that A lacks, which sends preemption of the RESPA sections 4 and 5 integrated-disclosure requirements (\u00a7\u00a7 N.19(e)-(f), N.37, N.38) through this section; B also updates the card-disclosure cross-reference to \u00a7 N.60.",
+  "key": {
+   "A": "12 CFR 226.28 (Board)",
+   "B": "12 CFR 1026.28 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.31",
+  "board": "226.31",
+  "summary_on_page": "A has the 2013 HOEPA amendments (high-cost mortgages including open-end account opening, open-end APR tolerances, and the new paragraph (h) on corrections and unintentional violations), while B keeps the 2007 closed-end-only version.",
+  "key": {
+   "A": "12 CFR 1026.31 (CFPB)",
+   "B": "12 CFR 226.31 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.34",
+  "board": "226.34",
+  "summary_on_page": "B is the 2001/2008 HOEPA version keyed to loans subject to \u00a7 N.32 with a seven-year repayment-ability presumption, lacking the 2013 high-cost mortgage amendments (open-end coverage, pre-loan counseling, ATR cross-reference to \u00a7 N.43) that A has.",
+  "key": {
+   "A": "12 CFR 1026.34 (CFPB)",
+   "B": "12 CFR 226.34 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.35",
+  "board": "226.35",
+  "summary_on_page": "A is the 2008/2011 higher-priced mortgage loan rule (repayment ability, prepayment penalties, 365-day escrow cancellation), while B has the later rewrite with small-creditor and rural/underserved escrow exemptions, five-year escrow cancellation and appraisal rules; A appears older.",
+  "key": {
+   "A": "12 CFR 226.35 (Board)",
+   "B": "12 CFR 1026.35 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.51",
+  "board": "226.51",
+  "summary_on_page": "B keeps the 2010 rule that ability to pay must rest on the consumer's independent income or assets, and lacks A's 2013 amendment allowing income and assets to which the consumer has a reasonable expectation of access, along with the matching credit-line-increase provision for young consumers in (b)(2)(i).",
+  "key": {
+   "A": "12 CFR 1026.51 (CFPB)",
+   "B": "12 CFR 226.51 (Board)"
+  },
+  "correction_on_page": "Correction (2026-12-11): the independent-ability requirement came from the 2011 amendments (76 FR 22948), not 2010."
+ },
+ {
+  "cfpb": "1026.52",
+  "board": "226.52",
+  "summary_on_page": "B lacks the later amendments in A: the first-year fee cap no longer counts fees before account opening, the safe-harbor amounts have been raised ($32/$43), and there is an $8 late-fee safe harbor with a smaller-card-issuer exception; B keeps the 2010 $25/$35 safe harbors.",
+  "key": {
+   "A": "12 CFR 1026.52 (CFPB)",
+   "B": "12 CFR 226.52 (Board)"
+  },
+  "correction_on_page": "Correction (2026-12-11): the $8 safe harbor and the higher amounts came from a 2024 rule a federal court vacated in April 2025; the eCFR still prints them."
+ },
+ {
+  "cfpb": "1026.55",
+  "board": "226.55",
+  "summary_on_page": "B adds the (b)(7) index-replacement and margin-change exception (including the LIBOR transition) that A lacks, and updates a cross-reference from N.5b to N.40; A seems older.",
+  "key": {
+   "A": "12 CFR 226.55 (Board)",
+   "B": "12 CFR 1026.55 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1026.59",
+  "board": "226.59",
+  "summary_on_page": "B (2010) lacks the 2021/2023 LIBOR-transition amendments that A has: the replacement-index termination of the review obligation in (f)(3) and the LIBOR-transition exception in (h)(3).",
+  "key": {
+   "A": "12 CFR 1026.59 (CFPB)",
+   "B": "12 CFR 226.59 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1005.3",
+  "board": "205.3",
+  "summary_on_page": "B (amended through 2010) lacks the 2011-2012 coverage changes in A (the Dodd-Frank section 1029 exclusion and remittance transfer providers under subpart B) and still carries the expired 2007/2009 transitional notice provisions; B appears older.",
+  "key": {
+   "A": "12 CFR 1005.3 (CFPB)",
+   "B": "12 CFR 205.3 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1005.12",
+  "board": "205.12",
+  "summary_on_page": "B is the 2009/2010 text citing Regulation Z part 226 and lacking the 2016 prepaid-account and hybrid prepaid-credit card provisions that A has (A also corrects the civil liability section from 915 to 916).",
+  "key": {
+   "A": "12 CFR 1005.12 (CFPB)",
+   "B": "12 CFR 205.12 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1005.15",
+  "board": "205.15",
+  "summary_on_page": "A has the prepaid-account amendments (pre-acquisition disclosures, an electronic history covering 12 months, a written history covering 24 months, and modified liability and error-resolution rules); B keeps the 1997 version with a 60-day written history, so B seems older.",
+  "key": {
+   "A": "12 CFR 1005.15 (CFPB)",
+   "B": "12 CFR 205.15 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1005.16",
+  "board": "205.16",
+  "summary_on_page": "A keeps the old two-part ATM fee notice (a sign on the machine plus a screen or paper notice) and a 2004 temporary exemption, citing 2006, while B has the 2013 amendment that requires only the screen or paper notice.",
+  "key": {
+   "A": "12 CFR 205.16 (Board)",
+   "B": "12 CFR 1005.16 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1005.18",
+  "board": "205.18",
+  "summary_on_page": "B is the 2006 payroll card account rule, while A is the later prepaid accounts rule with pre-acquisition short/long form disclosures and 12/24-month histories; B appears older.",
+  "key": {
+   "A": "12 CFR 1005.18 (CFPB)",
+   "B": "12 CFR 205.18 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1002.5",
+  "board": "202.5",
+  "summary_on_page": "B lacks paragraph (a)(4) permitting collection of demographic information for HMDA-excluded loans (2017) and small-business applications (2023), which A has taken.",
+  "key": {
+   "A": "12 CFR 1002.5 (CFPB)",
+   "B": "12 CFR 202.5 (Board)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1002.12",
+  "board": "202.12",
+  "summary_on_page": "B adds the record-retention provisions for subpart B (small business lending data) and for information collected under \u00a7 N.5(a)(4), from the 2017 and 2023 amendments, which A, last amended in 2011, lacks.",
+  "key": {
+   "A": "12 CFR 202.12 (Board)",
+   "B": "12 CFR 1002.12 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1002.13",
+  "board": "202.13",
+  "summary_on_page": "B has the 2017 amendment that allows disaggregated ethnicity and race categories from appendix B to part 1003 and makes collection from co-applicants optional; A lacks it and seems older.",
+  "key": {
+   "A": "12 CFR 202.13 (Board)",
+   "B": "12 CFR 1002.13 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1002.14",
+  "board": "202.14",
+  "summary_on_page": "B has the 2013 rule requiring creditors to provide copies of all appraisals and written valuations for first-lien dwelling loans, with timing, notice and waiver rules; A keeps the older rule of providing appraisal reports routinely or on written request, with a credit-union carve-out.",
+  "key": {
+   "A": "12 CFR 202.14 (Board)",
+   "B": "12 CFR 1002.14 (CFPB)"
+  },
+  "correction_on_page": null
+ },
+ {
+  "cfpb": "1002.16",
+  "board": "202.16",
+  "summary_on_page": "B is pre-Dodd-Frank: it lists the Office of Thrift Supervision, has no consumer-financial-protection agency, and sets a two-year limitations period, whereas A has the post-2010 five-year period and the CFPB-era enforcement assignments.",
+  "key": {
+   "A": "12 CFR 1002.16 (CFPB)",
+   "B": "12 CFR 202.16 (Board)"
+  },
+  "correction_on_page": null
+ }
+]
