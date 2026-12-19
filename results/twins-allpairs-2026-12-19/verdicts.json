@@ -1,0 +1,998 @@
+{
+ "ecfr_as_of": "2026-12-17",
+ "pairs": {
+  "1026.1": {
+   "board": "226.1",
+   "verdict": "differs",
+   "note": "The Board copy (last amended 2010) lacks the CFPB copy's RESPA and FIRREA authority, its section 1029 exclusion, its limits on certain mortgage disclosures in (c)(5), its extension of \u00a7 1026.42(i) to non-creditors and some business-purpose mortgages in (c)(6), and its references to open-end high-cost mortgages and the integrated disclosures. The Board copy still points to \u00a7\u00a7 226.5a and 226.5b where the CFPB copy points to \u00a7\u00a7 1026.60 and 1026.40.",
+   "ratio": 0.8189,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1026.2": {
+   "board": "226.2",
+   "verdict": "differs",
+   "note": "The CFPB version defines 'application' for mortgage disclosures and 'confirmed successor in interest', includes hybrid prepaid-credit cards in 'credit card', identifies the SOFR-based replacement for certain LIBOR indexes, and widens 'consumer' for automated valuation models. The Board version has none of these. The CFPB version also displays text from the disapproved 2024 overdraft rule, but that is not the only difference.",
+   "ratio": 0.8562,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.3": {
+   "board": "226.3",
+   "verdict": "differs",
+   "note": "The CFPB version has paragraph (h) for certain interest-free subordinate-lien assistance loans that meet its conditions. The creditor need not give the information booklet in \u00a7 1026.19(g), and may give compliant \u00a7 1026.18 disclosures instead of the integrated disclosures in \u00a7 1026.19(e) and (f). It also has paragraph (i), which makes this section's exemptions inapplicable to the automated valuation model rule in \u00a7 1026.42(i). The Board version stops at (g).",
+   "ratio": 0.7373,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "inaccurate"
+    }
+   }
+  },
+  "1026.4": {
+   "board": "226.4",
+   "verdict": "differs",
+   "note": "The CFPB version has finance-charge rules for prepaid accounts and hybrid prepaid-credit cards: paragraph (b)(11) and limits on the (c)(3) and (c)(4) exclusions. The Board version lacks them. The CFPB version also displays text from the disapproved 2024 overdraft rule, such as paragraph (b)(12), but the prepaid text is a separate difference.",
+   "ratio": 0.8822,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.5": {
+   "board": "226.5",
+   "verdict": "no_substantive_difference",
+   "note": "Differences are cross-reference renumbering (Board's 226.5a and 226.5b are CFPB's 1026.60 and 1026.40), removed reserved footnotes and style. Board's text is missing the '(ii) Timing requirements' label, but the timing rules themselves are in both.",
+   "ratio": 0.987,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.6": {
+   "board": "226.6",
+   "verdict": "differs",
+   "note": "The CFPB version adds paragraphs (b)(3)(iii)(D) and (E), which exclude certain fees on a prepaid account's asset feature from the charges disclosed for the credit feature. The Board version lacks them.",
+   "ratio": 0.9787,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.7": {
+   "board": "226.7",
+   "verdict": "differs",
+   "note": "The CFPB version applies the due-date and late-payment disclosures in (b)(11) to charge card accounts that are covered credit features of hybrid prepaid-credit cards. The Board version does not. The CFPB version also displays (b)(12)(iii) to (v) on repayment-disclosure format, credit counseling information and exemptions. The Board's text refers to (iv) and (v) but the eCFR does not display them, which looks like a gap in the codified text, not a different rule.",
+   "ratio": 0.9444,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.8": {
+   "board": "226.8",
+   "verdict": "no_substantive_difference",
+   "note": "Board has reserved footnote markers that CFPB has removed; the rest is punctuation.",
+   "ratio": 0.982,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.9": {
+   "board": "226.9",
+   "verdict": "differs",
+   "note": "The CFPB version requires notice when a margin changes because a LIBOR index is replaced on or after October 1, 2022, even if the margin falls. The Board version has no such rule. Some Board provisions on notice format, the right to reject a change and the workout exception are cut short in the eCFR (one ends at 'provided that:'). The Board's 2010 rule contained the missing workout conditions, so that looks like a gap in the codified text, not a different rule.",
+   "ratio": 0.9329,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.10": {
+   "board": "226.10",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same apart from part numbers.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "editorial"
+   }
+  },
+  "1026.11": {
+   "board": "226.11",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB versions differ only in punctuation and in the part number of a cross-reference.",
+   "ratio": 0.9943,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.12": {
+   "board": "226.12",
+   "verdict": "differs",
+   "note": "The CFPB version adds paragraph (d)(3)(ii), which limits periodic deductions for a covered credit feature of a hybrid prepaid-credit card to no more than once per calendar month. The Board version lacks it.",
+   "ratio": 0.9603,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.13": {
+   "board": "226.13",
+   "verdict": "differs",
+   "note": "Paragraph (i) of the CFPB copy has the 2016 prepaid-account and hybrid prepaid-credit card provisions and cites 12 CFR 1005.11 and 1005.18(e). The Board copy keeps the 2010 text, which cites 12 CFR 205.11 and has no prepaid provisions.",
+   "ratio": 0.9397,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.14": {
+   "board": "226.14",
+   "verdict": "no_substantive_difference",
+   "note": "Differences are cross-reference renumbering, removed reserved footnotes, a reworded heading for paragraph (c), and the agency to notify of an error in a calculation tool: the Board or the CFPB.",
+   "ratio": 0.9797,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.15": {
+   "board": "226.15",
+   "verdict": "split",
+   "note": "The Board version keeps paragraphs (e)(2) to (4), which allowed printed rescission waivers in areas hit by specified disasters in 1993 and 1994. The CFPB version omits them. One reader counted this as a difference. The other did not, because the exemptions have expired by their own terms.",
+   "ratio": 0.8305,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "substantive",
+    "before_audit": "split"
+   }
+  },
+  "1026.16": {
+   "board": "226.16",
+   "verdict": "no_substantive_difference",
+   "note": "Differences are cross-reference renumbering, removed reserved footnotes and punctuation.",
+   "ratio": 0.9919,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.17": {
+   "board": "226.17",
+   "verdict": "differs",
+   "note": "The CFPB version carves the integrated mortgage disclosures (\u00a7 1026.19(e) and (f)) and the information booklet (\u00a7 1026.19(g)) out of the general form and timing rules, bars delayed disclosure in (g) and (h) for those and the \u00a7 1026.19(a) disclosures, and requires the \u00a7 1026.20(d) disclosures to be a separate document. The Board version has none of these.",
+   "ratio": 0.9261,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1026.18": {
+   "board": "226.18",
+   "verdict": "differs",
+   "note": "The CFPB version excludes mortgages covered by the integrated disclosures (\u00a7 1026.19(e) and (f)) from this section. The Board version applies the section to each transaction, and excludes timeshare loans from the interest-rate and payment summary in (s) and the refinance statement in (t). The CFPB version's prepayment statements also cover partial prepayment. The Board version's address prepayment in full.",
+   "ratio": 0.9554,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.19": {
+   "board": "226.19",
+   "verdict": "differs",
+   "note": "The CFPB version limits paragraph (a) to certain reverse mortgages and adds the Loan Estimate, Closing Disclosure, cost tolerances and information booklet in (e) to (g). The Board version applies older early-disclosure rules to dwelling-secured mortgages covered by RESPA, other than home equity lines, with a separate timeshare paragraph (a)(5).",
+   "ratio": 0.3464,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.20": {
+   "board": "226.20",
+   "verdict": "differs",
+   "note": "The Board version keeps the 1987 variable-rate notice: 25 to 120 days before a payment at a new level is due, and at least yearly when the rate changes without a payment change. The CFPB version has a tabular payment-change notice (generally 60 to 120 days before, with shorter periods for some loans), an initial-adjustment notice (generally 210 to 240 days before the first adjusted payment, or at consummation if that payment is due within 210 days), an escrow cancellation notice and a successor-in-interest rule.",
+   "ratio": 0.1976,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1026.21": {
+   "board": "226.21",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "identical"
+   }
+  },
+  "1026.22": {
+   "board": "226.22",
+   "verdict": "split",
+   "note": "The CFPB version adds a cross-reference to the Closing Disclosure's finance-charge tolerance, \u00a7 1026.38(o)(2), when judging mortgage APR accuracy. Both readers counted that as a difference. An auditor did not, because that tolerance is the same as the one in the Board's \u00a7 226.18(d)(1).",
+   "ratio": 0.979,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive",
+    "before_audit": "differs"
+   }
+  },
+  "1026.23": {
+   "board": "226.23",
+   "verdict": "differs",
+   "note": "The Board copy keeps expired disaster-area rescission waivers for 1993 and 1994 disasters, the old footnotes and a material-disclosures reference to \u00a7 226.35(b)(2). The CFPB copy refers to \u00a7 1026.43(g) instead and adds accuracy tolerances for the total of payments in transactions subject to \u00a7 1026.19(e) and (f); it was amended in 2013 and 2017.",
+   "ratio": 0.812,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.24": {
+   "board": "226.24",
+   "verdict": "no_substantive_difference",
+   "note": "Board has a reserved footnote that CFPB has removed; the rest is capitalization, punctuation and citation style.",
+   "ratio": 0.9953,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.25": {
+   "board": "226.25",
+   "verdict": "differs",
+   "note": "The CFPB version adds paragraph (c): three-year retention for records of compliance with \u00a7 1026.19(e) and (f), loan originator compensation and ability to repay, and five years after consummation for completed Closing Disclosures and related documents. The Board version has only the general rule, two years, which agencies may lengthen.",
+   "ratio": 0.3245,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.26": {
+   "board": "226.26",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "identical"
+   }
+  },
+  "1026.27": {
+   "board": "226.27",
+   "verdict": "no_substantive_difference",
+   "note": "Board says 'this regulation' where CFPB says 'this part'.",
+   "ratio": 0.9783,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.28": {
+   "board": "226.28",
+   "verdict": "differs",
+   "note": "The CFPB copy has a sentence from its 2013 amendment, missing from the Board copy, saying that whether a State law is inconsistent with RESPA sections 4 and 5 (other than the section 5(c) counselor-list requirement) and \u00a7\u00a7 1026.19(e) and (f), 1026.37 and 1026.38 is decided under this section, not 12 CFR 1024.13. The CFPB copy also cites \u00a7 1026.60 where the Board copy cites \u00a7 226.5a.",
+   "ratio": 0.9294,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.29": {
+   "board": "226.29",
+   "verdict": "split",
+   "note": "Both versions let a state apply to exempt a class of transactions, following the procedures in its own part's appendix B. The Board's appendix also requires compliance with the Board's Rules of Procedure, 12 CFR part 262. The CFPB's does not. The readers, who compared only the section text, found no difference of substance. An auditor did.",
+   "ratio": 0.9433,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial",
+    "before_audit": "no_substantive_difference"
+   }
+  },
+  "1026.30": {
+   "board": "226.30",
+   "verdict": "no_substantive_difference",
+   "note": "Board has a reserved footnote and says 'this regulation'; CFPB has no footnote and says 'this part'.",
+   "ratio": 0.9496,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.31": {
+   "board": "226.31",
+   "verdict": "differs",
+   "note": "The CFPB version (amended 2013) applies the \u00a7 1026.32 disclosure timing to account opening as well as consummation, sets an open-end APR accuracy standard, and adds paragraph (h) on corrections and unintentional violations. The Board version (last amended 2007) has none of these. Both versions cover open-end reverse mortgages.",
+   "ratio": 0.7937,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.32": {
+   "board": "226.32",
+   "verdict": "differs",
+   "note": "Both versions cover loans secured by the consumer's principal dwelling. The CFPB version includes purchase loans and open-end credit, which the Board version exempts. The CFPB version compares the rate with the average prime offer rate (6.5 or 8.5 points), sets the points-and-fees test at 5 percent for larger loans and the lesser of 8 percent or a dollar figure for smaller ones, and adds a prepayment-penalty test. The Board version uses Treasury yields (8 or 10 points) and the greater of 8 percent or a dollar figure, and allows some prepayment penalties that the CFPB version bars. The dollar figures are adjusted yearly.",
+   "ratio": 0.3133,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.33": {
+   "board": "226.33",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "identical"
+   }
+  },
+  "1026.34": {
+   "board": "226.34",
+   "verdict": "differs",
+   "note": "The CFPB version applies its repayment-ability rule here only to open-end high-cost mortgages. It sends closed-end ones to \u00a7 1026.43, except certain temporary or bridge loans of twelve months or less. For high-cost mortgages generally it requires pre-loan counseling and restricts recommended default, modification and deferral fees, late fees (4 percent cap), payoff-statement fees and the financing of points and fees. The Board version covers closed-end loans subject to \u00a7 226.32, requires verified repayment ability, with a similar exception for short temporary or bridge loans, and presumes compliance when a creditor meets stated conditions, including using the largest payment in the first seven years.",
+   "ratio": 0.329,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1026.35": {
+   "board": "226.35",
+   "verdict": "differs",
+   "note": "The Board version has repayment-ability and prepayment-penalty rules and lets a creditor cancel escrow on a consumer's request received no earlier than 365 days after consummation. The CFPB version has neither rule in this section. It has further escrow exemptions, allows cancellation on a request received no earlier than five years after consummation and only if conditions on loan balance and payment status are met, and contains appraisal rules in (c). The Board's matching appraisal rules are in \u00a7 226.43.",
+   "ratio": 0.1685,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.36": {
+   "board": "226.36",
+   "verdict": "differs",
+   "note": "The CFPB version adds loan originator qualification and NMLSR ID duties, limits on mandatory arbitration and financed credit insurance, compliance procedures, counseling for some negative-amortization loans, and a limit of seven business days, with exceptions, for payoff statements. The Board version requires payoff balances within a reasonable time and lacks the rest. The CFPB version also has a broader loan originator definition and more detailed compensation rules.",
+   "ratio": 0.3013,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.39": {
+   "board": "226.39",
+   "verdict": "differs",
+   "note": "The CFPB version extends the transfer notice to closed-end loans secured by any dwelling or real property, requires a partial payment policy statement for closed-end loans other than reverse mortgages, and adds a rule for confirmed successors in interest. The Board version covers only loans secured by the consumer's principal dwelling and lacks the other two.",
+   "ratio": 0.836,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.42": {
+   "board": "226.42",
+   "verdict": "differs",
+   "note": "The CFPB version adds paragraph (i), quality control standards for automated valuation models used by certain mortgage originators and secondary market issuers, including for business-purpose mortgages secured by a consumer's principal dwelling. It excludes financial institutions as defined in 12 U.S.C. 3350(7), such as banks, and certain subsidiaries. The Board version has no such paragraph.",
+   "ratio": 0.8282,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.46": {
+   "board": "226.46",
+   "verdict": "split",
+   "note": "In (b)(5)(iii) the Board version reads 'open-end credit any loan', without the 'or' that the CFPB version has, so the exclusion is hard to parse. The readers treated this as a typographical error. An auditor thought it made coverage ambiguous.",
+   "ratio": 0.9954,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial",
+    "before_audit": "no_substantive_difference"
+   }
+  },
+  "1026.47": {
+   "board": "226.47",
+   "verdict": "no_substantive_difference",
+   "note": "Differences are capitalization, the spelling of cosigner and a section symbol.",
+   "ratio": 0.9967,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1026.48": {
+   "board": "226.48",
+   "verdict": "split",
+   "note": "In (c)(3) and (c)(4) the Board version cites \u00a7 228.47(b), which is outside Regulation Z, where the CFPB version cites \u00a7 1026.47(b). The readers treated this as a citation error. An auditor thought it left the Board's instruction unusable as written.",
+   "ratio": 0.997,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial",
+    "before_audit": "no_substantive_difference"
+   }
+  },
+  "1026.51": {
+   "board": "226.51",
+   "verdict": "differs",
+   "note": "The Board version requires card issuers to consider the consumer's independent ability to pay. The CFPB version (amended 2013) lets issuers count income and assets to which the consumer has a reasonable expectation of access. It also adds (b)(2)(i): an under-21 consumer who qualified alone can get a higher limit only with an independent ability to pay, or if a cosigner, guarantor or joint applicant aged 21 or older, with the ability to make the payments, agrees in writing to be liable for the debt.",
+   "ratio": 0.8634,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "inaccurate"
+    }
+   }
+  },
+  "1026.52": {
+   "board": "226.52",
+   "verdict": "differs",
+   "note": "Paragraph (a) caps certain fees a consumer must pay (not late, over-limit or returned-payment fees) at 25 percent of the credit limit when the account is opened. The CFPB version counts fees in the first year. The Board's text also counts fees before account opening, but a 2011 court order kept that part from taking effect. In (b), on penalty fees, the Board's text has $25 and $35 safe harbors, subject to yearly adjustment. The CFPB's displays the vacated 2024 late-fee rule: $32 and $43 for first and repeat violations, and $8 for late payments except at smaller card issuers.",
+   "ratio": 0.8392,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1026.53": {
+   "board": "226.53",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are word for word the same, so there is no differing text to quote.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "identical"
+   }
+  },
+  "1026.54": {
+   "board": "226.54",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same apart from part numbers in cross-references.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "editorial"
+   }
+  },
+  "1026.55": {
+   "board": "226.55",
+   "verdict": "differs",
+   "note": "The CFPB copy has paragraph (b)(7), an exception for replacing an index and margin, including the move from LIBOR, which the Board copy lacks. The CFPB copy also cites \u00a7 1026.40 in (d)(2) where the Board copy cites \u00a7 226.5b.",
+   "ratio": 0.8568,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1026.56": {
+   "board": "226.56",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same apart from part numbers in cross-references.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "editorial"
+   }
+  },
+  "1026.57": {
+   "board": "226.57",
+   "verdict": "split",
+   "note": "The Board version keeps an expired deadline, a first report covering 2009 due by February 22, 2010. The CFPB version drops it and names the CFPB, not the Board, as the agency that receives the annual report. One reader counted this as a difference. The other did not.",
+   "ratio": 0.9719,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "substantive",
+    "before_audit": "split"
+   }
+  },
+  "1026.58": {
+   "board": "226.58",
+   "verdict": "differs",
+   "note": "The Board version's 'pricing information', which is part of the agreement to be submitted and posted, includes the rate disclosures in \u00a7 226.6(b)(4). The CFPB version stops at (b)(2)(xii). The CFPB version also has paragraph (g), an expired suspension of four quarterly submissions in 2015 and 2016. Its extension of the 'open account' definition to \u00a7 1026.52 comes from the vacated 2024 late-fee rule.",
+   "ratio": 0.9803,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1026.59": {
+   "board": "226.59",
+   "verdict": "differs",
+   "note": "The Board version lacks the CFPB version's LIBOR-transition provisions: (f)(3), which ends the review obligation when the rate is reduced to one set by a replacement formula that meets stated conditions and matches the earlier LIBOR-based formula, and the exception in (h)(3).",
+   "ratio": 0.8666,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1005.1": {
+   "board": "205.1",
+   "verdict": "split",
+   "note": "The CFPB version's purpose paragraph adds remittance transfers and persons other than financial institutions. The Board version mentions neither. Both readers counted this as a difference in coverage. An auditor called it borderline, because a purpose clause imposes no duty of its own.",
+   "ratio": 0.9333,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive",
+    "before_audit": "differs"
+   }
+  },
+  "1005.2": {
+   "board": "205.2",
+   "verdict": "differs",
+   "note": "Both versions define 'account' to include checking, savings and other consumer asset accounts, and payroll card accounts. The CFPB version also includes prepaid accounts, such as government benefit accounts and general prepaid products, with listed exclusions. The CFPB version's 'financial institution' leaves out persons excluded from its coverage by section 1029 of the Consumer Financial Protection Act. The Board version has no such exclusion.",
+   "ratio": 0.6953,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1005.3": {
+   "board": "205.3",
+   "verdict": "differs",
+   "note": "The CFPB version leaves out persons excluded from its coverage by section 1029 of the Consumer Financial Protection Act and says subpart B applies to remittance transfer providers. The Board version has neither and still carries two expired provisions: a supplemental check-conversion notice that ran until December 31, 2009 and a fee-disclosure delay that ran through December 31, 2007.",
+   "ratio": 0.8801,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1005.4": {
+   "board": "205.4",
+   "verdict": "no_substantive_difference",
+   "note": "The only differences are part numbers and one closing parenthesis that the Board copy has and the CFPB copy lacks.",
+   "ratio": 0.9968,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.5": {
+   "board": "205.5",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same apart from part numbers in cross-references.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "editorial"
+   }
+  },
+  "1005.6": {
+   "board": "205.6",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are the same apart from part numbers in cross-references.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "editorial"
+   }
+  },
+  "1005.7": {
+   "board": "205.7",
+   "verdict": "no_substantive_difference",
+   "note": "The differences are cross-references and capitalization. The Board version cites \u00a7 205.16(a)(1) for the ATM operator definition, a paragraph that does not exist. The CFPB version cites \u00a7 1005.16(a), where the definition is.",
+   "ratio": 0.9821,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.8": {
+   "board": "205.8",
+   "verdict": "no_substantive_difference",
+   "note": "The CFPB copy adds 'of this part' to a cross-reference and lowercases 'appendix'; the Board copy does not. The notice requirements are the same.",
+   "ratio": 0.9903,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.9": {
+   "board": "205.9",
+   "verdict": "no_substantive_difference",
+   "note": "The Board copy repeats 'for' in the list of fees on the periodic statement and the CFPB copy does not; the rest is cross-reference style.",
+   "ratio": 0.996,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.10": {
+   "board": "205.10",
+   "verdict": "differs",
+   "note": "The CFPB version says the exception for overdraft credit plans and minimum-balance credit, in the ban on requiring repayment by preauthorized transfer, does not apply to covered credit features of hybrid prepaid-credit cards. The Board version has no such limit. The CFPB version also displays a sentence from the disapproved 2024 overdraft rule.",
+   "ratio": 0.9567,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1005.11": {
+   "board": "205.11",
+   "verdict": "no_substantive_difference",
+   "note": "The CFPB copy spells out that Regulation T is the Board of Governors' regulation and adjusts cross-references and quotation marks; the Board copy has the same error-resolution duties and time limits.",
+   "ratio": 0.9894,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.12": {
+   "board": "205.12",
+   "verdict": "differs",
+   "note": "The Board copy (last amended 2010) cites Regulation Z as part 226 and lacks the CFPB copy's 2016 provisions on prepaid accounts and hybrid prepaid-credit cards. The CFPB copy cites section 916 of the Act for civil liability where the Board copy cites section 915.",
+   "ratio": 0.7789,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1005.13": {
+   "board": "205.13",
+   "verdict": "split",
+   "note": "The Board version says compliance is enforced by the agencies in its appendix B. The CFPB version points to section 918 of the Act. The two also cite different sections of the Act for when records must be held after notice of a lawsuit. The readers treated this as renumbering. Both auditors thought it could matter.",
+   "ratio": 0.9,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial",
+    "before_audit": "no_substantive_difference"
+   }
+  },
+  "1005.14": {
+   "board": "205.14",
+   "verdict": "no_substantive_difference",
+   "note": "The CFPB copy adds 'of this part' and the abbreviation '(ACH)'; the Board copy has the same requirements without them.",
+   "ratio": 0.9932,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1005.15": {
+   "board": "205.15",
+   "verdict": "differs",
+   "note": "Both versions let a government agency provide account access and histories instead of periodic statements: a balance by telephone and at a terminal, and a written history on request, which must cover at least 60 days in the Board version and 24 months in the CFPB version. The CFPB version also requires at least 12 months of electronic history for that alternative, and adds pre-acquisition and fee disclosures, revised liability and error-resolution timing, and rules for hybrid prepaid-credit cards.",
+   "ratio": 0.4789,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1005.16": {
+   "board": "205.16",
+   "verdict": "differs",
+   "note": "The Board version's text still calls for a fee notice on the ATM as well as a screen or paper notice, although Congress removed the on-machine requirement from the statute in December 2012. It also keeps an exemption that expired December 31, 2004. The CFPB version (amended 2013) requires only the screen or paper notice.",
+   "ratio": 0.6848,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1005.17": {
+   "board": "205.17",
+   "verdict": "differs",
+   "note": "The CFPB copy excludes from 'overdraft service' covered separate credit features accessible by a hybrid prepaid-credit card and certain credit extended through a negative balance on a prepaid account. The Board copy lacks this fourth exclusion.",
+   "ratio": 0.9712,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1005.18": {
+   "board": "205.18",
+   "verdict": "differs",
+   "note": "The Board version is the payroll card account rule, whose alternative to periodic statements includes 60-day histories. The CFPB version covers prepaid accounts generally. It generally requires a short-form disclosure before the consumer acquires the account, and a long-form one that may come later in some retail and telephone sales. Its alternative to periodic statements includes at least 12 months of electronic history and 24 months of written history on request, except that some unverified accounts need no written history.",
+   "ratio": 0.13,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1005.20": {
+   "board": "205.20",
+   "verdict": "no_substantive_difference",
+   "note": "The CFPB version says 'mandatory compliance date' where the Board version says 'effective date' in (h)(1). In (h)(2)(iii), a notice requirement that ended January 31, 2013, it cites section 916 of the Act (civil liability) where the Board version cites section 915 (gift card fees). The continuing rules are the same.",
+   "ratio": 0.9886,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1002.1": {
+   "board": "202.1",
+   "verdict": "differs",
+   "note": "The CFPB copy excludes from its scope persons outside its coverage under section 1029 of the Consumer Financial Protection Act; the Board copy applies to all creditors as defined, with no such exclusion. The OMB control numbers also differ.",
+   "ratio": 0.8868,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1002.2": {
+   "board": "202.2",
+   "verdict": "split",
+   "note": "The CFPB version adds that its definitions apply 'or as otherwise defined in subpart B'. The Board version has no subpart B. One reader counted this as a difference. The other did not, because the definitions themselves are otherwise the same.",
+   "ratio": 0.993,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "substantive",
+    "before_audit": "split"
+   }
+  },
+  "1002.3": {
+   "board": "202.3",
+   "verdict": "no_substantive_difference",
+   "note": "The Board copy says 'this regulation' where the CFPB copy says 'this part', and the Regulation Z cross-reference is renumbered. The exceptions are the same.",
+   "ratio": 0.9865,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1002.4": {
+   "board": "202.4",
+   "verdict": "differs",
+   "note": "The Board version bars statements to applicants or prospective applicants that would discourage a reasonable person, on a prohibited basis, from making or pursuing an application. The CFPB version, amended in 2026, bars statements directed at them that the creditor knows or should know would cause a reasonable person to believe the creditor would deny credit, or grant it on less favorable terms, because of a prohibited basis characteristic. It counts visual images, such as symbols, photographs or videos, as statements.",
+   "ratio": 0.8582,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1002.5": {
+   "board": "202.5",
+   "verdict": "differs",
+   "note": "The CFPB copy has paragraph (a)(4), which permits creditors to collect ethnicity, race and sex information for certain HMDA-excluded loans and additional co-applicants, and minority- or women-owned status and principal owners' demographics for certain small business applications. The Board copy lacks it. The CFPB copy was amended in 2017, 2023 and 2026.",
+   "ratio": 0.648,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "incomplete"
+    }
+   }
+  },
+  "1002.6": {
+   "board": "202.6",
+   "verdict": "differs",
+   "note": "The Board version has a footnote saying the Act's legislative history indicates that Congress intended an 'effects test' concept to apply to a creditor's determination of creditworthiness. The CFPB version, amended in 2026, has no such footnote and says the Act does not provide that the 'effects test' applies for determining whether there is discrimination.",
+   "ratio": 0.9463,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1002.7": {
+   "board": "202.7",
+   "verdict": "no_substantive_difference",
+   "note": "The only difference is the spacing of a dash in a heading; the Board copy has spaces around it and the CFPB copy does not.",
+   "ratio": 0.9972,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1002.8": {
+   "board": "202.8",
+   "verdict": "differs",
+   "note": "The CFPB version, amended in 2026, bars for-profit special purpose credit programs from using race, color, national origin or sex for eligibility. It requires more in the written plan of every for-profit program, and further justification and evidence for each participant when another prohibited basis is used. The Board version lacks these limits, names race, national origin and sex as examples of permitted common characteristics, and also allows programs for people who probably would not get credit or would get it on less favorable terms.",
+   "ratio": 0.7335,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1002.9": {
+   "board": "202.9",
+   "verdict": "split",
+   "note": "Each version sends the creditor to its own part's appendix A for what to name in an adverse action notice: the 'appropriate agency' in the Board version, the 'appropriate agency or agencies' in the CFPB version. The appendices differ too. The CFPB's names the CFPB for some institutions, and the Board's does not mention it. The readers, who compared only the section text, found no difference of substance. Both auditors did.",
+   "ratio": 0.995,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial",
+    "before_audit": "no_substantive_difference"
+   }
+  },
+  "1002.10": {
+   "board": "202.10",
+   "verdict": "no_substantive_difference",
+   "note": "The Board and CFPB texts are word for word the same, so there is no differing text to quote.",
+   "ratio": 1.0,
+   "basis": {
+    "october_24": false,
+    "claude": "identical",
+    "codex": "identical"
+   }
+  },
+  "1002.11": {
+   "board": "202.11",
+   "verdict": "no_substantive_difference",
+   "note": "The Board version says 'this regulation' where the CFPB version says 'this part', and each names its own agency as the one to ask for a determination or an exemption. The standards are the same.",
+   "ratio": 0.9743,
+   "basis": {
+    "october_24": false,
+    "claude": "editorial",
+    "codex": "editorial"
+   }
+  },
+  "1002.12": {
+   "board": "202.12",
+   "verdict": "differs",
+   "note": "The CFPB copy (amended 2017 and 2023) requires creditors to keep information obtained under \u00a7 1002.5(a)(4) and makes its business-credit retention periods yield where subpart B provides otherwise; the subpart B periods themselves are not in this section. The Board copy, last amended in 2011, has neither.",
+   "ratio": 0.9442,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1002.13": {
+   "board": "202.13",
+   "verdict": "differs",
+   "note": "The CFPB copy (amended 2017) lets creditors use either the aggregate ethnicity and race categories or the categories and subcategories in appendix B to 12 CFR part 1003, and makes collection optional for a second or additional co-applicant. The Board copy has only the aggregate categories and no co-applicant provision.",
+   "ratio": 0.8541,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "inaccurate",
+     "codex": "inaccurate"
+    }
+   }
+  },
+  "1002.14": {
+   "board": "202.14",
+   "verdict": "differs",
+   "note": "The CFPB version (2013) requires creditors to give applicants copies of all appraisals and other written valuations developed in connection with an application for credit to be secured by a first lien on a dwelling, with timing, notice and waiver rules. The Board version covers credit secured by any lien on a dwelling, lets creditors provide appraisal reports routinely or on written request, and exempts creditors subject to NCUA appraisal-copy rules.",
+   "ratio": 0.2974,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "incomplete",
+     "codex": "accurate"
+    }
+   }
+  },
+  "1002.15": {
+   "board": "202.15",
+   "verdict": "differs",
+   "note": "The Board copy says the self-test privilege also bars use by a prospective applicant who alleges a discouragement violation under \u00a7 202.4(b). The CFPB copy deletes that parenthetical and names only a government agency or an applicant.",
+   "ratio": 0.9884,
+   "basis": {
+    "october_24": false,
+    "claude": "substantive",
+    "codex": "substantive"
+   }
+  },
+  "1002.16": {
+   "board": "202.16",
+   "verdict": "differs",
+   "note": "The Board version still lists the Office of Thrift Supervision, does not mention the CFPB, and sets a general limit of two years for a civil action. The CFPB version drops the Office of Thrift Supervision, adds the CFPB, and sets a general limit of five years, the period now in the statute. Both also allow an action within one year after certain timely government enforcement actions begin.",
+   "ratio": 0.9289,
+   "basis": {
+    "october_24": true,
+    "summary_check": {
+     "claude": "accurate",
+     "codex": "accurate"
+    }
+   }
+  }
+ }
+}
