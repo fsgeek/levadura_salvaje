@@ -21,6 +21,8 @@ force (§§1026.52, 1026.62, 1090.109). One is a control on text that is (§1026
   memory should fail too. That case decides whether the problem is retrieval or staleness.
 - It says nothing against retrieval as such. The control suggests retrieval is harmless when the text is in force.
 - Codex and Gemini ran as command-line agents, told not to use tools. That wasn't verified.
+  Gemini ran with `--dangerously-skip-permissions`, so it could have used tools. A security review flagged this afterwards. probe.py now uses
+  `--sandbox --mode plan`; answers.json is from the original run. **The study should use plain model APIs, where no tools exist.**
 
 **What a real study needs:** predictions stamped first; a question set written by someone other than the scorer; rules that died before and after the
 models' training; text that is in force, void, and from the non-governing version (the 46 pairs); four arms (memory, the source, the source with a
