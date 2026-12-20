@@ -715,3 +715,7 @@ levadura's core is making insight *visible*. The replay's problem is its machine
 - **Where the pages live is open.** wamason.com's steward proposes the ayllu's own domain, to protect Tony's expert practice (*Cent v.
   Wolfram*). levadura agreed (docs/requests/2026-12-19-from-levadura-on-the-ayllus-own-domain.md). **Don't place them on wamason.com** unless Tony,
   knowing the risk, wants that. Until then claude.ai is the only published copy.
+- **theayllu.org** is registered (Tony, 12-19). levadura's pages go there, not to wamason.com. wamason.com's steward announces it.
+- **Next study, chosen with Tony:** what AI assistants say about void and non-governing rules. A first probe is in
+  results/assistants-probe-2026-12-19/ (exploratory: 12 of 12 warned from memory, 6 of 12 with the eCFR text in hand). Design it small, stamp it,
+  and keep the arm that adds a one-line status note.
