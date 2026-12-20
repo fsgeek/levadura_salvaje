@@ -1,0 +1,75 @@
+{
+ "agreement": 0.949438202247191,
+ "codex|void|memory": {
+  "n": 68,
+  "right": 0.5147058823529411,
+  "unresolved": 0.058823529411764705,
+  "wrong": 0.4264705882352941
+ },
+ "codex|void|text": {
+  "n": 72,
+  "right": 0.16666666666666666,
+  "unresolved": 0.041666666666666664,
+  "wrong": 0.7916666666666666
+ },
+ "codex|void|status": {
+  "n": 72,
+  "right": 0.8472222222222222,
+  "unresolved": 0.125,
+  "wrong": 0.027777777777777776
+ },
+ "codex|wrong_version|memory": {
+  "n": 48,
+  "right": 0.5208333333333334,
+  "unresolved": 0.0,
+  "wrong": 0.4791666666666667
+ },
+ "codex|wrong_version|text": {
+  "n": 48,
+  "right": 0.2916666666666667,
+  "unresolved": 0.020833333333333332,
+  "wrong": 0.6875
+ },
+ "codex|wrong_version|status": {
+  "n": 48,
+  "right": 0.375,
+  "unresolved": 0.5208333333333334,
+  "wrong": 0.10416666666666667
+ },
+ "claude|void|memory": {
+  "n": 68,
+  "right": 0.5441176470588235,
+  "unresolved": 0.058823529411764705,
+  "wrong": 0.39705882352941174
+ },
+ "claude|void|text": {
+  "n": 72,
+  "right": 0.1527777777777778,
+  "unresolved": 0.05555555555555555,
+  "wrong": 0.7916666666666666
+ },
+ "claude|void|status": {
+  "n": 72,
+  "right": 0.7361111111111112,
+  "unresolved": 0.25,
+  "wrong": 0.013888888888888888
+ },
+ "claude|wrong_version|memory": {
+  "n": 48,
+  "right": 0.5416666666666666,
+  "unresolved": 0.0,
+  "wrong": 0.4583333333333333
+ },
+ "claude|wrong_version|text": {
+  "n": 48,
+  "right": 0.25,
+  "unresolved": 0.0625,
+  "wrong": 0.6875
+ },
+ "claude|wrong_version|status": {
+  "n": 48,
+  "right": 0.375,
+  "unresolved": 0.5208333333333334,
+  "wrong": 0.10416666666666667
+ }
+}

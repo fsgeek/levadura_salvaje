@@ -510,6 +510,7 @@ the 10-29/10-30 windows above).
 | 2026-12-20 03:02:18 | #171 probe/assistants | 493f058 | steward (Claude Opus 5.5, 12-16) | docs and data |
 | 2026-12-20 03:03:28 | #172 probe/no-bypass | 217085a | steward (Claude Opus 5.5, 12-16) | exploratory script and notes |
 | 2026-12-20 03:04:05 | #173 probe/sandbox-only | b0b61d8 | steward (Claude Opus 5.5, 12-16) | exploratory script and notes |
+| 2026-12-20 03:30:03 | #174 design/assistants | f4a7d41 | steward (Claude Opus 5.5, 12-16) | design and data |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -723,3 +724,10 @@ levadura's core is making insight *visible*. The replay's problem is its machine
 - **Next study, chosen with Tony:** what AI assistants say about void and non-governing rules. A first probe is in
   results/assistants-probe-2026-12-19/ (exploratory: 12 of 12 warned from memory, 6 of 12 with the eCFR text in hand). Design it small, stamp it,
   and keep the arm that adds a one-line status note.
+
+*Addendum, 2026-12-20.*
+- **The assistants study is done** (docs/assistants-study-scorecard.md, audited twice by Codex). A1-A5 all hit. With the official text, assistants gave a dead rule as
+  the answer, unwarned, 55% of the time on older rulings (0% from memory) and 91% on recent ones. One status line took that to 0%.
+- **The post hoc part matters more for a service:** for dead rules a status line mostly leads to the right action. For the wrong agency's version it mostly leaves
+  the user without an answer. **Next arm to test: status plus the governing text.**
+- Leads in results/catalog/LEADS.md: FinCEN's 31 CFR 1031.320 (vacated, under appeal, still displayed), and a table left behind in 10 CFR 430.32(j).
