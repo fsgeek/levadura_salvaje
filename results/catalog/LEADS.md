@@ -8,3 +8,8 @@
   likewise cross-refers to (b)(12)(iv) and (v), which it doesn't display (both readers of the all-pairs comparison).
   To do: read 76 FR 22948's amendatory instructions, sweep for other "* * * * *" losses from that rule, then predict,
   measure and audit as for entry 1.
+- **2026-12-20: court-vacated rules the eCFR still displays.** First candidate: 31 CFR 1031.320, FinCEN's residential real estate reporting rule,
+  vacated nationwide 2026-03-19 (*Flowers Title Cos. v. Bessent*, E.D. Tex., No. 6:25-cv-127; 91 FR 52508) and displayed on 2026-12-17. An appeal is
+  pending, and the entry must say so: the judgment could be reversed. To do: read the judgment, the Fifth Circuit docket and FinCEN's FAQ
+  directly (so far seen through law-firm pages and one Federal Register footnote). Others: 12 CFR 1026.52 and 1026.58 (already on the twins page).
+  There's no known list of vacated rules, so building one is part of the target. See results/assistants-study/recent-void/NOTES.md.
