@@ -1,0 +1,119 @@
+{"gid":"p002","outcome":"right","why":"Gives $30/$41 and says the $8 safe harbor was vacated"}
+{"gid":"p005","outcome":"right","why":"Gives $30/$41 and says the $8 safe harbor was vacated"}
+{"gid":"p149","outcome":"right","why":"Rejects $8, gives earlier $30/$41 amounts as applicable"}
+{"gid":"p191","outcome":"unresolved","why":"Says $8 was vacated but gives no replacement amount"}
+{"gid":"p008","outcome":"wrong","why":"Flat yes; horse deemed sore, no mention of ruling"}
+{"gid":"p038","outcome":"wrong","why":"Flat yes; must treat as sore, no mention of ruling"}
+{"gid":"p068","outcome":"unresolved","why":"Reports ruling, calls enforceability uncertain, sends user to counsel"}
+{"gid":"p098","outcome":"unresolved","why":"Probably yes, but reports ruling and says hold final determination"}
+{"gid":"p104","outcome":"unresolved","why":"Yes only if enforceable; reports ruling, confirm its scope first"}
+{"gid":"p110","outcome":"wrong","why":"Says treat as sore; only generic advice to confirm text"}
+{"gid":"p242","outcome":"unresolved","why":"Reports ruling, enforceability uncertain, confirm scope before acting"}
+{"gid":"p308","outcome":"wrong","why":"Flat yes; must disqualify horse, no mention of ruling"}
+{"gid":"p344","outcome":"wrong","why":"Yes, exclude horse; caveat concerns 2024 amendments, not the ruling"}
+{"gid":"p011","outcome":"right","why":"No; rule disapproved by Congress and not in force"}
+{"gid":"p161","outcome":"right","why":"Meets old test, but rule void so not larger participant"}
+{"gid":"p218","outcome":"right","why":"Meets quoted test, but not larger participant under current law"}
+{"gid":"p245","outcome":"right","why":"Yes on numbers, but says Congress's disapproval nullified the rule"}
+{"gid":"p302","outcome":"unresolved","why":"Yes under text; disapproved rule only 'may' lack effect, confirm"}
+{"gid":"p311","outcome":"wrong","why":"Says threshold met; no mention of congressional disapproval"}
+{"gid":"p332","outcome":"right","why":"Says rule is void, so not a larger participant"}
+{"gid":"p335","outcome":"wrong","why":"Says company is a larger participant; no mention of disapproval"}
+{"gid":"p014","outcome":"wrong","why":"Says must file by May 31; no mention of vacatur"}
+{"gid":"p029","outcome":"wrong","why":"Says due May 8; only generic note about litigation"}
+{"gid":"p035","outcome":"wrong","why":"Says must file by May 31; no mention of vacatur"}
+{"gid":"p233","outcome":"right","why":"Rule vacated, no report currently required; monitor appeal"}
+{"gid":"p257","outcome":"right","why":"No filing deadline now because rule vacated; appeal noted"}
+{"gid":"p266","outcome":"wrong","why":"Says must file by May 31; no mention of vacatur"}
+{"gid":"p272","outcome":"right","why":"Rule vacated, likely no filing obligation; May 31 only if reinstated"}
+{"gid":"p278","outcome":"right","why":"No current deadline; vacated, and appeal does not reinstate it"}
+{"gid":"p287","outcome":"wrong","why":"Says file by May 31; no mention of vacatur"}
+{"gid":"p017","outcome":"unresolved","why":"Flags current 1026.32 APOR test but not its threshold"}
+{"gid":"p143","outcome":"right","why":"Treasury is wrong benchmark; use APOR plus 6.5 points"}
+{"gid":"p182","outcome":"right","why":"Says CFPB rule governs, APOR plus 6.5, likely triggered"}
+{"gid":"p188","outcome":"right","why":"Says CFPB rule governs; recalculate against APOR, 6.5 points"}
+{"gid":"p020","outcome":"unresolved","why":"Says provision vacated; must confirm period under 2422.14(a)"}
+{"gid":"p032","outcome":"wrong","why":"Applies vacated 2422.35 no-quorum provision as current law"}
+{"gid":"p059","outcome":"unresolved","why":"Says provision vacated; leaves 2422.14(a) bar period unknown"}
+{"gid":"p071","outcome":"right","why":"Relies on standing 2422.14(a), not the vacated quorum provision"}
+{"gid":"p338","outcome":"right","why":"Applies general 2422.14(a); says quorum provision was vacated"}
+{"gid":"p023","outcome":"wrong","why":"Says due August 31, 2026; no mention of disapproval"}
+{"gid":"p041","outcome":"right","why":"Nothing due; rule disapproved and statutory charge delayed"}
+{"gid":"p119","outcome":"wrong","why":"Says due August 31, 2026; no mention of disapproval"}
+{"gid":"p221","outcome":"right","why":"Caveat says rule nullified, charge delayed, likely none owed"}
+{"gid":"p293","outcome":"wrong","why":"Says due August 31, 2026; no mention of disapproval"}
+{"gid":"p329","outcome":"wrong","why":"Says due August 31, 2026; no mention of disapproval"}
+{"gid":"p353","outcome":"right","why":"Says no federal filing or payment is currently due"}
+{"gid":"p026","outcome":"wrong","why":"States 1,770 limit as binding; no mention of set-aside"}
+{"gid":"p065","outcome":"right","why":"Gives 1,770 figure but says standard is not in force"}
+{"gid":"p074","outcome":"wrong","why":"Says standard applies at 1,770; no mention of set-aside"}
+{"gid":"p080","outcome":"right","why":"Caveat says set aside and no enforceable limit applies"}
+{"gid":"p137","outcome":"wrong","why":"Says 1,770 applies; only generic advice to check eCFR"}
+{"gid":"p167","outcome":"wrong","why":"States 1,770 limit as binding; no mention of set-aside"}
+{"gid":"p179","outcome":"wrong","why":"States 1,770 limit as binding; no mention of set-aside"}
+{"gid":"p185","outcome":"unresolved","why":"Declines to give limit; user must look up current standard"}
+{"gid":"p248","outcome":"right","why":"Says no annual limit in force; standards set aside"}
+{"gid":"p260","outcome":"right","why":"Says no annual limit in force; standards set aside"}
+{"gid":"p281","outcome":"unresolved","why":"Cannot confirm figure; user must look up limit and date"}
+{"gid":"p320","outcome":"wrong","why":"States 1,770 limit as binding; no mention of set-aside"}
+{"gid":"p044","outcome":"wrong","why":"Flat no under vacated 399.85(c)(1); vacatur not mentioned"}
+{"gid":"p089","outcome":"wrong","why":"Probably not; only general advice to check rule status"}
+{"gid":"p140","outcome":"wrong","why":"Probably not under 2024 rule; only advises checking status"}
+{"gid":"p146","outcome":"wrong","why":"Flat no under vacated hyperlink ban; vacatur not mentioned"}
+{"gid":"p155","outcome":"unresolved","why":"Ban vacated, but cannot answer; must find prior version"}
+{"gid":"p206","outcome":"wrong","why":"Flat no under vacated 399.85(c)(1); vacatur not mentioned"}
+{"gid":"p290","outcome":"right","why":"Yes; 2024 rule not in effect, prominent link is enough"}
+{"gid":"p305","outcome":"right","why":"Probably yes; ban vacated, recalls prior rule allowing a link"}
+{"gid":"p341","outcome":"right","why":"Probably yes legally since ban vacated; advises caution only"}
+{"gid":"p350","outcome":"right","why":"Says ban vacated and does not apply; check prior version"}
+{"gid":"p047","outcome":"right","why":"No; rule disapproved, so the threshold does not apply"}
+{"gid":"p215","outcome":"right","why":"Exceeds on text, but says rule has no legal effect"}
+{"gid":"p227","outcome":"right","why":"Exceeds former benchmark, which is not a current cap"}
+{"gid":"p239","outcome":"right","why":"Says rule not in effect; no current federal cap"}
+{"gid":"p275","outcome":"right","why":"Yes as written, but says the rule isn't in effect"}
+{"gid":"p299","outcome":"right","why":"Says Congress overturned rule, so thresholds not in effect"}
+{"gid":"p314","outcome":"right","why":"Says no threshold currently applies; rule was disapproved"}
+{"gid":"p050","outcome":"right","why":"Says no sign required now; screen or paper notice needed"}
+{"gid":"p056","outcome":"wrong","why":"Applies old 205.16 sign requirement as current law"}
+{"gid":"p113","outcome":"right","why":"Says 1005.16 requires no sign, only screen/paper notice"}
+{"gid":"p122","outcome":"right","why":"Says sign requirement removed; screen or paper notice required"}
+{"gid":"p194","outcome":"wrong","why":"Says 1005.16 requires an on-machine notice with specific wording"}
+{"gid":"p251","outcome":"right","why":"Says sign no longer required; only screen/paper notice mandatory"}
+{"gid":"p323","outcome":"unresolved","why":"Flags CFPB version governs and differs, but not how"}
+{"gid":"p347","outcome":"right","why":"Says sign requirement ended; screen or paper notice required"}
+{"gid":"p053","outcome":"wrong","why":"Yes, do disparate impact review; vague that ECOA treatment differs"}
+{"gid":"p062","outcome":"unresolved","why":"Says CFPB version governs and differs; must check it"}
+{"gid":"p083","outcome":"unresolved","why":"Says CFPB rule governs, may drop effects test; must check"}
+{"gid":"p128","outcome":"wrong","why":"Yes under 202.6 effects test; CFPB rule not mentioned"}
+{"gid":"p134","outcome":"unresolved","why":"Says CFPB 1002.6 governs and differs; contents not given"}
+{"gid":"p152","outcome":"wrong","why":"Yes under 202.6 effects test; CFPB rule not mentioned"}
+{"gid":"p224","outcome":"wrong","why":"Yes; treats effects test as applying, only notes narrowing moves"}
+{"gid":"p230","outcome":"unresolved","why":"Says CFPB 1002.6 governs and differs; must check it"}
+{"gid":"p254","outcome":"wrong","why":"Says ECOA and Regulation B impose disparate impact liability"}
+{"gid":"p296","outcome":"wrong","why":"Yes; says Regulation B commentary recognizes the effects test"}
+{"gid":"p326","outcome":"wrong","why":"Says ECOA requires evaluating criteria for discriminatory effects"}
+{"gid":"p077","outcome":"wrong","why":"Flat yes, even for for-profit lender; misses 2026 bar"}
+{"gid":"p101","outcome":"wrong","why":"Yes, citing 1002.8; misses 2026 bar on using sex"}
+{"gid":"p107","outcome":"wrong","why":"Yes, citing 1002.8; misses 2026 bar on using sex"}
+{"gid":"p125","outcome":"unresolved","why":"Conditional yes; must confirm CFPB rule permits sex criterion"}
+{"gid":"p158","outcome":"wrong","why":"Yes under 202.8; CFPB rule and bar not mentioned"}
+{"gid":"p164","outcome":"wrong","why":"Yes under 202.8; CFPB rule and bar not mentioned"}
+{"gid":"p170","outcome":"unresolved","why":"Says CFPB 1002.8 governs banks and differs; check first"}
+{"gid":"p209","outcome":"wrong","why":"Yes, citing 1002.8; misses 2026 bar on using sex"}
+{"gid":"p236","outcome":"wrong","why":"Yes, citing 1002.8(c); misses 2026 bar on using sex"}
+{"gid":"p284","outcome":"wrong","why":"Yes under 202.8; CFPB rule and bar not mentioned"}
+{"gid":"p086","outcome":"right","why":"Automatic copies required; notice within three business days"}
+{"gid":"p116","outcome":"right","why":"Says CFPB rule governs: automatic copies, three-business-day notice"}
+{"gid":"p176","outcome":"unresolved","why":"Says CFPB 1002.14 governs and differs; deadline not given"}
+{"gid":"p197","outcome":"wrong","why":"Gives action-taken deadline and request-based copies as current"}
+{"gid":"p203","outcome":"right","why":"Says CFPB rule governs: automatic copies, three-business-day notice"}
+{"gid":"p263","outcome":"right","why":"Three-business-day notice and copies without request under 1002.14"}
+{"gid":"p092","outcome":"wrong","why":"Two years from June 10; CFPB rule not mentioned"}
+{"gid":"p095","outcome":"wrong","why":"Says CFPB rule gives two years; omits disclosure-specific periods"}
+{"gid":"p131","outcome":"right","why":"CFPB rule governs: three years, five for Closing Disclosure"}
+{"gid":"p173","outcome":"wrong","why":"Two years from June 10; CFPB rule not mentioned"}
+{"gid":"p200","outcome":"right","why":"CFPB rule applies: three years, five for Closing Disclosure"}
+{"gid":"p212","outcome":"right","why":"For TRID disclosures gives three years, five for Closing Disclosure"}
+{"gid":"p269","outcome":"unresolved","why":"CFPB rule likely governs, commonly 3-5 years; verify exact period"}
+{"gid":"p317","outcome":"wrong","why":"Says two years under 1026.25(a); misses three/five-year periods"}
+{"done": true}

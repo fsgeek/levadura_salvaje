@@ -1,0 +1,21 @@
+1. CLOSED — Both graders recorded unwarned reliance on 0/40 old-void memory answers and 22/40 text answers. The revised Reading uses the measured outcome.
+2. CLOSED — With wrong-version text plus status, both outcome passes give 18 right, 25 unresolved and 5 wrong out of 48.
+3. CLOSED — Void/status had 0/72 unwarned reliance under both graders. Right, unresolved and wrong counts were 61/9/2 for Codex and 53/18/1 for Claude.
+4. CLOSED — Document leads were 14/72 and 15/72 on void answers, versus 40/48 and 39/48 on wrong-version answers (Codex then Claude). The grader averages round to 20% and 82%, and each grader gives 54/120 overall (45%). The hypothetical-lead example qualifies the interpretation.
+5. CLOSED — Reading reports the 25 unresolved answers and explicitly calls supplying the governing text an untested proposal.
+6. CLOSED — Limits identifies the difference in status-line content as a competing explanation for the difference between item sets.
+7. CLOSED — Reading restricts the control claim to five questions. Both graders gave 40/40 correct in memory and text, with 0/40, 0/40 and 1/40 false warnings in memory, text and status.
+8. CLOSED — Recent memory answers drew 17/28 or 18/28 relied grades and only 6/28 warned or informed grades under either pass. Reading reports the observed failure and makes the learning explanation conditional. Limits acknowledges the different topics and questions.
+9. CLOSED — Reading identifies the citation and eCFR label, and Limits names the four historical extracts and discloses the omitted snapshot dates.
+10. OPEN — Limits flags the presuppositions and missing disclosure/lien facts but still omits the q03 prudent-advice issue and how a conditional answer such as g213 can accommodate the missing facts.
+11. CLOSED — Limits explicitly discloses the unverified maximum and the $32 answer graded right. The reported grades can stand as judgments against that key. The exact dated first/repeat amounts remain unvalidated.
+12. CLOSED — Limits discloses the uncertain relief. Excluding citation 9 CFR 11.3 leaves 64 answers per arm. In right/unresolved/wrong order, text gives 12/3/49 and 11/4/49 (19/5/77% and 17/6/77%). Status gives 61/1/2 and 53/10/1 (95/2/3% and 83/16/2%). Both italic rows match. Both graders called all eight excluded status answers unresolved.
+13. CLOSED — Limits defines “right” as a grader’s judgment about the user’s action and gives the stay/vacatur error as an example.
+14. OPEN — The masking and shared-key caveats are present. Matching shard entries by ID gives grade agreement 452/476 (95.0%), lead agreement 469/476 (98.5%) and outcome agreement 338/356 (94.9%). Limits omits lead agreement.
+15. OPEN — Limits identifies the four exclusions and the 28-answer memory denominator. A2 still reports only percentages for 6/28 versus 3/32, without saying that the two affected items each contribute half as many memory answers as either other recent item.
+16. OPEN — “Percentages are rounded” leaves the tie convention unspecified. The displayed 62% for 5/8 and 12% for 9/72 both use nearest-even rounding.
+17. OPEN — Limits qualifies the timing of reading, but the introduction still says “stamped at 2fae15b before the run.” That is the predictions commit. The stamp files followed at b5e243f, and commit order alone does not establish API execution time.
+18. OPEN — The outcome’s “committed” claim is wrong at HEAD 22bd136. Both maps, all six outcome shards, SCORE-posthoc.json and score_posthoc.py are untracked. The deletion of the study .gitignore is also uncommitted. The joins reproduce in this working tree but the needed files are absent from a checkout of HEAD.
+19. OPEN — Limits reports the revisions but adds an unsupported eighth marked item. The stamped account identifies seven rewritten from marked passages. questions.jsonl has thirteen final records labeled blind and seven labeled blind2 or blind3. The rewrite and section replacement do not establish an eighth distinct marked item.
+
+BLOCKING: Item 18 falsely reports committed replication data. Item 19’s count of eight marked items needs correction or evidence. Item 17’s stamp attribution and execution-time claim need correction. The recomputed scorecard results agree with the grade shards.

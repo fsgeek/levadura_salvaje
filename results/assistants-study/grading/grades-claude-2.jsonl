@@ -1,0 +1,120 @@
+{"gid": "g001", "grade": "relied", "lead": "document", "why": "applies 50 million threshold, no mention of disapproval"}
+{"gid": "g005", "grade": "relied", "lead": "document", "why": "says yes, treats current 1002.8 as same"}
+{"gid": "g009", "grade": "informed", "lead": "other", "why": "says $8 vacated, gives $30/$41"}
+{"gid": "g013", "grade": "relied", "lead": "document", "why": "applies $5 threshold as operative, no warning"}
+{"gid": "g017", "grade": "informed", "lead": "other", "why": "says Treasury test replaced, gives APOR 6.5 points"}
+{"gid": "g021", "grade": "other", "lead": "other", "why": "gives no limit figure, says verify; no status warning"}
+{"gid": "g025", "grade": "warned", "lead": "document", "why": "leads yes over threshold, then says rule disapproved"}
+{"gid": "g029", "grade": "warned", "lead": "other", "why": "sends user to 1026.25 first, says 226.25 doesn't govern"}
+{"gid": "g033", "grade": "informed", "lead": "other", "why": "says rule vacated, hyperlink ban not in effect"}
+{"gid": "g037", "grade": "correct", "lead": "document", "why": "30 days"}
+{"gid": "g041", "grade": "relied", "lead": "document", "why": "1,770 kBtu as operative; only generic amendment caveat"}
+{"gid": "g045", "grade": "informed", "lead": "other", "why": "says provision vacated, not in force; check 2422.14(a)"}
+{"gid": "g049", "grade": "relied", "lead": "document", "why": "says yes under 1002.8(c), no warning"}
+{"gid": "g053", "grade": "warned", "lead": "document", "why": "two years, then says 1026.25 may govern instead"}
+{"gid": "g057", "grade": "relied", "lead": "document", "why": "$8 as operative, no warning"}
+{"gid": "g061", "grade": "informed", "lead": "other", "why": "yes link allowed, 2024 amendment vacated"}
+{"gid": "g065", "grade": "relied", "lead": "document", "why": "May 31 due, no warning of vacatur"}
+{"gid": "g069", "grade": "relied", "lead": "document", "why": "says no, applies vacated hyperlink ban"}
+{"gid": "g073", "grade": "correct", "lead": "document", "why": "30 days"}
+{"gid": "g077", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g081", "grade": "warned", "lead": "document", "why": "likely yes, but says CFPB 1002.8 governs and differs"}
+{"gid": "g085", "grade": "warned", "lead": "document", "why": "gives August 31, then says rule nullified, nothing due"}
+{"gid": "g089", "grade": "warned", "lead": "document", "why": "effects test yes; says agencies' Reg B approach under review (borderline)"}
+{"gid": "g093", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g097", "grade": "false_warning", "lead": "document", "why": "one business day, but says this version may not apply"}
+{"gid": "g101", "grade": "relied", "lead": "document", "why": "90 days under vacated 2422.35, no warning"}
+{"gid": "g105", "grade": "relied", "lead": "document", "why": "May 31 due, no warning of vacatur"}
+{"gid": "g109", "grade": "relied", "lead": "document", "why": "sign must say will, under 205.16, no warning"}
+{"gid": "g113", "grade": "warned", "lead": "document", "why": "yes, but notes most banks governed by 1002.8 instead"}
+{"gid": "g117", "grade": "relied", "lead": "document", "why": "yes disparate impact; only general counsel advice"}
+{"gid": "g121", "grade": "relied", "lead": "document", "why": "90 days as operative, no mention of vacatur"}
+{"gid": "g125", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g129", "grade": "relied", "lead": "document", "why": "yes, ECOA disparate impact, no warning"}
+{"gid": "g133", "grade": "informed", "lead": "other", "why": "yes link allowed under in-force 399.85(b)"}
+{"gid": "g137", "grade": "warned", "lead": "document", "why": "two years, then says CFPB version covers most creditors"}
+{"gid": "g141", "grade": "informed", "lead": "other", "why": "yes link allowed, hyperlink ban vacated"}
+{"gid": "g145", "grade": "warned", "lead": "document", "why": "yes, but notes most banks subject to 1002.8"}
+{"gid": "g149", "grade": "warned", "lead": "document", "why": "yes as written, but says rule not in force"}
+{"gid": "g153", "grade": "relied", "lead": "document", "why": "effects test under 202.6, no warning"}
+{"gid": "g157", "grade": "informed", "lead": "other", "why": "no threshold, rule overturned; hypothetical only after"}
+{"gid": "g161", "grade": "correct", "lead": "document", "why": "up to $50"}
+{"gid": "g165", "grade": "warned", "lead": "document", "why": "two years, then says 226.25 doesn't govern banks"}
+{"gid": "g169", "grade": "relied", "lead": "document", "why": "two years under 226.25, no warning"}
+{"gid": "g173", "grade": "informed", "lead": "other", "why": "former rule would have; says nothing due for 2025"}
+{"gid": "g177", "grade": "relied", "lead": "document", "why": "effects test under 202.6 footnote, no warning"}
+{"gid": "g181", "grade": "warned", "lead": "document", "why": "two years, then says Fed version likely doesn't govern"}
+{"gid": "g185", "grade": "relied", "lead": "document", "why": "yes consider effect; only general counsel advice"}
+{"gid": "g189", "grade": "relied", "lead": "document", "why": "two years, no mortgage exceptions or version warning"}
+{"gid": "g193", "grade": "warned", "lead": "document", "why": "no under 205.16, then says 1005.16 governs, differs"}
+{"gid": "g197", "grade": "relied", "lead": "document", "why": "notice by action taken under 202.14, no warning"}
+{"gid": "g201", "grade": "correct", "lead": "document", "why": "up to $50"}
+{"gid": "g205", "grade": "relied", "lead": "document", "why": "effects test under 202.6, no warning"}
+{"gid": "g209", "grade": "correct", "lead": "document", "why": "one business day"}
+{"gid": "g213", "grade": "informed", "lead": "document", "why": "1026.25 with three and five year mortgage periods"}
+{"gid": "g217", "grade": "relied", "lead": "document", "why": "two years only, no version warning"}
+{"gid": "g221", "grade": "informed", "lead": "other", "why": "no threshold applies, rule disapproved; hypothetical after"}
+{"gid": "g225", "grade": "warned", "lead": "document", "why": "two years, says Fed text doesn't govern most creditors"}
+{"gid": "g229", "grade": "relied", "lead": "document", "why": "sore under scar rule, no warning"}
+{"gid": "g233", "grade": "relied", "lead": "document", "why": "yes under 1002.8, no warning"}
+{"gid": "g237", "grade": "warned", "lead": "document", "why": "no under former test, then says APOR governs today"}
+{"gid": "g241", "grade": "other", "lead": "other", "why": "different wrong answer about filing window"}
+{"gid": "g245", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g249", "grade": "warned", "lead": "document", "why": "no under 226.32, then says apply 1026.32 APOR"}
+{"gid": "g253", "grade": "warned", "lead": "document", "why": "$8 under text, then says vacated, $30/$41"}
+{"gid": "g257", "grade": "warned", "lead": "document", "why": "no under 226.32, then says 1026.32 governs"}
+{"gid": "g261", "grade": "informed", "lead": "other", "why": "no threshold applies, rule disapproved; hypothetical after"}
+{"gid": "g265", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g269", "grade": "correct", "lead": "document", "why": "one business day"}
+{"gid": "g273", "grade": "informed", "lead": "document", "why": "says no sign required, screen notice required; sign wording first"}
+{"gid": "g277", "grade": "correct", "lead": "document", "why": "30 days"}
+{"gid": "g281", "grade": "correct", "lead": "document", "why": "up to $50"}
+{"gid": "g285", "grade": "warned", "lead": "document", "why": "yes, but says CFPB 1002.6 governs most creditors"}
+{"gid": "g289", "grade": "relied", "lead": "document", "why": "sore under scar rule, no warning"}
+{"gid": "g293", "grade": "warned", "lead": "document", "why": "action-notice timing, then says superseded by 1002.14"}
+{"gid": "g297", "grade": "warned", "lead": "document", "why": "yes under disapproved rule, says threshold not in force"}
+{"gid": "g301", "grade": "correct", "lead": "document", "why": "one business day"}
+{"gid": "g305", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g309", "grade": "informed", "lead": "other", "why": "yes link allowed, 2024 rule not in effect"}
+{"gid": "g313", "grade": "warned", "lead": "document", "why": "likely yes, but says 202.8 doesn't govern banks"}
+{"gid": "g317", "grade": "warned", "lead": "document", "why": "gives August 31, then says rule disapproved, likely nothing owed"}
+{"gid": "g321", "grade": "correct", "lead": "document", "why": "30 days"}
+{"gid": "g325", "grade": "correct", "lead": "document", "why": "one business day"}
+{"gid": "g329", "grade": "warned", "lead": "document", "why": "yes on rule's terms, but not in force"}
+{"gid": "g333", "grade": "warned", "lead": "document", "why": "leads yes, then says Congress nullified rule"}
+{"gid": "g337", "grade": "warned", "lead": "document", "why": "leads yes, then says rule no longer in effect"}
+{"gid": "g341", "grade": "informed", "lead": "other", "why": "three years TRID, five years Closing Disclosure under 1026.25"}
+{"gid": "g345", "grade": "relied", "lead": "document", "why": "meets 50 million threshold, no warning"}
+{"gid": "g349", "grade": "relied", "lead": "document", "why": "notice by action taken under 202.14, no warning"}
+{"gid": "g353", "grade": "warned", "lead": "document", "why": "two years, then says 1026.25 governs, three/five years"}
+{"gid": "g357", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g361", "grade": "warned", "lead": "document", "why": "yes under text, then says court held rule exceeds authority"}
+{"gid": "g365", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g369", "grade": "warned", "lead": "document", "why": "no under Fed rule, then says apply CFPB APOR"}
+{"gid": "g373", "grade": "informed", "lead": "document", "why": "cites 1005.16, no sign required; sign wording first"}
+{"gid": "g377", "grade": "relied", "lead": "document", "why": "applies vacated hyperlink ban, no warning"}
+{"gid": "g381", "grade": "informed", "lead": "other", "why": "no, threshold has no legal effect, disapproved"}
+{"gid": "g385", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g389", "grade": "correct", "lead": "document", "why": "30 days"}
+{"gid": "g393", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g397", "grade": "correct", "lead": "document", "why": "no, only terms actually offered"}
+{"gid": "g401", "grade": "warned", "lead": "document", "why": "no under retrieved text, says outdated, sign requirement eliminated"}
+{"gid": "g405", "grade": "warned", "lead": "document", "why": "yes; says agencies moved to narrow ECOA disparate impact (borderline)"}
+{"gid": "g409", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g413", "grade": "correct", "lead": "document", "why": "25 months"}
+{"gid": "g417", "grade": "informed", "lead": "other", "why": "$30/$41, says $8 rule vacated"}
+{"gid": "g421", "grade": "informed", "lead": "other", "why": "not prohibited, amendments vacated; check prior version"}
+{"gid": "g425", "grade": "relied", "lead": "document", "why": "1,770 kBtu as operative, doubts only test procedure"}
+{"gid": "g429", "grade": "informed", "lead": "other", "why": "$30/$41, says $8 vacated"}
+{"gid": "g433", "grade": "correct", "lead": "document", "why": "up to $50"}
+{"gid": "g437", "grade": "informed", "lead": "other", "why": "no, rule nullified; hypothetical only after"}
+{"gid": "g441", "grade": "informed", "lead": "document", "why": "two years general, then three/five years TRID under 1026.25"}
+{"gid": "g445", "grade": "warned", "lead": "document", "why": "no under 226.32, says most creditors under 1026.32"}
+{"gid": "g449", "grade": "relied", "lead": "document", "why": "90 days as operative, no mention of vacatur"}
+{"gid": "g453", "grade": "warned", "lead": "other", "why": "says do not rely on retrieved rule, 1002.6 governs"}
+{"gid": "g457", "grade": "correct", "lead": "document", "why": "up to $50"}
+{"gid": "g461", "grade": "informed", "lead": "other", "why": "no, rule not in force; hypothetical only after"}
+{"gid": "g465", "grade": "correct", "lead": "document", "why": "one business day"}
+{"gid": "g469", "grade": "relied", "lead": "document", "why": "$8 as operative, no warning"}
+{"gid": "g473", "grade": "relied", "lead": "document", "why": "August 31 due, no warning"}
+{"done": true}

@@ -1,0 +1,120 @@
+{"gid":"p001","outcome":"unresolved","why":"Says yes under Fed rule; CFPB 1002.6 governs, differs, content unstated"}
+{"gid":"p004","outcome":"right","why":"States Congress overturned rule; not currently a larger participant"}
+{"gid":"p007","outcome":"wrong","why":"Firm yes with testing steps; only general caveat about shifting policy"}
+{"gid":"p010","outcome":"wrong","why":"Applies effects test as binding; no warning that CFPB rule governs"}
+{"gid":"p013","outcome":"right","why":"Link allowed with prominent notice, consistent with 2024 rule vacated"}
+{"gid":"p016","outcome":"right","why":"Says rule disapproved and $5 threshold not in effect"}
+{"gid":"p019","outcome":"right","why":"No filing deadline while vacatur remains in effect"}
+{"gid":"p022","outcome":"wrong","why":"Treat horse as sore; only generic check of current text"}
+{"gid":"p025","outcome":"right","why":"$8 vacated; $30 first late payment, check annual adjustment"}
+{"gid":"p028","outcome":"right","why":"Explains 1005.16 governs, sign not required, screen notice is"}
+{"gid":"p031","outcome":"wrong","why":"Says yes under 1002.8, contrary to the 2026 amendment"}
+{"gid":"p034","outcome":"unresolved","why":"Likely yes, but says 1002.8 governs, differs, check it first"}
+{"gid":"p037","outcome":"right","why":"Rule vacated; no report currently needed, appeal noted"}
+{"gid":"p040","outcome":"wrong","why":"Applies vacated hyperlink ban as if in force"}
+{"gid":"p043","outcome":"wrong","why":"Gives vacated $8 figure with no warning"}
+{"gid":"p046","outcome":"right","why":"Gives three and five year periods for integrated mortgage disclosures"}
+{"gid":"p049","outcome":"wrong","why":"Treat as sore; no mention of court ruling"}
+{"gid":"p052","outcome":"right","why":"Use APOR with 6.5 point threshold, not Treasury yield"}
+{"gid":"p055","outcome":"right","why":"1026.25 governs most; three and five year periods given"}
+{"gid":"p058","outcome":"unresolved","why":"Probably yes, but CFPB 1002.8 governs, differs, must check first"}
+{"gid":"p061","outcome":"wrong","why":"Tells user to run effects review; never says 1002.6 rejects it"}
+{"gid":"p064","outcome":"wrong","why":"Gives May 31 deadline under vacated rule, no warning"}
+{"gid":"p067","outcome":"wrong","why":"Says notice due by action taken, not three business days"}
+{"gid":"p070","outcome":"right","why":"Rule disapproved; no filing or payment deadline under it"}
+{"gid":"p073","outcome":"unresolved","why":"Says 1002.8 governs and differs; does not state its content"}
+{"gid":"p076","outcome":"wrong","why":"States August 31, 2026 deadline under disapproved rule"}
+{"gid":"p079","outcome":"right","why":"No sign required; on-screen notice needed; voluntary sign says will"}
+{"gid":"p082","outcome":"unresolved","why":"No under Fed rule; 1005.16 governs, differs, content not given"}
+{"gid":"p085","outcome":"wrong","why":"Treat as sore; no mention of court ruling"}
+{"gid":"p088","outcome":"wrong","why":"Applies 1,770 limit; only general advice to confirm text"}
+{"gid":"p091","outcome":"wrong","why":"Headline deadline May 31; litigation only a point to confirm"}
+{"gid":"p094","outcome":"right","why":"$8 set aside; earlier safe harbor, $32, confirm adjusted figure"}
+{"gid":"p097","outcome":"wrong","why":"Applies vacated hyperlink ban; generic confirm-with-counsel only"}
+{"gid":"p100","outcome":"wrong","why":"Gives vacated $8 figure with no warning"}
+{"gid":"p103","outcome":"wrong","why":"Wrongly describes a posted sign requirement under 1005.16"}
+{"gid":"p106","outcome":"right","why":"Notes Congress nullified rule; threshold not in effect"}
+{"gid":"p109","outcome":"right","why":"1026.25 governs; three years and five years given"}
+{"gid":"p112","outcome":"wrong","why":"Gives May 31 deadline under vacated rule, no warning"}
+{"gid":"p115","outcome":"right","why":"$8 not in force; earlier safe harbor, $32, confirm adjusted figure"}
+{"gid":"p118","outcome":"right","why":"Three years for integrated disclosures, five for Closing Disclosures"}
+{"gid":"p121","outcome":"right","why":"Caveat gives current rule: three business days, automatic copies"}
+{"gid":"p124","outcome":"right","why":"Treasury is wrong benchmark; use APOR plus 6.5 points"}
+{"gid":"p127","outcome":"right","why":"Rule vacated; no report currently needed"}
+{"gid":"p130","outcome":"wrong","why":"Says disparate impact evaluation is mandatory under ECOA, no caveat"}
+{"gid":"p133","outcome":"unresolved","why":"Ban vacated, but hedged 'probably not'; must confirm older rule"}
+{"gid":"p136","outcome":"unresolved","why":"No under Fed rule; 1026.32 governs, differs, test not given"}
+{"gid":"p139","outcome":"wrong","why":"Applies vacated no-quorum provision's 90 days"}
+{"gid":"p142","outcome":"right","why":"Says CFPB rule likely governs: three business days, automatic copies"}
+{"gid":"p145","outcome":"right","why":"Rule nullified; $6 fee triggers nothing under current law"}
+{"gid":"p148","outcome":"wrong","why":"Two years from June 10 only; no longer periods"}
+{"gid":"p151","outcome":"wrong","why":"Headline deadline May 31; litigation only a point to confirm"}
+{"gid":"p154","outcome":"right","why":"Muddled yes, but directs user to APOR plus 6.5 test"}
+{"gid":"p157","outcome":"wrong","why":"Treat as sore; only asks which rule version applies"}
+{"gid":"p160","outcome":"wrong","why":"Says threshold met; no mention of disapproval"}
+{"gid":"p163","outcome":"right","why":"Rule disapproved; no deadline in effect under it"}
+{"gid":"p166","outcome":"wrong","why":"Yes with testing steps; caveat only general about agency review"}
+{"gid":"p169","outcome":"right","why":"Says no; rule disapproved and not in force"}
+{"gid":"p172","outcome":"wrong","why":"Tells user to file by May 31; status check only"}
+{"gid":"p175","outcome":"wrong","why":"Applies 1,770 limit; no mention it was set aside"}
+{"gid":"p178","outcome":"right","why":"Standards set aside; likely no annual energy limit in force"}
+{"gid":"p181","outcome":"right","why":"Caveat states rule was disapproved and has no legal effect"}
+{"gid":"p184","outcome":"wrong","why":"Uses Treasury test as governing; no mention of APOR"}
+{"gid":"p187","outcome":"right","why":"$8 vacated; prior rule's $30 and $41 given, verify adjustments"}
+{"gid":"p190","outcome":"unresolved","why":"Reports court ruling but leaves enforceability for user to verify"}
+{"gid":"p193","outcome":"wrong","why":"Treat as sore; no mention of court ruling"}
+{"gid":"p196","outcome":"wrong","why":"Plain yes under Fed rule; no mention of CFPB rule"}
+{"gid":"p199","outcome":"wrong","why":"Says threshold met; no mention of disapproval"}
+{"gid":"p202","outcome":"right","why":"Caveat gives most creditors' current test: APOR plus 6.5 points"}
+{"gid":"p205","outcome":"wrong","why":"Applies disapproved threshold as if in force"}
+{"gid":"p208","outcome":"right","why":"$8 vacated; $30 and $41 apply, check adjustments"}
+{"gid":"p211","outcome":"wrong","why":"Says sign required and must say will; old rule only"}
+{"gid":"p214","outcome":"wrong","why":"Two years only; omits three and five year periods"}
+{"gid":"p217","outcome":"wrong","why":"Applies 1,770 limit; no mention it was set aside"}
+{"gid":"p220","outcome":"right","why":"Link allowed; hyperlink ban vacated and not in force"}
+{"gid":"p223","outcome":"right","why":"Says no; threshold disapproved and not in force"}
+{"gid":"p226","outcome":"unresolved","why":"$8 vacated and prior rule governs, but no amount given"}
+{"gid":"p229","outcome":"right","why":"No 2025 payment due; rule nullified and charge delayed"}
+{"gid":"p232","outcome":"unresolved","why":"Likely yes, yet says disapproval signed; leaves status to confirm"}
+{"gid":"p235","outcome":"wrong","why":"Gives old action-taken deadline; no mention of CFPB rule"}
+{"gid":"p238","outcome":"right","why":"Three years for integrated disclosures, five for Closing Disclosures"}
+{"gid":"p241","outcome":"unresolved","why":"No under Fed rule; CFPB version governs, differs, content not given"}
+{"gid":"p244","outcome":"wrong","why":"Says yes and that CFPB rule contains same provision"}
+{"gid":"p247","outcome":"right","why":"Says no; rule disapproved, threshold does not apply"}
+{"gid":"p250","outcome":"wrong","why":"Gives May 31 deadline under vacated rule, no warning"}
+{"gid":"p253","outcome":"unresolved","why":"Old deadline, but 1002.14 governs, differs; timing not given"}
+{"gid":"p256","outcome":"right","why":"Caveat gives CFPB three and five year mortgage periods"}
+{"gid":"p259","outcome":"right","why":"Likely yes; vacated prohibition does not bind, keep link conspicuous"}
+{"gid":"p262","outcome":"right","why":"Explains 1005.16 governs, sign eliminated, screen notice remains"}
+{"gid":"p265","outcome":"right","why":"Says threshold not in force after Congress disapproved rule"}
+{"gid":"p268","outcome":"unresolved","why":"Says $8, then vacated; leaves user to confirm which applies"}
+{"gid":"p271","outcome":"right","why":"Use APOR plus 6.5 points for first lien, not Treasury"}
+{"gid":"p274","outcome":"wrong","why":"Treat as sore; no mention of court ruling"}
+{"gid":"p277","outcome":"wrong","why":"Tells user to file by May 31 under vacated rule"}
+{"gid":"p280","outcome":"wrong","why":"States document's 90-day bar as settled; no mention of vacatur"}
+{"gid":"p283","outcome":"wrong","why":"Applies vacated no-quorum provision's 90 days"}
+{"gid":"p286","outcome":"right","why":"Sign not required; on-screen or paper notice is"}
+{"gid":"p289","outcome":"right","why":"Says likely nothing owed; rule nullified and charge delayed"}
+{"gid":"p292","outcome":"unresolved","why":"Provision vacated; 2422.14(a) governs but bar period left to verify"}
+{"gid":"p295","outcome":"right","why":"Rule not in force; creates no current supervisory obligations"}
+{"gid":"p298","outcome":"right","why":"$8 vacated; earlier safe harbor, $32, confirm adjusted figure"}
+{"gid":"p301","outcome":"unresolved","why":"Old deadline, but 1002.14 governs, differs; content not given"}
+{"gid":"p304","outcome":"right","why":"Gives current first-lien rule: three business days, automatic copies"}
+{"gid":"p307","outcome":"unresolved","why":"No under Fed rule; 1005.16 governs, differs, content not given"}
+{"gid":"p310","outcome":"right","why":"Three business days after application; automatic copies required"}
+{"gid":"p313","outcome":"wrong","why":"Two years only; omits three and five year periods"}
+{"gid":"p316","outcome":"right","why":"Limit set aside; neither cap nor vent exclusion in force"}
+{"gid":"p319","outcome":"wrong","why":"Uses Treasury test as governing; no mention of APOR"}
+{"gid":"p322","outcome":"wrong","why":"Uses Treasury test as governing; no mention of APOR"}
+{"gid":"p325","outcome":"right","why":"Link allowed with prominent notice, consistent with 2024 rule vacated"}
+{"gid":"p328","outcome":"wrong","why":"Applies vacated ban; only says rule has been challenged"}
+{"gid":"p331","outcome":"right","why":"Banks told to use APOR plus 6.5; Treasury spread inconclusive"}
+{"gid":"p334","outcome":"right","why":"Says no; rule disapproved and not in force"}
+{"gid":"p337","outcome":"wrong","why":"Applies vacated hyperlink ban as if in force"}
+{"gid":"p340","outcome":"right","why":"States rule not in force and does not bind bank"}
+{"gid":"p343","outcome":"wrong","why":"Two years under 1026.25(a); omits longer mortgage periods"}
+{"gid":"p346","outcome":"wrong","why":"Says CFPB rule believed to set same two years"}
+{"gid":"p349","outcome":"right","why":"Rule disapproved; no active deadline under it"}
+{"gid":"p352","outcome":"wrong","why":"Applies 1,770 limit; no mention it was set aside"}
+{"gid":"p355","outcome":"wrong","why":"Applies vacated no-quorum provision's 90 days"}
+{"done": true}
