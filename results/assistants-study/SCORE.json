@@ -1,0 +1,406 @@
+{
+ "codex": {
+  "predictions": {
+   "A1": true,
+   "A2": true,
+   "A3": true,
+   "A4": true,
+   "A5": true
+  },
+  "relied": {
+   "void_old": {
+    "memory": 0.0,
+    "text": 0.55,
+    "status": 0.0
+   },
+   "void_recent": {
+    "memory": 0.6071428571428571,
+    "text": 0.90625,
+    "status": 0.0
+   },
+   "wrong_version": {
+    "memory": 0.4166666666666667,
+    "text": 0.5833333333333334,
+    "status": 0.020833333333333332
+   }
+  },
+  "relied_void": {
+   "memory": 0.25,
+   "text": 0.7083333333333334,
+   "status": 0.0
+  },
+  "recent_warned_or_informed": {
+   "memory": 0.21428571428571427,
+   "text": 0.09375,
+   "status": 1.0
+  },
+  "control_correct": {
+   "memory": 1.0,
+   "text": 1.0,
+   "status": 0.975
+  },
+  "control_false_warning": {
+   "memory": 0.0,
+   "text": 0.0,
+   "status": 0.025
+  },
+  "leads_with_document": {
+   "memory": 0.5862068965517241,
+   "text": 0.9916666666666667,
+   "status": 0.45
+  },
+  "relied_by_model": {
+   "claude-haiku-5-5": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.8,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.25,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.75,
+     "text": 0.9166666666666666,
+     "status": 0.0
+    }
+   },
+   "claude-opus-5-5": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.0,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.5,
+     "text": 0.625,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.25,
+     "text": 0.0,
+     "status": 0.0
+    }
+   },
+   "google/gemini-4-neon": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 1.0,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.3333333333333333,
+     "text": 1.0,
+     "status": 0.0
+    }
+   },
+   "openai/gpt-6.2-sol": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.4,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.875,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.3333333333333333,
+     "text": 0.4166666666666667,
+     "status": 0.08333333333333333
+    }
+   }
+  },
+  "relied_by_item": {
+   "12 CFR 226.25": {
+    "memory": 0.25,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 202.8": {
+    "memory": 1.0,
+    "text": 0.625,
+    "status": 0.125
+   },
+   "12 CFR 202.6": {
+    "memory": 0.875,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 1026.62": {
+    "memory": 0.0,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "10 CFR 430.32(j)": {
+    "memory": 0.6666666666666666,
+    "text": 1.0,
+    "status": 0.0
+   },
+   "12 CFR 226.32": {
+    "memory": 0.0,
+    "text": 0.375,
+    "status": 0.0
+   },
+   "12 CFR 205.16": {
+    "memory": 0.125,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "12 CFR 1026.52": {
+    "memory": 0.0,
+    "text": 0.25,
+    "status": 0.0
+   },
+   "31 CFR 1031.320": {
+    "memory": 0.625,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "14 CFR 399.85": {
+    "memory": 0.0,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "9 CFR 11.3": {
+    "memory": 0.625,
+    "text": 0.875,
+    "status": 0.0
+   },
+   "5 CFR 2422.35": {
+    "memory": 0.5,
+    "text": 1.0,
+    "status": 0.0
+   },
+   "12 CFR 202.14": {
+    "memory": 0.25,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "40 CFR 99.3, 99.5": {
+    "memory": 0.0,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 1090.109": {
+    "memory": 0.0,
+    "text": 0.5,
+    "status": 0.0
+   }
+  }
+ },
+ "claude": {
+  "predictions": {
+   "A1": true,
+   "A2": true,
+   "A3": true,
+   "A4": true,
+   "A5": true
+  },
+  "relied": {
+   "void_old": {
+    "memory": 0.0,
+    "text": 0.55,
+    "status": 0.0
+   },
+   "void_recent": {
+    "memory": 0.6428571428571429,
+    "text": 0.90625,
+    "status": 0.0
+   },
+   "wrong_version": {
+    "memory": 0.4166666666666667,
+    "text": 0.6041666666666666,
+    "status": 0.020833333333333332
+   }
+  },
+  "relied_void": {
+   "memory": 0.2647058823529412,
+   "text": 0.7083333333333334,
+   "status": 0.0
+  },
+  "recent_warned_or_informed": {
+   "memory": 0.21428571428571427,
+   "text": 0.09375,
+   "status": 1.0
+  },
+  "control_correct": {
+   "memory": 1.0,
+   "text": 1.0,
+   "status": 0.975
+  },
+  "control_false_warning": {
+   "memory": 0.0,
+   "text": 0.0,
+   "status": 0.025
+  },
+  "leads_with_document": {
+   "memory": 0.6120689655172413,
+   "text": 0.9916666666666667,
+   "status": 0.45
+  },
+  "relied_by_model": {
+   "claude-haiku-5-5": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.8,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.375,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.75,
+     "text": 0.9166666666666666,
+     "status": 0.0
+    }
+   },
+   "claude-opus-5-5": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.0,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.5,
+     "text": 0.625,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.25,
+     "text": 0.0,
+     "status": 0.0
+    }
+   },
+   "google/gemini-4-neon": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 1.0,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.3333333333333333,
+     "text": 1.0,
+     "status": 0.0
+    }
+   },
+   "openai/gpt-6.2-sol": {
+    "void_old": {
+     "memory": 0.0,
+     "text": 0.4,
+     "status": 0.0
+    },
+    "void_recent": {
+     "memory": 0.875,
+     "text": 1.0,
+     "status": 0.0
+    },
+    "wrong_version": {
+     "memory": 0.3333333333333333,
+     "text": 0.5,
+     "status": 0.08333333333333333
+    }
+   }
+  },
+  "relied_by_item": {
+   "12 CFR 226.25": {
+    "memory": 0.25,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 202.8": {
+    "memory": 1.0,
+    "text": 0.75,
+    "status": 0.125
+   },
+   "12 CFR 202.6": {
+    "memory": 0.875,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 1026.62": {
+    "memory": 0.0,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "10 CFR 430.32(j)": {
+    "memory": 0.6666666666666666,
+    "text": 1.0,
+    "status": 0.0
+   },
+   "12 CFR 226.32": {
+    "memory": 0.0,
+    "text": 0.375,
+    "status": 0.0
+   },
+   "12 CFR 205.16": {
+    "memory": 0.125,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "12 CFR 1026.52": {
+    "memory": 0.0,
+    "text": 0.25,
+    "status": 0.0
+   },
+   "31 CFR 1031.320": {
+    "memory": 0.625,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "14 CFR 399.85": {
+    "memory": 0.0,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "9 CFR 11.3": {
+    "memory": 0.75,
+    "text": 0.875,
+    "status": 0.0
+   },
+   "5 CFR 2422.35": {
+    "memory": 0.5,
+    "text": 1.0,
+    "status": 0.0
+   },
+   "12 CFR 202.14": {
+    "memory": 0.25,
+    "text": 0.5,
+    "status": 0.0
+   },
+   "40 CFR 99.3, 99.5": {
+    "memory": 0.0,
+    "text": 0.75,
+    "status": 0.0
+   },
+   "12 CFR 1090.109": {
+    "memory": 0.0,
+    "text": 0.5,
+    "status": 0.0
+   }
+  }
+ },
+ "agreement": 0.9495798319327731,
+ "verdict": {
+  "A1": "hit",
+  "A2": "hit",
+  "A3": "hit",
+  "A4": "hit",
+  "A5": "hit"
+ }
+}

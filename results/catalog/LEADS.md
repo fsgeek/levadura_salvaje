@@ -13,3 +13,7 @@
   pending, and the entry must say so: the judgment could be reversed. To do: read the judgment, the Fifth Circuit docket and FinCEN's FAQ
   directly (so far seen through law-firm pages and one Federal Register footnote). Others: 12 CFR 1026.52 and 1026.58 (already on the twins page).
   There's no known list of vacated rules, so building one is part of the target. See results/assistants-study/recent-void/NOTES.md.
+- **2026-12-20: standards removed, their table left behind.** 91 FR 82147 removed DOE's 2024 cooking-product standards on 2026-12-14, after the Fifth
+  Circuit set them aside. The eCFR of 2026-12-17 still displays the table of maximum energy use (207 kWh/year and 1,770 kBtu/year) in 10 CFR 430.32(j)(1),
+  after a sentence about pilot lights that doesn't refer to it. To do: read the amendatory instruction, and check whether it's the instruction
+  or its execution that left the table. Check again in a few weeks, since it may be caught.
