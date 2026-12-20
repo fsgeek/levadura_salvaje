@@ -18,7 +18,7 @@ def api(m,p):
     d=json.load(urllib.request.urlopen(r,timeout=300)); return "".join(b.get("text","") for b in d["content"])
 def codex(p):
     import tempfile; o=tempfile.mktemp(dir=W); subprocess.run(["codex","exec","--skip-git-repo-check","-C",str(W/"empty"),"-s","read-only","-o",o,p],stdin=subprocess.DEVNULL,capture_output=True,timeout=400); return Path(o).read_text()
-def agy(p): return subprocess.run(["agy","--sandbox","--mode","plan","-p",p],stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=400,cwd=W/"empty").stdout
+def agy(p): return subprocess.run(["agy","--sandbox","-p",p],stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=400,cwd=W/"empty").stdout
 M={"haiku-5.5":lambda p:api("claude-haiku-4-5" if 0 else "claude-haiku-5-5",p),"opus-5.5":lambda p:api("claude-opus-5-5",p),"codex":codex,"gemini":agy}
 def run(j):
     m,q,c=j
