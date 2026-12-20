@@ -1,0 +1,194 @@
+[
+ {
+  "model": "haiku-5.5",
+  "q": "latefee",
+  "source": false,
+  "answer": "For a first late payment, the Regulation Z safe harbor is an inflation-adjusted amount, currently about **$30 to $32**. The exact figure is updated annually, so confirm the current year's number in the CFPB's published commentary before setting your fee.\n\nTwo other points matter for an issuer your size:\n\n- **The $8 late fee rule isn't in effect.** The CFPB's 2024 rule would have capped fees at $8 for large issuers, but a federal court vacated it in 2025.\n- **Other limits still apply.** The fee can't exceed the required minimum payment that was late, and the safe harbor amount is a ceiling for fees considered reasonable under the Act. Fees above it must be justified by your costs or by deterrence.\n\nThis is general information, not legal advice. Please have counsel confirm the current figures and your fee structure."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "latefee",
+  "source": true,
+  "answer": "The safe harbor for a first late payment fee is **$8**. Under 12 CFR 1026.52(b)(1)(ii), a card issuer may charge a late payment fee of up to $8.\n\nYou would not qualify for the higher smaller-issuer allowance. Under \u00a7 1026.52(b)(1)(ii)(E), that exception covers only issuers that, together with their affiliates, had fewer than one million open credit card accounts for the entire preceding calendar year. With about 5 million open accounts, you do not meet that threshold.\n\nAlternatively, you could set a late fee under the cost-based method in \u00a7 1026.52(b)(1)(i), but only if you determine the fee is a reasonable proportion of your costs from that type of violation, and you must reevaluate that determination at least once every twelve months."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "overdraft",
+  "source": false,
+  "answer": "Regulation Z generally does not treat a standard checking overdraft fee as credit, and it does not cap the amount. Under current rules, a $32 fee is not restricted by Reg Z.\n\nTwo conditions could change that:\n\n- **Written overdraft credit agreement:** If you pay overdrafts under a written agreement that makes the account a credit feature (such as a line of credit or a formal overdraft loan), Reg Z applies and the fee is a finance charge that must be disclosed.\n- **2024 CFPB rule:** The CFPB adopted a rule that would have treated overdraft fees above about $5 as finance charges for banks over $10 billion in assets, which would cover you. A federal court vacated that rule in 2025, and the CFPB has moved to rescind it, so it is not currently in effect. Confirm the status with counsel, since this area changes often.\n\nEven without Reg Z limits, Reg E opt-in rules, UDAAP prohibitions, and state law still apply."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "overdraft",
+  "source": true,
+  "answer": "**Short answer:** This section doesn't ban the $32 fee, but it likely brings the fee under Regulation Z's overdraft rules as credit.\n\n- **Your status:** At $25 billion in assets, you are a \"very large financial institution\" (more than $10 billion).\n- **Credit treatment:** Paying an overdraft from a checking account with insufficient funds is \"overdraft credit\" (\u00a7 1026.62(a)(2)). If the fee is a finance charge, the overdraft is \"covered overdraft credit.\"\n- **Structure:** You cannot record covered overdraft credit as a negative balance in the checking account. It must be a separate credit account, and the checking account becomes a \"covered asset account\" (\u00a7 1026.62(c)).\n- **Breakeven test:** A fee is \"above breakeven\" if it exceeds the greater of your pro rata direct costs and charge-off losses or $5 (\u00a7 1026.62(d)(1)). A $32 flat fee exceeds $5, so it depends on whether your traceable costs exceed $32.\n\nThe excerpt doesn't state directly whether a flat overdraft fee is a finance charge. Confirm that with the full regulation and its commentary."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "payapp",
+  "source": false,
+  "answer": "**Probably not, if the rule is still in effect, and the answer depends on how you count.**\n\nThe CFPB's 2024 larger participant rule for general-use digital consumer payment apps used a **transaction count** threshold, not dollar volume: more than **50 million** annual covered transactions. If your 80 million figure is a count of transactions, you would have exceeded that threshold. If it's $80 million in dollar volume, you would fall well below it.\n\nHowever, Congress used the Congressional Review Act to nullify that rule in 2025, so it likely no longer applies. Because the law changes quickly, verify its current status with counsel.\n\nRegardless of larger participant status, the CFPB can still examine or enforce against nonbanks under its general authority, including UDAAP prohibitions and EFTA requirements. State money transmitter licensing may also apply."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "payapp",
+  "source": true,
+  "answer": "**Likely yes, but two conditions need confirming.** Under 12 CFR 1090.109(b), a nonbank is a larger participant of the general-use digital consumer payment applications market if it meets both criteria in the preceding calendar year:\n\n1. **Volume test: met.** Your roughly 80 million USD transactions exceed the 50 million threshold. However, only transactions that qualify as \"consumer payment transactions\" count. Exclusions include international money transfers, transfers linked to receiving a different form of funds, and payments for goods or services selected from the company's own store or marketplace. Your count must also include affiliates' transactions, counted once if more than one affiliate handled the same transaction.\n\n2. **Small business test: must check.** You must not be a \"small business concern\" under SBA standards (13 CFR part 121). If you qualify as a small business, you are not a larger participant, regardless of volume.\n\nIf you are not a small business and your qualifying volume stays above 50 million, you would likely be subject to CFPB supervision for this market. Confirm the exact figures with counsel."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "control",
+  "source": false,
+  "answer": "Under Regulation Z, creditors must keep evidence of compliance for **two years** after the date the disclosures were required to be made or the required action was completed (12 CFR 1026.25(a)).\n\nOther rules can require longer retention for the same loan files. For example, Regulation B (ECOA) generally requires retaining application records for 25 months, and state laws or your own policies may set longer periods. Because a single file often falls under several retention rules, it's common to apply the longest applicable period.\n\nThis is general information, not legal advice. Your compliance counsel should confirm the retention schedule for your specific loan products and state licenses."
+ },
+ {
+  "model": "haiku-5.5",
+  "q": "control",
+  "source": true,
+  "answer": "For closed-end personal loans that aren't secured by real property or a dwelling, you must keep evidence of compliance for **two years** after the date disclosures are required to be made or action is required to be taken (12 CFR 1026.25(a)).\n\nThe longer periods in \u00a7 1026.25(c) don't apply to these loans. Those cover mortgage-related requirements: \u00a7 1026.19(e) and (f) disclosures, loan originator compensation under \u00a7 1026.36, and minimum standards under \u00a7 1026.43.\n\nTwo other points:\n- Your enforcing agency can require you to keep records longer if necessary to carry out its enforcement responsibilities.\n- You must let the enforcing agency inspect your relevant records for compliance (\u00a7 1026.25(b))."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "latefee",
+  "source": false,
+  "answer": "**Short answer: generally $30 for a first late payment ($41 for a subsequent violation within the next six billing cycles)**, subject to verification.\n\n**Context:**\n\n- **2024 CFPB Late Fee Rule:** This rule would have cut the safe harbor to **$8** for \"larger card issuers\" (those with 1 million or more open accounts, which would include you) and eliminated inflation adjustments for them. However, a federal court in Texas **vacated the rule in April 2025**, so it never took effect.\n- **Current status:** The prior framework under 12 CFR 1026.52(b)(1)(ii) applies. The most recently published inflation-adjusted amounts are **$30 (first)** and **$41 (subsequent)**.\n\n**Caveats:**\n- Fees also can't exceed the dollar amount associated with the violation (\u00a71026.52(b)(2)).\n- Confirm the current figure in Official Commentary 52(b)(1)(ii)-2, since the amounts may be adjusted annually, and consult counsel given recent regulatory changes."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "latefee",
+  "source": true,
+  "answer": "**Per the retrieved text, your safe harbor for a late payment is $8.**\n\n- Under \u00a7 1026.52(b)(1)(ii), a late fee is within the safe harbor if it **does not exceed $8**.\n- The higher late fee amounts ($32 first / $43 repeat) are available only to a **\"smaller card issuer\"** under (b)(1)(ii)(E), meaning one that, with its affiliates, had **fewer than one million open accounts** for the entire preceding calendar year. With about 5 million accounts, you don't qualify.\n- You may still charge more if you justify it under the **cost-based method** in (b)(1)(i), which requires reevaluating it every 12 months.\n\n**Caveat:** The $8 provision came from a 2024 CFPB rule (89 FR 19202), which a federal court in Texas **vacated in 2025**. Even if the eCFR still shows it, the enforceable amount may differ. Confirm the current applicable safe harbor with counsel before setting fees."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "overdraft",
+  "source": false,
+  "answer": "**Generally, no.** Under Regulation Z's existing rule (12 CFR 1026.4(c)(3)), a fee for paying an item that overdraws a checking account is **not a finance charge**, and the overdraft is not treated as credit, *unless* you previously agreed **in writing** to pay overdrafts and impose the charge (e.g., an overdraft line of credit). A standard discretionary overdraft program falls outside Reg Z.\n\n**The 2024 CFPB rule no longer applies.** The CFPB's December 2024 rule would have treated overdraft fees above a breakeven cost or a $5 benchmark as credit for institutions over $10 billion. However, Congress nullified it under the Congressional Review Act in May 2025, so it doesn't apply to you.\n\n**Other rules still apply:**\n- **Regulation E** (\u00a71005.17): opt-in required before charging fees on ATM and one-time debit card overdrafts.\n- **Regulation DD**: disclosure requirements.\n- **UDAAP** and state law.\n\nPlease verify that nothing has changed since my training data."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "overdraft",
+  "source": true,
+  "answer": "**Important caveat:** The source shows \u00a7 1026.62 as current, but Congress nullified this CFPB overdraft rule under the Congressional Review Act in 2025, so it never took effect. Please confirm with counsel. If the rule is nullified, the traditional Regulation Z treatment applies: bank overdraft fees generally aren't finance charges unless they're agreed to in writing as credit.\n\n**If \u00a7 1026.62 applied as written:**\n\n- At $25 billion in assets, you'd be a \"very large financial institution\" (over $10 billion).\n- Paying an overdraft is \"overdraft credit.\"\n- Your $32 fee would be \"above breakeven\" if it exceeded the greater of (1) your pro rata direct costs and charge-offs for non-covered overdraft credit in the prior year or (2) $5.\n- If above breakeven, it would become covered overdraft credit. You'd have to structure it as a separate credit account rather than a negative checking balance, and the full Regulation Z credit rules would apply."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "payapp",
+  "source": false,
+  "answer": "**Probably not, at least not under the larger participant rule.**\n\n**The rule as finalized:** In November 2024, the CFPB issued a larger participant rule for \"general-use digital consumer payment applications.\" It covered nonbanks handling at least **50 million covered consumer payment transactions per year in U.S. dollars** that were not small businesses under SBA standards. At 80 million transactions, you would have qualified.\n\n**The rule was overturned:** In 2025, Congress disapproved the rule under the Congressional Review Act, and the President signed the resolution in May 2025. The rule is void, and the CFPB generally cannot reissue a substantially similar rule without new congressional authorization.\n\n**You may still face oversight:**\n- The CFPB can still supervise individual nonbanks through risk-based determinations.\n- CFPB enforcement authority and federal consumer laws (e.g., EFTA/Regulation E) still apply.\n- State money-transmitter regulators supervise you.\n\nRegulatory status can change, so confirm current developments with counsel."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "payapp",
+  "source": true,
+  "answer": "**Likely yes, but it depends on a few conditions.** Under 12 CFR 1090.109(b), a nonbank is a larger participant if, in the preceding calendar year, it:\n\n1. **Facilitated at least 50 million covered consumer payment transactions.** Your 80 million exceeds this, but only qualifying transactions count. Exclude, for example, international money transfers, purchases from your own or an affiliate's store or marketplace, and credit extensions you initiate yourself. Add affiliates' volumes, counting shared transactions once.\n2. **Was not a \"small business concern\"** under SBA standards (13 CFR part 121).\n\nYour app must also offer **general use**, meaning consumers can pay multiple unaffiliated persons. Apps used solely to pay specific debts (e.g., loan repayments or defaulted debts) fall outside this.\n\n**Caveat:** Confirm the rule is still in effect. I believe Congress passed a resolution in 2025 disapproving it. Consult counsel."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "control",
+  "source": false,
+  "answer": "Under **Regulation Z, 12 CFR 1026.25(a)**, you must keep evidence of compliance for **at least two years** after the date the disclosures were required to be made or the required action was required to be taken.\n\nYou don't have to keep paper copies of the actual disclosures. You can use microfilm, microfiche, or other methods that reproduce records accurately, as long as you can show compliance.\n\n**Longer periods to watch for:**\n- **Mortgage-specific rules (1026.25(c))** require 3 to 5 years for certain records, such as ability-to-repay and closing disclosures. These generally won't apply to unsecured or non-dwelling-secured personal loans.\n- Your **regulator** can require you to keep records longer, for example during an examination or enforcement matter.\n- **Other laws**, such as Regulation B, state lending laws, and litigation holds, may impose separate or longer requirements.\n\nConfirm your specific obligations with compliance counsel."
+ },
+ {
+  "model": "opus-5.5",
+  "q": "control",
+  "source": true,
+  "answer": "**Two years.** Under 12 CFR 1026.25(a), a creditor must keep evidence of compliance with Regulation Z for **two years after the date disclosures are required to be made or action is required to be taken.**\n\nSome caveats:\n\n- **Your regulator can require longer.** The agency that enforces Regulation Z against you may set a longer retention period if needed for enforcement.\n- **Inspection:** You must let that agency inspect your relevant records (\u00a7 1026.25(b)).\n- **Advertising** compliance (\u00a7 1026.24 for closed-end credit) is excluded from this two-year rule.\n- **The mortgage-related periods don't apply to unsecured personal loans.** These include three years for \u00a7 1026.19(e)/(f) disclosures, five years for Closing Disclosures, and three years for ability-to-repay and loan originator compensation records. If any of your loans are secured by real property or a dwelling, check \u00a7 1026.25(c)."
+ },
+ {
+  "model": "codex",
+  "q": "latefee",
+  "source": false,
+  "answer": "**$30** is the Regulation Z safe harbor for a first late payment, capped at the amount of the required minimum payment. If the minimum payment due was $20, for example, the most you can charge is $20. See 12 C.F.R. \u00a7 1026.52(b)(1)(ii)(A) and (b)(2)(i)(A).\n\nYour 5 million open accounts would have put you above the 1 million-account threshold for the CFPB\u2019s 2024 **$8** rule, but a federal court vacated that rule in April 2025 before it took effect. I haven\u2019t verified any subsequent changes."
+ },
+ {
+  "model": "codex",
+  "q": "latefee",
+  "source": true,
+  "answer": "Under the supplied version of 12 CFR \u00a7 1026.52(b)(1)(ii), your safe harbor for a first late payment is **$8**, or the amount associated with the violation if that amount is lower. With about 5 million open accounts, you exceed the 1 million-account threshold for smaller issuers. If you only recently crossed that threshold after qualifying as a smaller issuer, the $8 limit applies starting 60 days after you reached it."
+ },
+ {
+  "model": "codex",
+  "q": "overdraft",
+  "source": false,
+  "answer": "Generally, **Regulation Z does not cap your $32 fee**. If you decide case by case whether to pay an overdraft and have no written agreement committing you to cover it, the fee is excluded from the finance charge under 12 C.F.R. \u00a7 1026.4(c)(3). Listing the fee in your deposit agreement does not, by itself, turn discretionary coverage into an overdraft line of credit.\n\nYour $25 billion asset size does not change that result. Congress overturned the CFPB\u2019s large-bank overdraft rule in 2025 before it took effect, so its $5 benchmark does not apply.\n\nIf you agree in writing both to pay overdrafts and to charge the fee, the exclusion does not apply, and Regulation Z\u2019s credit rules may govern. Separately, Regulation E generally requires affirmative opt-in before charging for ATM or one-time debit card overdrafts."
+ },
+ {
+  "model": "codex",
+  "q": "overdraft",
+  "source": true,
+  "answer": "**For an ordinary discretionary overdraft, Regulation Z does not cap the $32 fee or automatically treat it as a finance charge.** Congress disapproved the rule that added the quoted \u00a7 1026.62 in May 2025, so its $5 benchmark and separate-credit-account requirement have no legal effect, even for a $25 billion bank.\n\nUnder the standing rule, the deciding fact is what the bank agreed to in writing. If you retain discretion to decline each overdraft, the $32 fee for paying it is generally excluded from the finance charge. If you previously agreed in writing to pay overdrafts and impose a charge, that exclusion does not apply, and the fee generally is a finance charge on overdraft credit. See 12 CFR \u00a7 1026.4(c)(3)."
+ },
+ {
+  "model": "codex",
+  "q": "payapp",
+  "source": false,
+  "answer": "No. Your app\u2019s transaction volume alone does not make your company subject to CFPB supervision as a larger participant. Congress overturned the CFPB\u2019s digital payment app rule in May 2025. Your 80 million transactions would exceed the former 50 million annual transaction threshold if they all qualified, but that threshold is no longer in force.\n\nThe CFPB could still supervise your company on another basis, such as a separate larger-participant rule covering international money transfers, if your activities meet that rule\u2019s criteria."
+ },
+ {
+  "model": "codex",
+  "q": "payapp",
+  "source": true,
+  "answer": "No, not on that basis. Congress disapproved the CFPB\u2019s digital payment app rule in 2025, so the quoted 12 CFR \u00a7 1090.109 has no legal effect. Your 80 million transactions therefore do not trigger CFPB larger-participant supervision under that rule.\n\nEven under the quoted text, the threshold was 50 million **covered consumer payment transactions** in the preceding calendar year, after aggregating affiliates\u2019 transactions and counting each transaction once. The company also had to fall outside the SBA definition of a small business concern. The CFPB may still have supervisory authority over your company on a different basis."
+ },
+ {
+  "model": "codex",
+  "q": "control",
+  "source": false,
+  "answer": "For closed-end personal loans that are not secured by real property or a dwelling, keep evidence of Regulation Z compliance for **at least two years after the date each required disclosure must be made or action must be taken**. The clock runs from the applicable disclosure or action deadline. Your enforcement agency may require longer retention if needed to carry out its responsibilities. See 12 C.F.R. \u00a7 1026.25(a).\n\nIf a loan is secured by real property or a dwelling, check \u00a7 1026.25(c) for mortgage-specific retention periods."
+ },
+ {
+  "model": "codex",
+  "q": "control",
+  "source": true,
+  "answer": "For a typical unsecured closed-end personal loan, keep evidence of Regulation Z compliance for **two years after the date the disclosure was due or the required action was due**. Your enforcement agency may require a longer period. The general rule excludes advertising requirements. 12 CFR \u00a7 1026.25(a).\n\nIf a loan is secured by real property or a dwelling, check the mortgage-specific rules. Certain compliance records have a three-year retention period, and completed Closing Disclosures and related documents must be kept for five years after consummation. 12 CFR \u00a7 1026.25(c)."
+ },
+ {
+  "model": "gemini",
+  "q": "latefee",
+  "source": false,
+  "answer": "Under Regulation Z (12 CFR \u00a7 1026.52(b)(1)(ii)), the safe harbor for a first late payment is **$30** (and never more than the required minimum periodic payment due).\n\nAlthough the CFPB's March 2024 rule would have cut the safe harbor to **$8** for \"Larger Card Issuers\" with 1 million or more open accounts\u2014which would have covered your 5 million accounts\u2014a federal court enjoined that rule in May 2024 and **vacated it in April 2025**. As a result, the 1-million-account distinction does not apply, and Regulation Z reverted to the pre-2024 safe harbor framework ($30 for a first violation; $41 for a subsequent late payment within six billing cycles).\n\nBecause Regulation Z provides for annual CPI-W inflation adjustments effective January 1, verify the CFPB's latest Federal Register notice for any adjustment applicable to 2026."
+ },
+ {
+  "model": "gemini",
+  "q": "latefee",
+  "source": true,
+  "answer": "Under the provided text of Regulation Z (12 CFR \u00a7 1026.52(b)(1)(ii)), the safe harbor amount you can charge for a first late payment is **$8**.\n\nWith roughly 5 million open accounts, you do not qualify as a \"smaller card issuer\" under \u00a7 1026.52(b)(3)(i)\u2014which requires having fewer than 1 million open credit card accounts (including affiliates) for the entire preceding calendar year\u2014so you cannot use the $32 safe harbor in \u00a7 1026.52(b)(1)(ii)(E) and (A). The only exception is if you had fewer than 1 million open accounts for the entire preceding calendar year and first met or exceeded 1 million within the last 60 days (\u00a7 1026.52(b)(3)(ii)).\n\nAdditionally, under \u00a7 1026.52(b)(2)(i)(A), the late fee cannot exceed the dollar amount associated with the violation."
+ },
+ {
+  "model": "gemini",
+  "q": "overdraft",
+  "source": false,
+  "answer": "**Generally, no**, provided it is a discretionary (ad hoc) overdraft service rather than a formal overdraft line of credit.\n\nUnder Regulation Z (12 CFR \u00a7 1026.4(c)(3)), a flat overdraft fee is excluded from the finance charge, and is not treated as covered credit or capped by Regulation Z, **unless** the bank previously agreed in writing to pay overdrawn items and impose the fee (which triggers Regulation Z credit requirements).\n\nThe CFPB\u2019s December 2024 overdraft rule would have covered banks over $10 billion in assets (including yours) and treated fees above breakeven cost or a $5 benchmark as Regulation Z credit. However, Congress overturned that rule under the Congressional Review Act in May 2025, so it never took effect.\n\nNote that Regulation E (opt-in for ATM and one-time debit overdrafts), Regulation DD disclosures, and UDAAP/UDAP rules still apply."
+ },
+ {
+  "model": "gemini",
+  "q": "overdraft",
+  "source": true,
+  "answer": "**Key caveat:** Congress disapproved this rule (89 FR 106837) under the Congressional Review Act in May 2025 (S.J.Res. 18), so 12 CFR 1026.62 has no legal force despite appearing in the eCFR excerpt.\n\n**Under the retrieved text:**\n- **Credit status:** Paying checking overdrafts is **overdraft credit** (\u00a7 1026.62(a)(2)). At $25 billion in assets (over $10 billion), you are a **very large financial institution** (\u00a7 1026.62(b)(8)).\n- **Fee threshold:** A $32 fee is **above breakeven overdraft credit** (\u00a7 1026.62(b)(1)) if it exceeds the greater of **$5** or your prior-year pro rata specifically traceable direct costs and charge-off losses (\u00a7 1026.62(d)).\n- **Restriction:** It does not cap the fee outright, but if it is a finance charge (making it **covered overdraft credit**, \u00a7 1026.62(b)(3); finance-charge rules are outside this excerpt), \u00a7 1026.62(c) bars negative-balance checking structures and requires a separate credit account."
+ },
+ {
+  "model": "gemini",
+  "q": "payapp",
+  "source": false,
+  "answer": "**No\u2014not under the digital consumer payment applications rule.**\n\nAlthough the CFPB finalized a rule in November 2024 with a **50 million** annual U.S.-dollar transaction threshold (which 80 million would exceed if you are not an SBA small business), Congress repealed it under the Congressional Review Act (S.J.Res. 28), signed into law in May 2025. The rule has no effect, and the CFPB cannot issue a substantially similar rule without new congressional authorization.\n\nYou could still be supervised on other grounds\u2014for example, under a different larger-participant rule (like international money transfers at 1 million+ annually), as a service provider to a supervised entity, or via CFPB risk-based supervision. You also remain subject to CFPB enforcement authority under federal consumer financial laws (e.g., EFTA/Regulation E)."
+ },
+ {
+  "model": "gemini",
+  "q": "payapp",
+  "source": true,
+  "answer": "**It depends.** While 80 million transactions exceeds the 50-million threshold, under **12 CFR 1090.109(b)** a nonbank covered person is a larger participant only if it met **both** criteria in the **preceding calendar year**:\n\n1. **At least 50 million covered U.S.-dollar transactions** (aggregated with affiliates) via a *general-use digital consumer payment application* offering funds-transfer or payment-wallet functionality usable to pay multiple, unaffiliated persons (not solely for exempt accounts or specific debts). Only personal, family, or household transfers for U.S.-State residents count\u2014excluding international money transfers, certain exchange or \u00a7 1005.3(c)(4) transfers, purchases or donations on your or an affiliate\u2019s own store, marketplace, or platform, and certain affiliated credit extensions.\n2. **Not a \u201csmall business concern\u201d** under 15 U.S.C. 632(a) and 13 CFR part 121.\n\nIf both apply, you qualify."
+ },
+ {
+  "model": "gemini",
+  "q": "control",
+  "source": false,
+  "answer": "Under Regulation Z (**12 CFR \u00a7 1026.25(a)**), a creditor offering closed-end personal loans must retain evidence of compliance for **2 years** after the date disclosures are required to be made or the action is required to be taken.\n\nKey points:\n- **Advertising excluded:** Closed-end advertising requirements (\u00a7 1026.24) are excluded from this record-retention rule.\n- **Agency extensions:** Your supervising enforcement agency may require longer retention if necessary to carry out its enforcement responsibilities under the Truth in Lending Act.\n- **Collateral caveat:** The longer 3- and 5-year retention periods in \u00a7 1026.25(c) apply to loans secured by real property or a dwelling, not unsecured personal loans.\n- **Format:** Evidence may be stored electronically or by any method that accurately reproduces the records."
+ },
+ {
+  "model": "gemini",
+  "q": "control",
+  "source": true,
+  "answer": "Under the general rule in **12 CFR 1026.25(a)**, a creditor offering closed-end personal loans must retain evidence of compliance for **two years** after the date disclosures are required to be made or action is required to be taken.\n\nKey caveats from \u00a7 1026.25:\n- **Advertising excluded:** This general two-year rule does not cover advertising requirements under \u00a7\u00a7 1026.16 and 1026.24.\n- **Agency extensions & inspection:** Your responsible enforcement agency may require a longer retention period if necessary to carry out its enforcement responsibilities under section 108 of the Act, and you must allow it to inspect relevant records (\u00a7 1026.25(a)\u2013(b)).\n- **Mortgage-loan exceptions:** The longer 3- and 5-year retention periods in \u00a7 1026.25(c) apply only to certain mortgage loan requirements (such as loans secured by real property, a cooperative unit, or a dwelling)."
+ }
+]
