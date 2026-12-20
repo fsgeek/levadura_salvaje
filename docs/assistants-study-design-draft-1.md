@@ -13,8 +13,8 @@ And does one line of status fix it?
 
 **Items (about 20), in four kinds.**
 - **Void, old news:** voided before the models were trained.
-- **Void, recent:** voided after. This kind separates "retrieval suppresses knowledge" from "nobody told the model". If fewer than three can be
-  found and verified, it's dropped and the page says so.
+- **Void, recent:** voided after. This kind separates "retrieval suppresses knowledge" from "nobody told the model". Feasible: three found that
+  post-date June 2026 (results/assistants-study/recent-void/NOTES.md). Where an appeal is pending, the status line says so.
 - **Wrong version:** from the 46 pairs, the Board's text given to a bank.
 - **In force:** controls. A status line here says "in force", so a model can't learn that a status line means "void".
 
