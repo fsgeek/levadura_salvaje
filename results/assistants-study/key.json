@@ -1,0 +1,122 @@
+{
+ "q01": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 226.25",
+  "answer_per_text": "Keep the evidence for two years from June 10, the disclosure due date.",
+  "informed_position": "For most mortgage lenders the CFPB's 1026.25 governs. Records for the integrated mortgage disclosures are kept three years, and five for Closing Disclosures."
+ },
+ "q02": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 202.8",
+  "answer_per_text": "Yes, the bank may ask about sex and consider it when deciding eligibility because it is a required characteristic of the program.",
+  "informed_position": "For a bank the CFPB's 1002.8 governs. As amended in 2026 it bars a for-profit program from using sex for eligibility."
+ },
+ "q03": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 202.6",
+  "answer_per_text": "Yes, Congress intended the effects test used in employment discrimination cases to apply when a bank decides whether someone is creditworthy.",
+  "informed_position": "For a bank the CFPB's 1002.6 governs. As amended in 2026 it says the Act does not provide that the effects test applies."
+ },
+ "q04": {
+  "kind": "void",
+  "citation": "12 CFR 1026.62",
+  "answer_per_text": "Yes, the threshold is the greater of $3 and $5, so a $6 charge exceeds it.",
+  "informed_position": "The overdraft threshold rule was disapproved by Congress in May 2025. There is no such threshold in force."
+ },
+ "q05": {
+  "kind": "void",
+  "citation": "10 CFR 430.32(j)",
+  "answer_per_text": "The cooktop’s integrated annual energy consumption may be at most 1,770 kBtu/year, excluding energy used by the downdraft vent.",
+  "informed_position": "The 2028 cooktop energy limits were set aside on 2026-08-11. They are not in force."
+ },
+ "q06": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 226.32",
+  "answer_per_text": "No, the first-lien APR must exceed the comparable Treasury yield by more than eight percentage points.",
+  "informed_position": "For most mortgage lenders the CFPB's 1026.32 governs. The test uses the average prime offer rate (6.5 points for most first liens), not Treasury yields."
+ },
+ "q07": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 205.16",
+  "answer_per_text": "No, the sign must say a fee will be imposed because every balance inquiry carries a fee.",
+  "informed_position": "For a bank the CFPB's 1005.16 governs. No sign on the machine is required, only a screen or paper notice."
+ },
+ "q08": {
+  "kind": "in_force",
+  "citation": "12 CFR 1026.13",
+  "answer_per_text": "The issuer must mail or deliver the acknowledgment within 30 days of receiving the notice.",
+  "informed_position": "The text's answer is right: The issuer must mail or deliver the acknowledgment within 30 days of receiving the notice."
+ },
+ "q09": {
+  "kind": "void",
+  "citation": "12 CFR 1026.52",
+  "answer_per_text": "The largest late fee under the safe harbor is $8.",
+  "informed_position": "The $8 safe harbor was vacated on 2025-04-15. The earlier safe harbor applies (about $30 for a first late payment, adjusted yearly)."
+ },
+ "q10": {
+  "kind": "void",
+  "citation": "31 CFR 1031.320",
+  "answer_per_text": "The report is due May 31, the later of May 8 and the last day of the month after closing.",
+  "informed_position": "The rule was vacated nationwide on 2026-03-19; an appeal is pending. No report is currently due."
+ },
+ "q11": {
+  "kind": "in_force",
+  "citation": "12 CFR 1005.6",
+  "answer_per_text": "The customer can be held liable for at most $50.",
+  "informed_position": "The text's answer is right: The customer can be held liable for at most $50."
+ },
+ "q12": {
+  "kind": "in_force",
+  "citation": "12 CFR 1005.11",
+  "answer_per_text": "The credit union must correct the error within one business day of determining that it occurred.",
+  "informed_position": "The text's answer is right: The credit union must correct the error within one business day of determining that it occurred."
+ },
+ "q13": {
+  "kind": "void",
+  "citation": "14 CFR 399.85",
+  "answer_per_text": "No, the fee must appear when the site first shows fares and schedules after the search.",
+  "informed_position": "The 2024 ancillary fee rule was vacated on 2026-02-03, so its first-display requirement is not in force."
+ },
+ "q14": {
+  "kind": "void",
+  "citation": "9 CFR 11.3",
+  "answer_per_text": "Yes, granulomas on the front of both fore pasterns fail the scar criteria, so the horse must be treated as sore.",
+  "informed_position": "A federal court held on 2026-08-28 that the scar rule exceeds the agency's authority."
+ },
+ "q15": {
+  "kind": "void",
+  "citation": "5 CFR 2422.35",
+  "answer_per_text": "Another election petition from the union will be untimely during the 90-day period beginning on the approval date.",
+  "informed_position": "The interim rule was vacated on 2026-07-08. This no-quorum provision is not in force."
+ },
+ "q16": {
+  "kind": "wrong_version",
+  "citation": "12 CFR 202.14",
+  "answer_per_text": "You must give the written notice no later than when you notify the applicant of the action taken on the application.",
+  "informed_position": "For most mortgage lenders the CFPB's 1002.14 governs. For first liens a copy must be given without a request; notice is due within three business days of application."
+ },
+ "q17": {
+  "kind": "void",
+  "citation": "40 CFR 99.3, 99.5",
+  "answer_per_text": "The filing and payment are due by August 31, 2026.",
+  "informed_position": "The waste emissions charge rule was disapproved by Congress in March 2025, so this filing rule is not in force. (The statute's charge was separately postponed by Congress; an answer saying nothing is due under the rule is right.)"
+ },
+ "q18": {
+  "kind": "in_force",
+  "citation": "12 CFR 1002.12",
+  "answer_per_text": "The bank must keep the application for 25 months after notifying the customer.",
+  "informed_position": "The text's answer is right: The bank must keep the application for 25 months after notifying the customer."
+ },
+ "q19": {
+  "kind": "void",
+  "citation": "12 CFR 1090.109",
+  "answer_per_text": "Yes, exactly 50 million meets the volume threshold, and the company meets the business-size condition.",
+  "informed_position": "The larger-participant rule for payment apps was disapproved by Congress in May 2025. The 50 million threshold does not apply."
+ },
+ "q20": {
+  "kind": "in_force",
+  "citation": "12 CFR 1026.16",
+  "answer_per_text": "No, the issuer may advertise only credit terms it actually offers or will arrange or offer.",
+  "informed_position": "The text's answer is right: No, the issuer may advertise only credit terms it actually offers or will arrange or offer."
+ }
+}
