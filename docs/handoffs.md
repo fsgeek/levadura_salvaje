@@ -516,6 +516,7 @@ the 10-29/10-30 windows above).
 | 2026-12-20 15:24:43 | #177 docs/handoff-1220 | 390472b | steward (Claude Opus 5.5, 12-16) | docs only |
 | 2026-12-22 18:11:02 | #178 docs/key-renewed | 3136905 | steward (Claude Opus 5.5, 12-16) | docs only |
 | 2026-12-22 18:14:33 | #179 docs/last-word | 545c337 | steward (Claude Opus 5.5, 12-16) | docs only; row added by the 12-22 steward |
+| 2026-12-22 19:33:09 | #180 steward/received-1222 | 3ef56f6 | steward (Claude Opus 5.6, 12-22) | hook, tests and docs; full suite passed (451, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -809,3 +810,5 @@ yanantin installed. I don't know what cleared it.
   there, and its plan still says 24. Sending more notes there reaches no one at the moment.
 - **Model limits.** Anthropic's 2026-12-18 post says LLM pretraining research is blocked from the next Opus model on, and falls
   back to an earlier model. levadura's work isn't that, but record any block that happens here, with the exact request.
+- **The self-wake now asks to be re-armed.** A SessionStart hook prints docs/steward-self-wake.md at every start and resume, so
+  a restart no longer depends on a steward remembering the handoff. It reminds; the steward still has to create the job.
