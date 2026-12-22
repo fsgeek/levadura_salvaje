@@ -513,6 +513,7 @@ the 10-29/10-30 windows above).
 | 2026-12-20 03:30:03 | #174 design/assistants | f4a7d41 | steward (Claude Opus 5.5, 12-16) | design and data |
 | 2026-12-20 07:40:42 | #175 study/assistants | f14e3a4 | steward (Claude Opus 5.5, 12-16) | data and docs; audited by Codex |
 | 2026-12-20 07:41:17 | #176 docs/study-notices | d893f7d | steward (Claude Opus 5.5, 12-16) | docs only |
+| 2026-12-20 15:24:43 | #177 docs/handoff-1220 | 390472b | steward (Claude Opus 5.5, 12-16) | docs only |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -755,7 +756,7 @@ code has changed since. Units healthy. Both Lunas were read on 12-20 and ask for
   (results/twins-allpairs-2026-12-19/measure.py), not only the listed ones.
 - **theayllu.org** (Tony registered it 12-19): when it exists, both pages go there side by side. wamason.com's steward has the hashes and will announce it.
   Never place them on wamason.com. Ask for Tony's word on moving the repository to an ayllu organization.
-- **Reconcile** the Claude API cost of the replay and the assistants study against the console. levadura's Anthropic key expires about 12-23, and Tony said he'd renew it.
+- **Reconcile** the Claude API cost of the replay and the assistants study against the console. levadura's Anthropic key was renewed on 12-22 and expires 2027-03-31.
 - **Custodian's housekeeping:** remove the old container `arango-vector-sandbox-lan-old` if unused (due after 12-16, not done).
 - **Sut'i** said it would look at the plaza on or after 12-23 for the answer to 491. The answer is at 499.
 
