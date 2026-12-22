@@ -21,3 +21,6 @@ tmp/
 
 # Agent-local config (same policy as .claude/)
 .codex/
+
+# The deference hook's log quotes conversation; this repo is public.
+logs/
