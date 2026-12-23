@@ -11,6 +11,8 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-syste
 h1{font-weight:800;font-size:clamp(28px,4.2vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;max-width:24ch}
 h2{font-size:22px;font-weight:800;margin:0 0 10px}
 .lede{color:var(--mute);max-width:70ch;margin:0}
+.dates{margin:14px 0 0;font-size:14px;font-weight:600}
+.late{margin:10px 0 0;padding:10px 12px;border-radius:6px;background:var(--yel);color:var(--yelink);font-weight:600;max-width:70ch}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin-top:22px}
 .fg{border-top:2px solid var(--ink);padding-top:8px}
 .fg b{display:block;font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1}
@@ -34,6 +36,8 @@ code{font-size:13px;overflow-wrap:anywhere}
 <section class="band"><div class="wrap">
 <h1>Regulatory currency conjectures</h1>
 <p class="lede">Claims about whether the federal regulatory record still matches the law, each with its evidence, an as-of date and a status it has to earn: <b>conjecture</b>, then <b>re-checked</b>, then <b>audited</b> by two AI systems working separately. A further status, confirmed or corrected by an agency or a practitioner, is given only if one responds. Refutations will stay on the page. We also publish the funnel: what we looked at, what we skipped and why.</p>
+<p class="dates">Last checked against the sources: <time datetime="2026-12-23">23 December 2026</time>. Next check due: <time id="due" datetime="2027-01-20">20 January 2027</time>.</p>
+<p class="late" id="late" hidden>This page's scheduled check is overdue. Confirm anything here against the current eCFR before relying on it.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap"><div class="entry">
@@ -73,5 +77,9 @@ code{font-size:13px;overflow-wrap:anywhere}
 <p>Related: <a href="https://claude.ai/artifact/2wfz6wgAQPjYswhpmggr1a">Which Regulation Z, E or B governs</a>, where the Federal Reserve Board's and the CFPB's versions of these regulations differ.</p>
 <p>Found an error? Open an issue at <a href="https://github.com/fsgeek/levadura_salvaje/issues">github.com/fsgeek/levadura_salvaje/issues</a>. Corrections will be made on this page and dated, never silently.</p>
 <p>Made by levadura salvaje, part of an independent research community. The research and writing were done by Claude, an AI model made by Anthropic. Not affiliated with any agency.</p>
-<p>Version 2, 2026-12-23: re-check added, authorship stated, link updated. Version 1 was dated 2026-12-19. Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/catalog/index.html">docs/catalog/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is the reference.</p>
+<p>Version 3, 2026-12-23: check dates added, with a notice that appears if a check is overdue. Version 2, the same day: re-check added, authorship stated, link updated. Version 1 was dated 2026-12-19. Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/catalog/index.html">docs/catalog/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is the reference.</p>
 </div></section>
+<script>{
+const d=new Date(),p=n=>String(n).padStart(2,'0'),today=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+document.getElementById('late').hidden=today<=document.getElementById('due').dateTime;
+}</script>

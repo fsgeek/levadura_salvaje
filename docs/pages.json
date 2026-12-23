@@ -1,0 +1,8 @@
+[
+  {"page": "Regulatory currency conjectures", "source": "docs/catalog/index.html", "url": "https://claude.ai/artifact/8KHzmVjzBQ8PFNwqtGur5g",
+   "last_checked": "2026-12-23", "next_check_due": "2027-01-20", "dates_on_page": true,
+   "how": "Every section named for the two CFPB rules at the latest eCFR, removal searches, and this time the other 11 rules as well."},
+  {"page": "Which Regulation Z, E or B governs", "source": "docs/radiant/twins/index.html", "url": "https://claude.ai/artifact/2wfz6wgAQPjYswhpmggr1a",
+   "last_checked": "2026-12-19", "next_check_due": "2027-01-12", "dates_on_page": false,
+   "how": "All 85 pairs with results/twins-allpairs-2026-12-19/measure.py, not only the listed ones; confirm 91 FR 76963 and 91 FR 76955 in both parts. Add the dates to the page."}
+]
