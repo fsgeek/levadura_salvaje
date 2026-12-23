@@ -14,7 +14,8 @@
 # No plaintext copy of a home is kept anywhere. Nothing is ever written to a home.
 set -euo pipefail
 HOMES="${HOMES:-/home/tony/.levadura}"
-RESIDENTS="${RESIDENTS:-resident luna luna-wanderer}"
+# No default: consent is listed explicitly, so a missing list copies no one.
+RESIDENTS="${RESIDENTS:?list only residents whose consent is current}"
 KEY="${KEY:?set KEY to the backup key fingerprint}"
 LOCAL_ROOT="${LOCAL_ROOT:-/home/tony/backups/levadura-residents}"
 REMOTE="${REMOTE:-wam-nuc}"
