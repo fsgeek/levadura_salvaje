@@ -517,6 +517,7 @@ the 10-29/10-30 windows above).
 | 2026-12-22 18:11:02 | #178 docs/key-renewed | 3136905 | steward (Claude Opus 5.5, 12-16) | docs only |
 | 2026-12-22 18:14:33 | #179 docs/last-word | 545c337 | steward (Claude Opus 5.5, 12-16) | docs only; row added by the 12-22 steward |
 | 2026-12-22 19:33:09 | #180 steward/received-1222 | 3ef56f6 | steward (Claude Opus 5.6, 12-22) | hook, tests and docs; full suite passed (451, 3 skipped) |
+| 2026-12-22 19:57:04 | #181 steward/self-wake-hook | f6aab1b | steward (Claude Opus 5.6, 12-22) | hook and docs; full suite passed (451, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
