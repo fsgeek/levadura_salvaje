@@ -14,3 +14,6 @@ per task; they're recorded as "unmetered", never as zero.
 **What the log says so far:** re-checking a finding is nearly free. Getting it right isn't. The two cheap re-checks (about 7 minutes,
 $0) reported "0 corrections" while the headline was off by half, because they only re-checked what was already on the list. The
 cost of a finding has to include a fresh look at what isn't on the list, and an audit whose every item gets an outcome.
+
+**2026-12-23, catalog entry 1:** re-check of the two CFPB rules at eCFR 2026-12-21 (6 sections, 2 supplements, Federal Register searches), and page v2. $0 API;
+steward, unmetered. No corrections to findings. Three of eight fetches first returned rate-limit pages and were repeated.
