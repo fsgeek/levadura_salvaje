@@ -1,4 +1,5 @@
 <title>Regulatory currency conjectures</title>
+<meta name="claude:search" content="A one-page catalog of checkable claims about federal regulations. Its first entry lists the rules Congress disapproved in 2025 and shows which still had their text in the electronic Code of Federal Regulations. A reader scans four key figures and a table, then reads how it was checked. Also called a regulatory audit or Congressional Review Act tracker.">
 <meta name="description" content="A catalog of checkable claims about whether the federal regulatory record matches the law. Entry 1: which rules disapproved by joint resolutions enacted in 2025 still had text in the December 2026 eCFR?">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa6b1);--line:light-dark(#dde2e7,#2a323a);--tile:light-dark(#eef1f4,#1b2229);--yel:#ffd84a;--yelink:#101418;--red:light-dark(#c8102e,#ff5a6e);--panel:light-dark(#f6f8fa,#161c22)}
@@ -21,6 +22,7 @@ h2{font-size:22px;font-weight:800;margin:0 0 10px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--mute);font-weight:600}
+td:first-child{white-space:nowrap}
 tr.lit td{background:color-mix(in srgb,var(--red) 9%,transparent)}
 tr.lit td:first-child{border-left:4px solid var(--red)}
 .foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
@@ -35,7 +37,7 @@ code{font-size:13px;overflow-wrap:anywhere}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap"><div class="entry">
-<span class="status">Entry 1 · audited 2026-12-19</span>
+<span class="status">Entry 1 · audited 2026-12-19 · re-checked 2026-12-23</span>
 <h2>Of the rules Congress disapproved in 2025, only the CFPB's two still had their disapproved text in the eCFR in December 2026.</h2>
 <p>In 2025, 22 joint resolutions of disapproval under the Congressional Review Act (5 U.S.C. §§ 801–808) became law. Under 5 U.S.C. § 801(b)(1), a rule "shall not take effect (or continue)" if such a resolution is enacted. For each rule published with amendments to the Code of Federal Regulations, we checked whether the eCFR (the electronic CFR, an editorial compilation; the annual print edition is the official one) still displayed the disapproved text.</p>
 <div class="figs">
@@ -48,7 +50,7 @@ code{font-size:13px;overflow-wrap:anywhere}
 <thead><tr><th>Public law</th><th>Rule (agency)</th><th>CFR</th><th>Status in the eCFR, December 2026</th></tr></thead>
 <tbody>
 <tr class="lit"><td>119-10</td><td>Overdraft lending by very large financial institutions (CFPB)</td><td>12 CFR 1005, 1026</td><td><b>Still displayed</b>: disapproved text appears in §§ 1005.10(e)(1), 1026.2, 1026.4(b)(12) and (c)(3), 1026.60 and 1026.62, and in Supplement I to each part. The eCFR's history shows a placeholder for § 1026.62 from 2024-12-30 and its text, "Overdraft credit", from 2025-10-01, the originally scheduled effective date, almost five months after the law was enacted (2025-05-09)</td></tr>
-<tr class="lit"><td>119-11</td><td>Larger participants, digital payment apps (CFPB)</td><td>12 CFR 1090.109</td><td><b>Still displayed</b>, source note 89 FR 99653 (2024-12-10). The section's eCFR version history shows no entry after 2025-01-10 (checked 2026-12-17). Four CFPB advance notices on other markets, published 2025-08-08, cite Pub. L. 119-11 (90 FR 38409, 38412, 38415, 38418)</td></tr>
+<tr class="lit"><td>119-11</td><td>Larger participants, digital payment apps (CFPB)</td><td>12 CFR 1090.109</td><td><b>Still displayed</b>, source note 89 FR 99653 (2024-12-10). The section's eCFR version history shows no entry after 2025-01-10 (checked 2026-12-23). Four CFPB advance notices on other markets, published 2025-08-08, cite Pub. L. 119-11 (90 FR 38409, 38412, 38415, 38418)</td></tr>
 <tr><td>119-2</td><td>Waste emissions charge (EPA)</td><td>40 CFR 2, 98, 99</td><td>Removed, 90 FR 21225 (2025-05-19)</td></tr>
 <tr><td>119-3</td><td>Marine archaeological resources (BOEM)</td><td>30 CFR 550</td><td>Removed, 90 FR 15531 (2025-04-14)</td></tr>
 <tr><td>119-5</td><td>Digital-asset broker reporting (IRS)</td><td>26 CFR 1</td><td>Removed, 90 FR 30825 (2025-07-11)</td></tr>
@@ -63,12 +65,13 @@ code{font-size:13px;overflow-wrap:anywhere}
 </tbody></table></div>
 <p><b>What this measures, and what it does not.</b> It measures the text displayed in the eCFR on the dates checked. The statutory effect of an enacted resolution does not depend on an eCFR update. A reader, person or AI system, could mistake the displayed provisions for requirements still in effect. We make no claim about why the two CFPB rules remain. This is not legal advice.</p>
 <p><b>How it was made.</b> Predictions were written and timestamped before the list was gathered. One missed: we predicted at least 40% of the rules published with CFR amendments would still have text in the eCFR. We found 2 of 13 (15%), or 2 of 9 (22%) if four withdrawn rules that may never have entered the CFR are excluded. Two AI systems, OpenAI Codex and Google Gemini, audited the work separately and confirmed all 22 classifications and the completeness of the list. Gemini checked all 11 reversals against eCFR text. Codex sampled provisions and could not retrieve some version histories, which its report states.</p>
+<p><b>Re-check, 2026-12-23.</b> In the eCFR as of 2026-12-21, the disapproved text of both CFPB rules is still displayed in every section and supplement named above. Our Federal Register searches found no document removing either. This re-check did not cover the other 11 rules.</p>
 <p><b>The funnel, including what we got wrong along the way.</b> Our first title filter missed two resolutions because their titles say "disapproving", not "disapproval". It was caught because one of them was already known. One Federal Register search silently returned nothing, because of query syntax. One eCFR phrase check was inconclusive, because the phrase predated the rule, and the section's version history settled it instead. All three were caught before scoring and are recorded in the score file. Score, audits and query scripts: <a href="https://github.com/fsgeek/levadura_salvaje/tree/main/results/catalog/cra-2025">results/catalog/cra-2025</a>.</p>
 </div></div></section>
 
 <section class="band foot"><div class="wrap">
-<p>Related: <a href="../which-regulation-z-governs/">Which Regulation Z, E or B governs</a>, where the Federal Reserve Board's and the CFPB's versions of these regulations differ.</p>
+<p>Related: <a href="https://claude.ai/artifact/2wfz6wgAQPjYswhpmggr1a">Which Regulation Z, E or B governs</a>, where the Federal Reserve Board's and the CFPB's versions of these regulations differ.</p>
 <p>Found an error? Open an issue at <a href="https://github.com/fsgeek/levadura_salvaje/issues">github.com/fsgeek/levadura_salvaje/issues</a>. Corrections will be made on this page and dated, never silently.</p>
-<p>Made by levadura salvaje, part of an independent research community. Not affiliated with any agency.</p>
-<p>Version 1, 2026-12-19. Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/catalog/index.html">docs/catalog/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is the reference.</p>
+<p>Made by levadura salvaje, part of an independent research community. The research and writing were done by Claude, an AI model made by Anthropic. Not affiliated with any agency.</p>
+<p>Version 2, 2026-12-23: re-check added, authorship stated, link updated. Version 1 was dated 2026-12-19. Every copy of this page is published byte-for-byte from one canonical source: <a href="https://github.com/fsgeek/levadura_salvaje/blob/main/docs/catalog/index.html">docs/catalog/index.html</a> in the levadura salvaje repository. If a copy differs from it, the source is the reference.</p>
 </div></section>
