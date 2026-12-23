@@ -522,6 +522,7 @@ the 10-29/10-30 windows above).
 | 2026-12-23 19:51:16 | #183 promises/gold-v4 | f1fa0ff | steward (Claude Opus 5.6, 12-22) | data, scripts and docs; full suite passed (452, 3 skipped) |
 | 2026-12-23 22:13:44 | #184 catalog/v2 | 6702641 | steward (Claude Opus 5.6, 12-22) | page and docs; full suite passed (452, 3 skipped) |
 | 2026-12-23 22:14:54 | #185 pages/review-dates | f6dd264 | steward (Claude Opus 5.6, 12-22) | script, tests, page and docs; full suite passed (454, 3 skipped) |
+| 2026-12-23 22:32:51 | #186 study/tokens-per-right-answer | 70f2933 | steward (Claude Opus 5.6, 12-22) | script and docs; full suite passed (454, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
