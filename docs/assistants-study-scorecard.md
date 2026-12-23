@@ -82,3 +82,19 @@ Two fresh blind passes (agreement 94.9%) judged where a user who acted on the an
 - Percentages are rounded to the nearest whole number, with ties to even (5 of 8 shows as 62%). Git shows the order things were committed in, not when anyone read them.
 
 **Cost:** $3.44 for the GPT and Gemini calls. The Claude calls (374,000 tokens in, 150,000 out) aren't yet reconciled against the console.
+
+## Added 2026-12-23: tokens per right answer
+
+**Post hoc and exploratory.** Tony's question: what counts isn't tokens per call but tokens per successful result. On the 15 questions that turn on a dead or
+non-governing rule (results/assistants-study/tokens_per_right_answer.py; graders Codex, then Claude):
+
+| | Tokens per answer | Right | Wrong | Tokens per right answer |
+|---|---|---|---|---|
+| Memory (116) | 1,066 | 60, 63 | 52, 49 | 2,061, 1,963 |
+| Official text (120) | 2,312 | 26, 23 | 90, 90 | 10,673, 12,065 |
+| Text plus status line (120) | 2,589 | 79, 71 | 7, 6 | 3,932, 4,375 |
+
+- The status line made each answer 12% larger and each right answer about 63% cheaper.
+- **The measure misleads by itself.** Memory looks cheapest while giving a wrong answer over 40% of the time. Wrong answers have to be priced too.
+- **Limits.** The questions were chosen to be traps, so this isn't a rate for ordinary documents. The status lines were written by hand, and that cost isn't counted.
+  Tokens mix four tokenizers and include reasoning. Everything under "Limits" above applies.
