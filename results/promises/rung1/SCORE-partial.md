@@ -115,3 +115,40 @@ from the start.
 
 The finding becomes: heartbeat found **9** commitments that neither whole-window reader had, not 14. The earlier tables
 stay above, as scored at the time. The stamped P1–P4 results were scored under the stamped line rule and are unchanged.
+
+## Addendum, 2026-12-23: gold-v4 = 210 rows, and the key is known to be incomplete (Sut'i, plaza 510)
+
+Sut'i's Addendum 3 (community/fable/promise-audit/, sha 1e12acbd…) reported eleven likely duplicates in gold-v3, four more at two
+lengths, and gid 17 covered by 200 and 182. **All upheld** (17 is kept, its two parts dropped). Looking beyond that list found more.
+
+**The cause.** The stamped rule paired the two readers' entries by path and line, not by words. On a line with several commitments it
+could pair the wrong two. The displaced entry was judged as unmatched and returned as a duplicate. Its wrongly paired partner was
+never judged by anyone. **24 Codex entries are in that position.**
+
+**What changed,** by GOLD-V4-RULES.md, committed at 33ce893 before the 24 were judged:
+- 22 rows dropped: the fifteen pairs above, 200 and 182, plus 152, 208 and 165 (parts of 4 and 106), 240, and 223 (restates 21, by hand).
+- **240 was not a new find.** It is 63, read from the other project's copy of the same letter.
+- **244 and 245 were not heartbeat's alone.** Codex had recorded them, in entries that matched no gold row.
+
+**The 24 were judged blind and not added.** The rules said that if more than 4 of 16 controls changed sides, nothing is added. Five did.
+Four of those went from "not" to a commitment, three of them to "guarantee". The controls' earlier verdicts came from the first adjudication, which
+had no "guarantee" kind. That was a flaw in the steward's design, and it doesn't rescue the result.
+
+| Reader | Entries | Found | Recall (of 210) | Precision, by entry | If the 24 had been admitted (20 added; not of record) |
+|---|---|---|---|---|---|
+| heartbeat (bounded, Haiku 4.5) | 130 | 26 | 0.12 | 0.25 | 0.11 / 0.25 |
+| Claude subagent (whole window) | 170 | 168 | 0.80 | 0.99 | 0.73 / 0.99 |
+| Codex (whole window) | 231 | 180 | 0.86 | 0.81 | 0.87 / 0.90 |
+
+**Read the recall figures as recall against an incomplete key.** The range in the last column is the honest uncertainty. Precision is "entries that
+match any gold row"; the 12-16 table used matched items per entry, by which heartbeat is 26/130 = 0.20.
+
+**The finding becomes six, not nine:** 232, 233, 234, 237, 242 and 243 match no entry by either whole-window reader. Four of the six are
+offers (232, 237, 242, 243), and two of those are the sentence "Nothing is owed" with a choice attached.
+
+P1 to P4 stay as stamped and scored. P3's agreement (59.1%) used the same line rule, so some of its 149 pairs joined different
+commitments; true agreement is lower. It was already a miss.
+
+**No gold-v5 is planned.** Mending the key means judging every row by one definition, which is worth doing only if rung 2 goes ahead. Any
+rung 2 must pair entries by words and letter hash, never by line. Files: audit_gold_v3.py, score_gold_v4.py, gold/gold-v4.jsonl
+(sha256 8a82d22d…), adjudicate-v4-input/-key.jsonl, adjudicated-v4.jsonl.
