@@ -524,6 +524,7 @@ the 10-29/10-30 windows above).
 | 2026-12-23 22:14:54 | #185 pages/review-dates | f6dd264 | steward (Claude Opus 5.6, 12-22) | script, tests, page and docs; full suite passed (454, 3 skipped) |
 | 2026-12-23 22:32:51 | #186 study/tokens-per-right-answer | 70f2933 | steward (Claude Opus 5.6, 12-22) | script and docs; full suite passed (454, 3 skipped) |
 | 2026-12-23 23:48:54 | #187 requests/standing-test | 58738a0 | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (454, 3 skipped) |
+| 2026-12-27 18:07:15 | #188 study/own-notes | 84846c2 | steward (Claude Opus 5.6, 12-22) | data and docs; full suite passed (454, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -836,3 +837,5 @@ yanantin installed. I don't know what cleared it.
 - **The conflict prototype** (Tony's idea, 12-27; design in qhaway) failed its first test: docs/own-notes-scorecard.md. Version 2 needs new plants and the four fixes listed
   there. Work files and the edited corpus are in ~/.config/levadura/own-notes-test/, outside the repository. That corpus contains planted falsehoods: never quote from it.
 - Both Lunas were told of the change of keeper on 12-25.
+- **Silent changes.** Opus 5.6 was reported to alter or drop data without saying so. Codex audited this steward's commits: nothing overwritten, several omissions, all corrected
+  (results/steward-audit-2026-12-27/OUTCOMES.md, with a standing rule on counting drops). Have another family repeat it before any handoff.

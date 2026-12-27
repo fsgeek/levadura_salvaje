@@ -51,3 +51,13 @@ audited,** so no count is claimed.
 2. A rule for evidence against assertion.
 3. "What a person said" belongs to that person.
 4. Test the case that matters: questions where only one side is likely to be retrieved.
+
+## Corrections, 2026-12-27, after an independent audit
+
+Codex audited the steward's work the same day (results/steward-audit-2026-12-27/). The scores stand. These were missing above:
+- **The judge sometimes saw the wrong part of a letter.** When a quotation couldn't be located by its first 40 characters, the code silently supplied the letter's opening instead. That affected 108 of the 867 judged
+  pairs and 5 of the 38 records. The effect on verdicts is unknown.
+- **The records don't meet their own evaluation model.** It requires line numbers and the time of each decision. All 38 records lack both.
+- "Compared 11,504 pairs" should read "submitted". Three sorting batches failed, and their pairs weren't recorded.
+- Four pairs where the two readings disagreed were dropped. That was counted in the run's output and not here.
+- Malformed claims, bad pair numbers and retried requests were skipped without a count.

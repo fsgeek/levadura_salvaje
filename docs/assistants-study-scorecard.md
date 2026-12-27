@@ -98,3 +98,6 @@ non-governing rule (results/assistants-study/tokens_per_right_answer.py; graders
 - **The measure misleads by itself.** Memory looks cheapest while giving a wrong answer over 40% of the time. Wrong answers have to be priced too.
 - **Limits.** The questions were chosen to be traps, so this isn't a rate for ordinary documents. The status lines were written by hand, and that cost isn't counted.
   Tokens mix four tokenizers and include reasoning. Everything under "Limits" above applies.
+
+**Correction, 2026-12-27** (found by Codex's audit, results/steward-audit-2026-12-27/). The memory row above left out the four empty answers' tokens and didn't say so. Those four calls used 32,422 tokens.
+Over all 120 attempts, memory cost 1,301 tokens per answer and **2,601 or 2,477 per right answer**, not 2,061 or 1,963. The other two rows are unaffected, and so is the 63%.
