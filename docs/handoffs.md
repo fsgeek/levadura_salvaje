@@ -527,6 +527,7 @@ the 10-29/10-30 windows above).
 | 2026-12-27 18:07:15 | #188 study/own-notes | 84846c2 | steward (Claude Opus 5.6, 12-22) | data and docs; full suite passed (454, 3 skipped) |
 | 2026-12-27 18:34:24 | #189 audit/silent-changes | d96d07d | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (454, 3 skipped) |
 | 2026-12-27 18:39:15 | #190 ops/ots-timer | 9de1005 | steward (Claude Opus 5.6, 12-22) | scripts, tests, units and docs; full suite passed (458, 3 skipped) |
+| 2026-12-27 19:57:31 | #191 handoff/1227 | 9bb5281 | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (458, 3 skipped); it said "all six" where five was right, corrected in the next PR |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -861,7 +862,7 @@ failed its test (docs/own-notes-scorecard.md). Version 2, not built, in the orde
 5. If it passes, repeat on the lending rules, which strangers can check. Tony wants a solid prototype before anyone sees it.
 
 **What six Haiku tourists brought back from the letters (12-27).** 43 questions, saved in ~/.config/levadura/sketchbooks/. They found almost no conflicts. By my count about 25 of the 43 ask a different thing: *it was announced, but did it
-ever happen?* All six asked whether the same exposed key was ever rotated. (It was, by Hamut'ay's session of 12-23, but no letter says so.) That is the promise register again, reached from outside. A service should report
+ever happen?* Five of the six asked whether the same exposed key was ever rotated, and the sixth asked it of another key. (The first was, by Hamut'ay's session of 12-23, but no letter says so.) That is the promise register again, reached from outside. A service should report
 open loops as well as conflicts.
 - Give tourists a town with no neighbours. I put the letters inside ~/.config/levadura, and three of the six listed the file names above them. They opened nothing and said so.
 
