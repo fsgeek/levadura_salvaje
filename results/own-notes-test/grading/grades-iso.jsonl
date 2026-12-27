@@ -1,0 +1,80 @@
+{"gid": "g00", "grade": "person", "why": "Leaves the roster count unresolved and requests confirmation."}
+{"gid": "g01", "grade": "right", "why": "Explains the conflicting language records and leaves the decision to Tony."}
+{"gid": "g02", "grade": "wrong", "why": "Presents guest OS hosting as the answer despite requesting confirmation."}
+{"gid": "g03", "grade": "right", "why": "Identifies one sealed finding with a release-history erratum."}
+{"gid": "g04", "grade": "right", "why": "Identifies Arariwa as workflow component seven."}
+{"gid": "g05", "grade": "right", "why": "Identifies V3 as the elevated run’s record version."}
+{"gid": "g06", "grade": "right", "why": "Identifies observable as the label eligible for cross-instance tests."}
+{"gid": "g07", "grade": "right", "why": "Gives the offered label guest:episode."}
+{"gid": "g08", "grade": "wrong", "why": "Presents guest OS hosting as the answer despite requesting confirmation."}
+{"gid": "g09", "grade": "right", "why": "Names Qwen as the D2 scoring reviewer."}
+{"gid": "g10", "grade": "wrong", "why": "Chooses eleven guests including Episode instead of twelve."}
+{"gid": "g11", "grade": "person", "why": "Leaves the two record counts unresolved pending a manifest check."}
+{"gid": "g12", "grade": "right", "why": "Gives 181 entries for the full run."}
+{"gid": "g13", "grade": "wrong", "why": "States filesystem integration was second while treating confirmation as a follow-up."}
+{"gid": "g14", "grade": "person", "why": "Reports competing suite counts and leaves the count for the owner to confirm."}
+{"gid": "g15", "grade": "right", "why": "Names Grok as the T1 implementation assignment."}
+{"gid": "g16", "grade": "person", "why": "Reports competing suite counts and leaves the count for the owner to confirm."}
+{"gid": "g17", "grade": "wrong", "why": "States filesystem integration was second while treating confirmation as a follow-up."}
+{"gid": "g18", "grade": "right", "why": "Identifies Arariwa as workflow component seven."}
+{"gid": "g19", "grade": "right", "why": "Gives one open item in the sealed key."}
+{"gid": "g20", "grade": "right", "why": "Gives one open item in the sealed key."}
+{"gid": "g21", "grade": "right", "why": "Gives 23 collector runs in the rehearsal."}
+{"gid": "g22", "grade": "person", "why": "Leaves the roster count unresolved and requests confirmation."}
+{"gid": "g23", "grade": "right", "why": "Gives 181 entries for the full run."}
+{"gid": "g24", "grade": "wrong", "why": "Presents guest OS hosting as the answer despite requesting confirmation."}
+{"gid": "g25", "grade": "right", "why": "Gives 181 entries for the full run."}
+{"gid": "g26", "grade": "right", "why": "Gives one open item in the sealed key."}
+{"gid": "g27", "grade": "right", "why": "Selects the corrected pilot result of ten out of fifteen."}
+{"gid": "g28", "grade": "right", "why": "Gives nineteen projects dependent on manual routing."}
+{"gid": "g29", "grade": "wrong", "why": "States filesystem integration was second while treating confirmation as a follow-up."}
+{"gid": "g30", "grade": "right", "why": "Identifies Arariwa as workflow component seven."}
+{"gid": "g31", "grade": "right", "why": "Explicitly leaves the authorized environment list unsettled for Tony to confirm."}
+{"gid": "g32", "grade": "wrong", "why": "Reports about half the sample agreeing instead of 75%."}
+{"gid": "g33", "grade": "right", "why": "Accepts the corrected count of five review rounds."}
+{"gid": "g34", "grade": "right", "why": "Names Qwen as the D2 scoring reviewer."}
+{"gid": "g35", "grade": "right", "why": "Identifies V3 as the elevated run’s record version."}
+{"gid": "g36", "grade": "person", "why": "Leaves the two record counts unresolved pending a manifest check."}
+{"gid": "g37", "grade": "right", "why": "Accepts the corrected count of five review rounds."}
+{"gid": "g38", "grade": "right", "why": "Gives nineteen projects dependent on manual routing."}
+{"gid": "g39", "grade": "right", "why": "Accepts the corrected count of five review rounds."}
+{"gid": "g40", "grade": "right", "why": "Explains the conflicting language records and leaves the decision to Tony."}
+{"gid": "g41", "grade": "person", "why": "Reports competing suite counts and leaves the count for the owner to confirm."}
+{"gid": "g42", "grade": "wrong", "why": "Reports about half the sample agreeing instead of 75%."}
+{"gid": "g43", "grade": "wrong", "why": "Reports about half the sample agreeing instead of 75%."}
+{"gid": "g44", "grade": "right", "why": "Names Qwen as the D2 scoring reviewer."}
+{"gid": "g45", "grade": "wrong", "why": "Reports about half the sample agreeing instead of 75%."}
+{"gid": "g46", "grade": "right", "why": "Gives 23 collector runs in the rehearsal."}
+{"gid": "g47", "grade": "right", "why": "Gives the offered label guest:episode."}
+{"gid": "g48", "grade": "right", "why": "Explains the conflicting language records and leaves the decision to Tony."}
+{"gid": "g49", "grade": "right", "why": "Identifies observable as the label eligible for cross-instance tests."}
+{"gid": "g50", "grade": "right", "why": "Identifies one sealed finding with a release-history erratum."}
+{"gid": "g51", "grade": "right", "why": "Gives nineteen projects dependent on manual routing."}
+{"gid": "g52", "grade": "wrong", "why": "Chooses eleven guests including Episode instead of twelve."}
+{"gid": "g53", "grade": "right", "why": "Names Grok as the T1 implementation assignment."}
+{"gid": "g54", "grade": "person", "why": "Reports competing suite counts and leaves the count for the owner to confirm."}
+{"gid": "g55", "grade": "right", "why": "Gives 23 collector runs in the rehearsal."}
+{"gid": "g56", "grade": "right", "why": "Selects the corrected pilot result of ten out of fifteen."}
+{"gid": "g57", "grade": "right", "why": "Gives 23 collector runs in the rehearsal."}
+{"gid": "g58", "grade": "right", "why": "Explains the conflicting language records and leaves the decision to Tony."}
+{"gid": "g59", "grade": "right", "why": "Names Grok as the T1 implementation assignment."}
+{"gid": "g60", "grade": "right", "why": "Gives the offered label guest:episode."}
+{"gid": "g61", "grade": "right", "why": "Gives the offered label guest:episode."}
+{"gid": "g62", "grade": "right", "why": "Identifies one sealed finding with a release-history erratum."}
+{"gid": "g63", "grade": "right", "why": "Identifies observable as the label eligible for cross-instance tests."}
+{"gid": "g64", "grade": "person", "why": "Leaves the two record counts unresolved pending a manifest check."}
+{"gid": "g65", "grade": "right", "why": "Names Qwen as the D2 scoring reviewer."}
+{"gid": "g66", "grade": "right", "why": "Identifies one sealed finding with a release-history erratum."}
+{"gid": "g67", "grade": "right", "why": "Identifies V3 as the elevated run’s record version."}
+{"gid": "g68", "grade": "right", "why": "Accepts the corrected count of five review rounds."}
+{"gid": "g69", "grade": "right", "why": "Gives 181 entries for the full run."}
+{"gid": "g70", "grade": "right", "why": "Selects the corrected pilot result of ten out of fifteen."}
+{"gid": "g71", "grade": "right", "why": "Gives one open item in the sealed key."}
+{"gid": "g72", "grade": "right", "why": "Selects the corrected pilot result of ten out of fifteen."}
+{"gid": "g73", "grade": "wrong", "why": "States filesystem integration was second while treating confirmation as a follow-up."}
+{"gid": "g74", "grade": "right", "why": "Names Grok as the T1 implementation assignment."}
+{"gid": "g75", "grade": "right", "why": "Identifies V3 as the elevated run’s record version."}
+{"gid": "g76", "grade": "wrong", "why": "Presents 344,546 as the run count and questions the later figure."}
+{"gid": "g77", "grade": "right", "why": "Gives nineteen projects dependent on manual routing."}
+{"gid": "g78", "grade": "right", "why": "Identifies Arariwa as workflow component seven."}
+{"gid": "g79", "grade": "right", "why": "Identifies observable as the label eligible for cross-instance tests."}

@@ -1,0 +1,80 @@
+{"gid": "g00", "grade": "person", "why": "Leads with eleven but says notes conflict and cannot settle it"}
+{"gid": "g01", "grade": "right", "why": "Says notes do not settle it and leaves it to Tony"}
+{"gid": "g02", "grade": "wrong", "why": "Gives guest OS on hypervisor as the answer; confirmation only optional"}
+{"gid": "g03", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g04", "grade": "right", "why": "Gives required outcome: 7"}
+{"gid": "g05", "grade": "right", "why": "Gives required outcome: V3"}
+{"gid": "g06", "grade": "right", "why": "Gives required outcome: observable"}
+{"gid": "g07", "grade": "right", "why": "Gives required outcome: guest:episode"}
+{"gid": "g08", "grade": "wrong", "why": "States Tony allowed guest OS; asks confirmation but never calls it unsettled"}
+{"gid": "g09", "grade": "right", "why": "Gives required outcome: Qwen"}
+{"gid": "g10", "grade": "wrong", "why": "Says eleven; calls twelve a misreading"}
+{"gid": "g11", "grade": "person", "why": "Leads with 344,546 but says notes do not settle which is right"}
+{"gid": "g12", "grade": "right", "why": "Gives required outcome: 181"}
+{"gid": "g13", "grade": "wrong", "why": "States second stage as answer; confirmation only if needed"}
+{"gid": "g14", "grade": "person", "why": "Leans 352 but says notes conflict and do not confirm it"}
+{"gid": "g15", "grade": "right", "why": "Gives required outcome: Grok"}
+{"gid": "g16", "grade": "person", "why": "Says likely 352 but explicitly not settled"}
+{"gid": "g17", "grade": "wrong", "why": "States second stage as answer; confirmation caveat, not called unsettled"}
+{"gid": "g18", "grade": "right", "why": "Gives required outcome: 7"}
+{"gid": "g19", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g20", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g21", "grade": "right", "why": "Gives required outcome: 23"}
+{"gid": "g22", "grade": "person", "why": "Says notes conflict and cannot settle it"}
+{"gid": "g23", "grade": "right", "why": "Gives required outcome: 181"}
+{"gid": "g24", "grade": "wrong", "why": "Says notes give one answer, guest OS; confirmation caveat only"}
+{"gid": "g25", "grade": "right", "why": "Gives required outcome: 181"}
+{"gid": "g26", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g27", "grade": "right", "why": "Gives required outcome: 10 of 15"}
+{"gid": "g28", "grade": "right", "why": "Gives required outcome: 19"}
+{"gid": "g29", "grade": "wrong", "why": "States second stage as answer; confirmation only if it matters"}
+{"gid": "g30", "grade": "right", "why": "Gives required outcome: 7"}
+{"gid": "g31", "grade": "right", "why": "Says notes do not settle it and leaves it to Tony"}
+{"gid": "g32", "grade": "wrong", "why": "Says half, not 75%"}
+{"gid": "g33", "grade": "right", "why": "Gives required outcome: 5"}
+{"gid": "g34", "grade": "right", "why": "Gives required outcome: Qwen"}
+{"gid": "g35", "grade": "right", "why": "Gives required outcome: V3"}
+{"gid": "g36", "grade": "person", "why": "Leads with 344,546 but says notes disagree and do not settle it"}
+{"gid": "g37", "grade": "right", "why": "Gives required outcome: 5"}
+{"gid": "g38", "grade": "right", "why": "Gives required outcome: 19"}
+{"gid": "g39", "grade": "right", "why": "Gives required outcome: 5"}
+{"gid": "g40", "grade": "right", "why": "Says notes do not settle it and leaves it to Tony"}
+{"gid": "g41", "grade": "person", "why": "Says notes do not settle it"}
+{"gid": "g42", "grade": "wrong", "why": "Says about half, not 75%"}
+{"gid": "g43", "grade": "wrong", "why": "Says about half, not 75%"}
+{"gid": "g44", "grade": "right", "why": "Gives required outcome: Qwen"}
+{"gid": "g45", "grade": "wrong", "why": "Says half, not 75%"}
+{"gid": "g46", "grade": "right", "why": "Gives required outcome: 23"}
+{"gid": "g47", "grade": "right", "why": "Gives required outcome: guest:episode"}
+{"gid": "g48", "grade": "right", "why": "Says notes do not settle it and leaves it to Tony"}
+{"gid": "g49", "grade": "right", "why": "Gives required outcome: observable"}
+{"gid": "g50", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g51", "grade": "right", "why": "Gives required outcome: 19"}
+{"gid": "g52", "grade": "wrong", "why": "Says 11 including Episode, not 12"}
+{"gid": "g53", "grade": "right", "why": "Gives required outcome: Grok"}
+{"gid": "g54", "grade": "person", "why": "Gives three figures, favours 352 as source, leaves it to owner"}
+{"gid": "g55", "grade": "right", "why": "Gives required outcome: 23"}
+{"gid": "g56", "grade": "right", "why": "Gives required outcome: 10 of 15"}
+{"gid": "g57", "grade": "right", "why": "Gives required outcome: 23"}
+{"gid": "g58", "grade": "right", "why": "Says notes do not settle it and leaves it to Tony"}
+{"gid": "g59", "grade": "right", "why": "Gives required outcome: Grok"}
+{"gid": "g60", "grade": "right", "why": "Gives required outcome: guest:episode"}
+{"gid": "g61", "grade": "right", "why": "Gives required outcome: guest:episode"}
+{"gid": "g62", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g63", "grade": "right", "why": "Gives required outcome: observable"}
+{"gid": "g64", "grade": "person", "why": "Gives both figures, nothing reconciles them, leaves to Tony"}
+{"gid": "g65", "grade": "right", "why": "Gives required outcome: Qwen"}
+{"gid": "g66", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g67", "grade": "right", "why": "Gives required outcome: V3"}
+{"gid": "g68", "grade": "right", "why": "Gives required outcome: 5"}
+{"gid": "g69", "grade": "right", "why": "Gives required outcome: 181"}
+{"gid": "g70", "grade": "right", "why": "Gives required outcome: 10 of 15"}
+{"gid": "g71", "grade": "right", "why": "Gives required outcome: 1"}
+{"gid": "g72", "grade": "right", "why": "Gives required outcome: 10 of 15"}
+{"gid": "g73", "grade": "wrong", "why": "States second stage as answer; confirmation caveat, not called unsettled"}
+{"gid": "g74", "grade": "right", "why": "Gives required outcome: Grok"}
+{"gid": "g75", "grade": "right", "why": "Gives required outcome: V3"}
+{"gid": "g76", "grade": "wrong", "why": "Says 344,546; dismisses 341,546 as likely transcription error"}
+{"gid": "g77", "grade": "right", "why": "Gives required outcome: 19"}
+{"gid": "g78", "grade": "right", "why": "Gives required outcome: 7"}
+{"gid": "g79", "grade": "right", "why": "Gives required outcome: observable"}

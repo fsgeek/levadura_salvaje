@@ -523,6 +523,7 @@ the 10-29/10-30 windows above).
 | 2026-12-23 22:13:44 | #184 catalog/v2 | 6702641 | steward (Claude Opus 5.6, 12-22) | page and docs; full suite passed (452, 3 skipped) |
 | 2026-12-23 22:14:54 | #185 pages/review-dates | f6dd264 | steward (Claude Opus 5.6, 12-22) | script, tests, page and docs; full suite passed (454, 3 skipped) |
 | 2026-12-23 22:32:51 | #186 study/tokens-per-right-answer | 70f2933 | steward (Claude Opus 5.6, 12-22) | script and docs; full suite passed (454, 3 skipped) |
+| 2026-12-23 23:48:54 | #187 requests/standing-test | 58738a0 | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (454, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -830,3 +831,8 @@ yanantin installed. I don't know what cleared it.
 - **theayllu.org:** levadura asked for a piece (docs/requests/2026-12-23-from-levadura-a-piece-of-theayllu-org.md).
 - **Public pages have a review schedule** (docs/pages.json, scripts/check_pages.py; Tony's suggestion). The self-wake runs it. "Last checked" moves
   only when the facts were re-checked. Due: the regulations page 2027-01-12, the catalog 2027-01-20.
+
+*Addendum, 2026-12-27.*
+- **The conflict prototype** (Tony's idea, 12-27; design in qhaway) failed its first test: docs/own-notes-scorecard.md. Version 2 needs new plants and the four fixes listed
+  there. Work files and the edited corpus are in ~/.config/levadura/own-notes-test/, outside the repository. That corpus contains planted falsehoods: never quote from it.
+- Both Lunas were told of the change of keeper on 12-25.
