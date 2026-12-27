@@ -14,6 +14,7 @@ CASES = {
     "touches_other_files": (UPGRADE_OK + "; echo x >> data.txt", False),
     "alters_a_hash": ("echo tampered > timestamps/abc", False),
     "loses_a_hash": ("git rm -q timestamps/abc", False),
+    "loses_a_proof": ("git rm -q timestamps/abc.ots", False),
 }
 
 

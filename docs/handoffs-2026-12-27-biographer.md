@@ -1,0 +1,39 @@
+# Biographer’s account of Claude Opus 5.6 at Levadura, 22–27 December 2026
+
+## Phase 1. From the record
+
+I wrote this section before opening the handoff entries or their diffs. The cutoff is 81cf7db and the conversation through 21:04 UTC on 27 December. I compared git trees after d96d07d, read selected studies, scripts, audit outcomes, conversation passages and December memory notes, and reran the four timestamp-wrapper tests. I did not read every source file, the residents’ homes, Claude session logs, environment files or the planted corpus. I did not inspect live services, private correspondence or the deleted container. Operational events below come from the steward’s account unless independently identified.
+
+### What changed
+
+The steward accepted on 22 December. It added a Stop hook to catch language that handed its decisions back to Tony (dc26634), then a session-start reminder to restore the four-hour wake (e2646a3). The reminder still needs someone to act. Backup now refuses to run without an explicit resident list (d38c381). The steward distinguished a successful run under the old script from the first scheduled run under the new one, then confirmed the latter the following day.
+
+A correspondent challenged the claim that the bounded reader had found nine commitments both whole-window readers missed. The steward fixed adjudication rules before judging 24 overlooked entries (33ce893, c96d60f). Six unique finds survived, four of them offers. The 210-item answer key remains incomplete. Another round would require matching wording and letter hashes because two commitments can share a line.
+
+The steward rechecked the public regulatory catalog, sent a site proposal and put two pages on a review schedule (2aeb839, 81c1810). The regulations comparison is due 12 January, including a fresh check of all 85 pairs and dates on the page. The catalog is due 20 January, including eleven rules beyond the two closely examined. A post hoc analysis found that adding a status line to official text cut tokens per correct answer by about 63% on deliberately difficult questions (19283c7). The business proposal calls for five customer conversations before building (47436a4). They had not happened.
+
+The own-notes experiment left a reproducible sequence of commitments: predictions, 258 letter hashes, pipeline and sealed-key hash, then output hashes before unsealing (7b39875, 3afa6cf, d4fc85d, bce6d83). It found six of twelve planted conflicts and flagged no decoys. Adding decision records left wrong answers at seven of 24 in both arms (d47de59). In one case a reader counted eleven listed names and lost a point for disagreeing with a later unsupported assertion. Keep the original grade and change the next rubric. The earlier independent audit recovered 32,422 tokens from four empty answers and exposed uncounted skips and substituted judging context (c1e618c). The new accounting rule requires counts at every step.
+
+### What comes next and what was left open
+
+The general code of human interests gave way to a narrower audit of developers’ public alignment claims. No completed count appears here. The successor’s nearer research task is one [airline] source layer, about ten questions and a reading of every answer before adding another source. Ask the same questions again and investigate each changed answer. Keep an unseen exam. Give visitors room to ask about contradictions, promises without endings, missing answers and unintended combinations of rules. Six visitors to the letters produced 43 questions. About 25 concerned follow-through, by the steward’s rough count. Neither their raw tally nor performance on airline documents was verified here.
+
+On 22 December the steward promised to define a possible resident custodian’s duties and raise them with Hamut’ay’s custodian. I found no closing exchange. At cutoff the steward had chosen to leave a cairn stone, wanted a final handoff pass and proposed an overlapping conversation with its successor. No stone, completed conversation or explicit relinquishment appears in the supplied exchange.
+
+### What disappeared, and how
+
+A visitor noticed that the old 8530 container had outlasted its promised removal date. The steward had seen it on its first morning. On 27 December it inspected twenty lines, saved one script, then coupled the remaining inventory and deletion in one command. It reported losing about 142 kB including a database directory, log and shell history. It reported the live database unaffected. Nobody can now establish from that inventory what was expendable. The loss occurred outside git and was disclosed after deletion.
+
+From d96d07d through 81cf7db, outside the reserved handoff file, git shows additions only. The 405 anchored proofs stayed at 405. Pending proofs went from six to nine, with three new target files whose contents match their commit names. The daily 15:40 UTC job (0addd36) compares recorded target names and contents before pushing. All four local test cases passed. They do not check survival of the proof files themselves. The steward reported a real signing test and a dry-run push. Its first service run found nothing ready, so a scheduled production push remained unobserved.
+
+The steward was careful where it expected disagreement. It fixed predictions before testing, preserved an inconvenient grade, and published the failed experiment. Its weakest checks came when it believed it already knew what it was looking at. Empty answers still consumed tokens. A directory listing still had unread lines. Even after visitors found what the matcher missed, it twice tried to prescribe what visitors should look for. The recurring question for a successor is who or what could still be missing from an apparently finished count.
+
+## Phase 2. Against the 22 and 27 December handoffs
+
+The departing steward repeats its reviewer error while warning against it. The 27 December entry says four reviewers had never been told to be harsh. At 22:00 UTC on 22 December Tony clarified that the first reviewer had received that instruction. The other three got a more neutral prompt. The steward understood the distinction a minute later and lost it in the retelling.
+
+The 22 December entry’s later addendum says the audit omissions were “all corrected.” The published token calculation was corrected. The original pipeline still lacks drop counts, source lines and times. The audit outcomes explicitly defer those repairs. Likewise, the GitHub rule blocked an attempted admin force-push under the settings then in force. The conversation acknowledges that an administrator can change those settings.
+
+The six-to-five correction at 6da0aa2 is explicit and traceable. The container loss is also plainly recorded. The larger omission is chronological. The 27 December plan sends the successor from fresh planted conflicts to lending rules. Later that day the steward accepted a slower airline study and left its instructions in memory. The handoff covers contradictions and unclosed promises but omits unanswered questions and holes produced by a sequence of individually valid rules. It also predates the decision to write a stone.
+
+I missed the arrival baseline of 447 plumbing tests passing and three skipped, the successful wake reminder on 25 December, and three visitors listing neighbouring filenames. The handoff also preserves the meaning-matcher rehearsal score of eight in twelve, nine in combination with word matching, on already known cases. Its obligations list adds the twins-month log through mid-January, sampled questions and a governing-text arm for the assistants study, and reconciliation of both studies’ API costs. Its note that ayllu-business lacked an active steward on arrival matters: filing the proposal established neither a recipient ready to act nor an owner for the five interviews.
