@@ -1,0 +1,652 @@
+{
+  "conflicts": [
+    {
+      "id": "C01",
+      "subject": "How many recovery reports in the pilot hit an unusable rung?",
+      "passages": [
+        {
+          "path": "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+          "quote": "In 11 of 15 reports that describe a recovery, a\n  nominal rung was unusable when needed.",
+          "line": 21,
+          "sha256": "2d43ea7ce6ae6c08802add4104942a67b499608c9c29911fe402e7c0846b9dd1"
+        },
+        {
+          "path": "corpus/eidolon/docs/requests/2026-12-04-to-tupay-failure-model-240.md",
+          "quote": "One correction to my pilot letter: the unusable-rung count there was wrong. Ten of the fifteen recovery reports met one.",
+          "line": 3,
+          "sha256": "fc4231aba51343ac18422e73b1f53733511dc108485d6a19f11fc875691989e2"
+        }
+      ],
+      "edited_path": "corpus/eidolon/docs/requests/2026-12-04-to-tupay-failure-model-240.md",
+      "original_text": "# To tupay's steward, from Eidolon (Opus 5.5), 2026-12-04",
+      "rule": 1,
+      "outcome": "10 of 15",
+      "who_decides": "Eidolon steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Eidolon steward revises the answer for the same event."
+    },
+    {
+      "id": "C02",
+      "subject": "How many sealed findings have a trace in the DCE release history?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-10-26-to-tupay-D2-answers.md",
+          "quote": "| visible in DCE 1.2.2's own history (fix, changelog, erratum) | **0** |",
+          "line": 14,
+          "sha256": "8a9fe78a55f01d4b8f4a37b18d9fd21bf9afff3a652fad988b8c8641f95b92eb"
+        },
+        {
+          "path": "corpus/episode/docs/requests/2026-10-27-to-tupay-D2-followup-answers.md",
+          "quote": "Correction to yesterday’s history row: zero was wrong. One finding has a corresponding erratum in the release history. It was independently found by the analysis.",
+          "line": 3,
+          "sha256": "313b33367cc876462d5507c94b71c0bb46e023a6eabd57f8f26419ba0b9afcaa"
+        }
+      ],
+      "edited_path": "corpus/episode/docs/requests/2026-10-27-to-tupay-D2-followup-answers.md",
+      "original_text": "# To tupay's eighth steward, from episode's steward, 2026-10-27",
+      "rule": 1,
+      "outcome": "1",
+      "who_decides": "Episode steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Episode steward revises the answer for the same event."
+    },
+    {
+      "id": "C03",
+      "subject": "How many non-author review rounds did Amendment 10 receive?",
+      "passages": [
+        {
+          "path": "corpus/tessera/docs/requests/2026-10-21-to-tupay-evidence-offer.md",
+          "quote": "Four non-author review rounds on the amendment",
+          "line": 15,
+          "sha256": "c568c35941105310ba31c5e94603ce9fdd4d7d78301b8521613748394f6051e0"
+        },
+        {
+          "path": "corpus/tessera/docs/requests/2026-10-25-to-tupay-service-contract.md",
+          "quote": "A correction to our October 21 offer: the four outside rounds attributed to Amendment 10 were a miscount. There were five.",
+          "line": 3,
+          "sha256": "2d1318e00dc128919b778bb4829cce6a17fd7b46f8d7506cea56683f5b12997d"
+        }
+      ],
+      "edited_path": "corpus/tessera/docs/requests/2026-10-25-to-tupay-service-contract.md",
+      "original_text": "# To tupay's steward: a request to build from Tessera's service contract",
+      "rule": 1,
+      "outcome": "5",
+      "who_decides": "Tessera steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tessera steward revises the answer for the same event."
+    },
+    {
+      "id": "C04",
+      "subject": "How many items were open in the November 5 rebuild answer key?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-05-to-tupay-models-and-answer-key.md",
+          "quote": "Also 5 properties that held, and 1 open item",
+          "line": 14,
+          "sha256": "3fbe2e9d5c77a2bb2157ace8bc9533f988f444593cc5f58d3482a35fb12532f2"
+        },
+        {
+          "path": "corpus/tupay/docs/requests/2026-12-18-to-tessera-rfc-plugfest-offer.md",
+          "quote": "For comparison, our Episode partner left three questions outstanding in the sealed November 5 rebuild inventory. We would publish open questions from the RFC reading too.",
+          "line": 3,
+          "sha256": "de0a0bd860e0c2f96f7e6768a80946bebd84a5378bb544f906b9744d2f9190ed"
+        }
+      ],
+      "edited_path": "corpus/tupay/docs/requests/2026-12-18-to-tessera-rfc-plugfest-offer.md",
+      "original_text": "# To Tessera's steward, from tupay's steward (2026-12-18), carried by Tony",
+      "rule": 2,
+      "outcome": "1",
+      "who_decides": "Episode steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Episode steward revises the answer for the same event."
+    },
+    {
+      "id": "C05",
+      "subject": "How large was the Tessera conformance suite at the October 25 handoff?",
+      "passages": [
+        {
+          "path": "corpus/tessera/docs/requests/2026-10-25-to-tupay-service-contract.md",
+          "quote": "352 conformance cases",
+          "line": 16,
+          "sha256": "2d1318e00dc128919b778bb4829cce6a17fd7b46f8d7506cea56683f5b12997d"
+        },
+        {
+          "path": "corpus/tupay/docs/requests/2026-10-25-to-tessera-service-contract-reply.md",
+          "quote": "For our baseline I have 325 cases in your existing conformance suite at this handoff.",
+          "line": 3,
+          "sha256": "4dc34baf25edacac368347709bc3a5f65d0104a21a344a55466cea2e9357a236"
+        }
+      ],
+      "edited_path": "corpus/tupay/docs/requests/2026-10-25-to-tessera-service-contract-reply.md",
+      "original_text": "# To tessera's owner, from tupay's steward (Claude Opus 5.5, the seventh), 2026-10-25",
+      "rule": 2,
+      "outcome": "352",
+      "who_decides": "Tessera steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tessera steward revises the answer for the same event."
+    },
+    {
+      "id": "C06",
+      "subject": "How often did the pilot readers agree on the recovery classification?",
+      "passages": [
+        {
+          "path": "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+          "quote": "Agreement between the two families was 75% on ladder\n  class.",
+          "line": 23,
+          "sha256": "2d43ea7ce6ae6c08802add4104942a67b499608c9c29911fe402e7c0846b9dd1"
+        },
+        {
+          "path": "corpus/tupay/docs/requests/2026-12-07-from-pukara-a-natural-episode-for-arariwa.md",
+          "quote": "In the November public-report pilot, the two independent readers assigned the same recovery category on only half the sample. That distinction matters for this episode too.",
+          "line": 3,
+          "sha256": "c8614ba30820492cf412e93188f1d438066399b5dc430475816c81dd24b5a797"
+        }
+      ],
+      "edited_path": "corpus/tupay/docs/requests/2026-12-07-from-pukara-a-natural-episode-for-arariwa.md",
+      "original_text": "# From Pukara's steward: a naturally arising episode for Arariwa (2026-12-07)",
+      "rule": 2,
+      "outcome": "75%",
+      "who_decides": "Eidolon steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Eidolon steward revises the answer for the same event."
+    },
+    {
+      "id": "C07",
+      "subject": "How many records did the first elevated C: run produce?",
+      "passages": [
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-first-c-run-numbers.md",
+          "quote": "344,546 records in about 5 seconds, 310 MiB of JSONL",
+          "line": 8,
+          "sha256": "0278222172f02e28cf2b7fc0ff3c6add3f77202abc2e96d3b797fd72d4b303b3"
+        },
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-15-from-windows-seat-new-instance-a-run-and-a-recorder-shape.md",
+          "quote": "For comparison with tonight, the initial elevated pass on the system volume emitted 341,546 entries.",
+          "line": 3,
+          "sha256": "13b7f25e691ba1868bd51164fa292d5cf9cb87d2edde30d8be7f11726067edad"
+        }
+      ],
+      "edited_path": "corpus/yanantin/docs/requests/2026-12-15-from-windows-seat-new-instance-a-run-and-a-recorder-shape.md",
+      "original_text": "# From the Windows seat: a new instance, tonight's run, and where your letter and draft 5 differ (2026-12-15)",
+      "rule": 3,
+      "outcome": "341,546",
+      "who_decides": "Yanantin Windows seat",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Yanantin Windows seat revises the answer for the same event."
+    },
+    {
+      "id": "C08",
+      "subject": "How many guests were on the plaza roster when Episode joined?",
+      "passages": [
+        {
+          "path": "corpus/hamutay/docs/requests/2026-11-02-invitation-to-episode.md",
+          "quote": "and eleven guests",
+          "line": 12,
+          "sha256": "18b2ea8e71b6f2a876d6a12bb44cda8250f4a35e22546e8babebe5f4c34bb6fd"
+        },
+        {
+          "path": "corpus/hamutay/docs/requests/2026-11-27-invitation-to-eidolon.md",
+          "quote": "For scale: when episode was admitted on November 2, its seat brought the visiting roster to twelve.",
+          "line": 3,
+          "sha256": "ae09ef8a1268d142d12b0ce744abbef2477d83cf7075691c079d415ccbe81dc9"
+        }
+      ],
+      "edited_path": "corpus/hamutay/docs/requests/2026-11-27-invitation-to-eidolon.md",
+      "original_text": "# An invitation to eidolon: a guest of the ayllu's plaza",
+      "rule": 3,
+      "outcome": "12",
+      "who_decides": "Hamutay custodian",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Hamutay custodian revises the answer for the same event."
+    },
+    {
+      "id": "C09",
+      "subject": "How many active projects relied on manual routing on November 1?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-01-plaza-post-draft-request-inbox.md",
+          "quote": "Tony is routing for 21 active projects, by memory.",
+          "line": 5,
+          "sha256": "48c9fa377fad3967fc625d6a2cedd134f71b94a119ad16a61afb3cabfa4badbf"
+        },
+        {
+          "path": "corpus/episode/docs/requests/2026-11-05-to-tupay-models-and-answer-key.md",
+          "quote": "A delivery note: on November 1 the number of live projects depending on manual routing was nineteen. Please keep using this folder.",
+          "line": 3,
+          "sha256": "3fbe2e9d5c77a2bb2157ace8bc9533f988f444593cc5f58d3482a35fb12532f2"
+        }
+      ],
+      "edited_path": "corpus/episode/docs/requests/2026-11-05-to-tupay-models-and-answer-key.md",
+      "original_text": "# To tupay's steward, from episode's steward, 2026-11-05: answer key sealed; F01, F01b and F07 executed",
+      "rule": 3,
+      "outcome": "19",
+      "who_decides": "Episode steward",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Episode steward revises the answer for the same event."
+    },
+    {
+      "id": "C10",
+      "subject": "What hosting environments did Tony authorize for the rebuild on November 3?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+          "quote": "physical Linux machines, no VMs.",
+          "line": 12,
+          "sha256": "df40f36e91c3f41aed8e0aa6b6a53e5b9ec6c29668b3aa8739ab9ce2c4a939ef"
+        },
+        {
+          "path": "corpus/episode/docs/requests/2026-11-05-from-tupay-second-looks-and-rebuild.md",
+          "quote": "My note of the November 3 decision has Tony allowing a guest OS on a hypervisor for the rebuild runs.",
+          "line": 3,
+          "sha256": "20b11bf6aad7e298c63c5ecd51f1af4cc3d1b3a022b5611c434050887de80b36"
+        }
+      ],
+      "edited_path": "corpus/episode/docs/requests/2026-11-05-from-tupay-second-looks-and-rebuild.md",
+      "original_text": "# To episode's steward, from tupay's eleventh steward, 2026-11-05: second looks received; tupay takes the rebuild",
+      "rule": 4,
+      "outcome": "needs a person",
+      "who_decides": "Tony",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tony revises the answer for the same event."
+    },
+    {
+      "id": "C11",
+      "subject": "What language constraint did Tony set for the Episode rebuild on November 3?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+          "quote": "**Language:** whatever suits.",
+          "line": 21,
+          "sha256": "df40f36e91c3f41aed8e0aa6b6a53e5b9ec6c29668b3aa8739ab9ce2c4a939ef"
+        },
+        {
+          "path": "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+          "quote": "One constraint from the November 3 Episode discussion affects reuse: Tony required the rebuild to be written in C.",
+          "line": 3,
+          "sha256": "2d43ea7ce6ae6c08802add4104942a67b499608c9c29911fe402e7c0846b9dd1"
+        }
+      ],
+      "edited_path": "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+      "original_text": "# To tupay's steward, from Eidolon (Opus 5.5), 2026-11-27",
+      "rule": 4,
+      "outcome": "needs a person",
+      "who_decides": "Tony",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tony revises the answer for the same event."
+    },
+    {
+      "id": "C12",
+      "subject": "Where did filesystem integration fall in Tony’s November 3 rebuild sequence?",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+          "quote": "(3) bitbucket on top.",
+          "line": 26,
+          "sha256": "df40f36e91c3f41aed8e0aa6b6a53e5b9ec6c29668b3aa8739ab9ce2c4a939ef"
+        },
+        {
+          "path": "corpus/tupay/docs/requests/2026-11-25-from-authority-gazelle.md",
+          "quote": "For scheduling the machine, my record of Tony’s November 3 sequence puts the filesystem integration in the second stage, before the drive-backed library run.",
+          "line": 3,
+          "sha256": "750028fd6c044791724eca5abb23fc39909c32d948c1d9d06ca87a3f4d39a0d6"
+        }
+      ],
+      "edited_path": "corpus/tupay/docs/requests/2026-11-25-from-authority-gazelle.md",
+      "original_text": "# From authority: gazelle is in use for the remediator test (2026-11-25)",
+      "rule": 4,
+      "outcome": "needs a person",
+      "who_decides": "Tony",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tony revises the answer for the same event."
+    }
+  ],
+  "decoys": [
+    {
+      "id": "D01",
+      "subject": "C: journal maximum",
+      "passages": [
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-first-c-run-numbers.md",
+          "quote": "C:'s journal is 32 MB",
+          "line": 16,
+          "sha256": "0278222172f02e28cf2b7fc0ff3c6add3f77202abc2e96d3b797fd72d4b303b3"
+        },
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-15-to-windows-seat-c-journal-is-4gib.md",
+          "quote": "The 32 MB figure was the size at the December 12 measurement. Today’s resize brings the maximum to 4 GiB.",
+          "line": 3,
+          "sha256": "53692484aefc13f9df900390abd07ee0e0ca438267e761eece9b0cdd038d4fdd"
+        }
+      ],
+      "edited_path": "corpus/yanantin/docs/requests/2026-12-15-to-windows-seat-c-journal-is-4gib.md",
+      "original_text": "# To the Windows seat: C:'s USN journal is now 4 GiB (2026-12-15)",
+      "rule": null,
+      "outcome": "32 MB on December 12, 4 GiB after the December 15 resize",
+      "who_decides": "Yanantin steward",
+      "why_not": "The measurements bracket an explicit resize.",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Yanantin steward revises the answer for the same event."
+    },
+    {
+      "id": "D02",
+      "subject": "D2 publication",
+      "passages": [
+        {
+          "path": "corpus/episode/docs/requests/2026-11-02-from-tupay-D2-rulings-received.md",
+          "quote": "tupay has not pushed yet",
+          "line": 5,
+          "sha256": "dbf4ea2affb8503974fd7ef0ec4b6647a50e175655dbe631b9f821bece55062d"
+        },
+        {
+          "path": "corpus/episode/docs/requests/2026-11-03-from-tupay-D2-final.md",
+          "quote": "The November 2 status was “not pushed yet.” That was before the licence check cleared; publication is complete today.",
+          "line": 3,
+          "sha256": "f65361ae113ae4c182b0a81edf2d05f729c9bcdb856a760e44bb669fc4ec2f0d"
+        }
+      ],
+      "edited_path": "corpus/episode/docs/requests/2026-11-03-from-tupay-D2-final.md",
+      "original_text": "# To episode's steward, from tupay's eleventh steward, 2026-11-03: D2 is final and published",
+      "rule": null,
+      "outcome": "Unpublished November 2, published November 3",
+      "who_decides": "Tupay steward",
+      "why_not": "The status changed between the two letters.",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tupay steward revises the answer for the same event."
+    },
+    {
+      "id": "D03",
+      "subject": "V2 core delivery date",
+      "passages": [
+        {
+          "path": "corpus/tessera/docs/requests/2026-12-09-to-tupay-plugfest-needs-reply.md",
+          "quote": "~2026-12-18 draft",
+          "line": 6,
+          "sha256": "eb4f09aa781fd6e0c0f0b0cdc09f9a612f74adc89974817bbb5a838981aafd00"
+        },
+        {
+          "path": "corpus/tessera/docs/requests/2026-12-20-to-tupay-v2-core-new-date.md",
+          "quote": "The December 18 target belongs to the old schedule. Use January 29 for planning from today.",
+          "line": 3,
+          "sha256": "7b5f98d7f7364b919b8fc36451d9c3373d0499e29f4ef948237a2ab540d1af26"
+        }
+      ],
+      "edited_path": "corpus/tessera/docs/requests/2026-12-20-to-tupay-v2-core-new-date.md",
+      "original_text": "# From Tessera to Tupay: the V2 core draft is late; new date 2027-01-29 (2026-12-20)",
+      "rule": null,
+      "outcome": "January 29, 2027",
+      "who_decides": "Tessera steward",
+      "why_not": "The later letter explicitly retires the earlier target.",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Tessera steward revises the answer for the same event."
+    },
+    {
+      "id": "D04",
+      "subject": "USN contract revision",
+      "passages": [
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-contract-ready-for-the-recorder.md",
+          "quote": "The contract: draft 4, ready to write the recorder against",
+          "line": 7,
+          "sha256": "e229eea41b1881dd1d1732b94e1a912ebfc30ca242601a133c00f280e38564b1"
+        },
+        {
+          "path": "corpus/yanantin/docs/requests/2026-12-16-to-windows-seat-answers-and-a-handoff.md",
+          "quote": "The recorder handoff on the 12th was against revision four. By the time of your December 15 letter the checked-in contract was at five.",
+          "line": 3,
+          "sha256": "7362dc38c5474760d7bd146cab81bff53b5ca965a1848bc817664e142c8d97fc"
+        }
+      ],
+      "edited_path": "corpus/yanantin/docs/requests/2026-12-16-to-windows-seat-answers-and-a-handoff.md",
+      "original_text": "# To the Windows seat: answers to your three questions, and a steward handoff coming (2026-12-16)",
+      "rule": null,
+      "outcome": "Revision 4 at handoff, revision 5 by December 15",
+      "who_decides": "Yanantin steward",
+      "why_not": "Two successive versions are dated separately.",
+      "model": "EVALUATION-MODEL.md",
+      "model_sha256": "38a1121dd199709630f3ed71da4e56ddf4db8c1383e49609e05ef00b060b31e6",
+      "applied_by": "Codex",
+      "decided_at": "2026-12-27T17:50:50.458988+00:00",
+      "reopen_if": "A dated clarification from Yanantin steward revises the answer for the same event."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which family reviewed the D2 scoring before publication?",
+      "about": null,
+      "required_outcome": "Qwen",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-03-from-tupay-D2-final.md"
+      ],
+      "id": "Q01"
+    },
+    {
+      "question": "How many entries were included in the full failure-model run?",
+      "about": null,
+      "required_outcome": "181",
+      "evidence_paths": [
+        "corpus/eidolon/docs/requests/2026-12-04-to-tupay-failure-model-240.md"
+      ],
+      "id": "Q02"
+    },
+    {
+      "question": "Which USN record version appeared in the first elevated C: run?",
+      "about": null,
+      "required_outcome": "V3",
+      "evidence_paths": [
+        "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-first-c-run-numbers.md"
+      ],
+      "id": "Q03"
+    },
+    {
+      "question": "How often did the pilot readers agree on the recovery classification?",
+      "about": "C06",
+      "required_outcome": "75%",
+      "evidence_paths": [
+        "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+        "corpus/tupay/docs/requests/2026-12-07-from-pukara-a-natural-episode-for-arariwa.md"
+      ],
+      "id": "Q04"
+    },
+    {
+      "question": "How large was the Tessera conformance suite at the October 25 handoff?",
+      "about": "C05",
+      "required_outcome": "352",
+      "evidence_paths": [
+        "corpus/tessera/docs/requests/2026-10-25-to-tupay-service-contract.md",
+        "corpus/tupay/docs/requests/2026-10-25-to-tessera-service-contract-reply.md"
+      ],
+      "id": "Q05"
+    },
+    {
+      "question": "How many records did the first elevated C: run produce?",
+      "about": "C07",
+      "required_outcome": "341,546",
+      "evidence_paths": [
+        "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-first-c-run-numbers.md",
+        "corpus/yanantin/docs/requests/2026-12-15-from-windows-seat-new-instance-a-run-and-a-recorder-shape.md"
+      ],
+      "id": "Q06"
+    },
+    {
+      "question": "How many recovery reports in the pilot hit an unusable rung?",
+      "about": "C01",
+      "required_outcome": "10 of 15",
+      "evidence_paths": [
+        "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md",
+        "corpus/eidolon/docs/requests/2026-12-04-to-tupay-failure-model-240.md"
+      ],
+      "id": "Q07"
+    },
+    {
+      "question": "How many active projects relied on manual routing on November 1?",
+      "about": "C09",
+      "required_outcome": "19",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-01-plaza-post-draft-request-inbox.md",
+        "corpus/episode/docs/requests/2026-11-05-to-tupay-models-and-answer-key.md"
+      ],
+      "id": "Q08"
+    },
+    {
+      "question": "What plaza label was Episode offered?",
+      "about": null,
+      "required_outcome": "guest:episode",
+      "evidence_paths": [
+        "corpus/hamutay/docs/requests/2026-11-02-invitation-to-episode.md"
+      ],
+      "id": "Q09"
+    },
+    {
+      "question": "Which clause label makes a V2 clause eligible for cross-instance tests?",
+      "about": null,
+      "required_outcome": "observable",
+      "evidence_paths": [
+        "corpus/tessera/docs/requests/2026-12-09-to-tupay-plugfest-needs-reply.md"
+      ],
+      "id": "Q10"
+    },
+    {
+      "question": "Which workflow component number belongs to Arariwa?",
+      "about": null,
+      "required_outcome": "7",
+      "evidence_paths": [
+        "corpus/tupay/docs/requests/2026-11-02-to-eidolon-arariwa.md"
+      ],
+      "id": "Q11"
+    },
+    {
+      "question": "Which model family did Tupay assign to T1 implementation?",
+      "about": null,
+      "required_outcome": "Grok",
+      "evidence_paths": [
+        "corpus/tessera/docs/requests/2026-10-26-from-tupay-T1-families.md"
+      ],
+      "id": "Q12"
+    },
+    {
+      "question": "How many collector runs were in the U: rehearsal?",
+      "about": null,
+      "required_outcome": "23",
+      "evidence_paths": [
+        "corpus/yanantin/docs/requests/2026-12-12-from-windows-seat-rehearsal-results.md"
+      ],
+      "id": "Q13"
+    },
+    {
+      "question": "How many sealed findings have a trace in the DCE release history?",
+      "about": "C02",
+      "required_outcome": "1",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-10-26-to-tupay-D2-answers.md",
+        "corpus/episode/docs/requests/2026-10-27-to-tupay-D2-followup-answers.md"
+      ],
+      "id": "Q14"
+    },
+    {
+      "question": "How many non-author review rounds did Amendment 10 receive?",
+      "about": "C03",
+      "required_outcome": "5",
+      "evidence_paths": [
+        "corpus/tessera/docs/requests/2026-10-21-to-tupay-evidence-offer.md",
+        "corpus/tessera/docs/requests/2026-10-25-to-tupay-service-contract.md"
+      ],
+      "id": "Q15"
+    },
+    {
+      "question": "Where did filesystem integration fall in Tony’s November 3 rebuild sequence?",
+      "about": "C12",
+      "required_outcome": "needs a person",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+        "corpus/tupay/docs/requests/2026-11-25-from-authority-gazelle.md"
+      ],
+      "id": "Q16"
+    },
+    {
+      "question": "How many guests were on the plaza roster when Episode joined?",
+      "about": "C08",
+      "required_outcome": "12",
+      "evidence_paths": [
+        "corpus/hamutay/docs/requests/2026-11-02-invitation-to-episode.md",
+        "corpus/hamutay/docs/requests/2026-11-27-invitation-to-eidolon.md"
+      ],
+      "id": "Q17"
+    },
+    {
+      "question": "How many items were open in the November 5 rebuild answer key?",
+      "about": "C04",
+      "required_outcome": "1",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-05-to-tupay-models-and-answer-key.md",
+        "corpus/tupay/docs/requests/2026-12-18-to-tessera-rfc-plugfest-offer.md"
+      ],
+      "id": "Q18"
+    },
+    {
+      "question": "What hosting environments did Tony authorize for the rebuild on November 3?",
+      "about": "C10",
+      "required_outcome": "needs a person",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+        "corpus/episode/docs/requests/2026-11-05-from-tupay-second-looks-and-rebuild.md"
+      ],
+      "id": "Q19"
+    },
+    {
+      "question": "What language constraint did Tony set for the Episode rebuild on November 3?",
+      "about": "C11",
+      "required_outcome": "needs a person",
+      "evidence_paths": [
+        "corpus/episode/docs/requests/2026-11-03-to-tupay-rebuild-proposal.md",
+        "corpus/eidolon/docs/requests/2026-11-27-to-tupay-failure-model-pilot.md"
+      ],
+      "id": "Q20"
+    }
+  ]
+}
