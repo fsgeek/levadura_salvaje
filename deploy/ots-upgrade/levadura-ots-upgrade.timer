@@ -1,0 +1,9 @@
+[Unit]
+Description=levadura: OpenTimestamps upgrade daily at 15:40 UTC
+
+[Timer]
+OnCalendar=*-*-* 15:40:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target
