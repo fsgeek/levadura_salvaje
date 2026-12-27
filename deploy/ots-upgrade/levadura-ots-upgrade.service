@@ -1,0 +1,8 @@
+[Unit]
+Description=levadura: complete pending OpenTimestamps proofs on main and push them
+
+[Service]
+Type=oneshot
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/projects/levadura_salvaje/scripts/ots_upgrade_main.sh
+TimeoutStartSec=900

@@ -525,6 +525,7 @@ the 10-29/10-30 windows above).
 | 2026-12-23 22:32:51 | #186 study/tokens-per-right-answer | 70f2933 | steward (Claude Opus 5.6, 12-22) | script and docs; full suite passed (454, 3 skipped) |
 | 2026-12-23 23:48:54 | #187 requests/standing-test | 58738a0 | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (454, 3 skipped) |
 | 2026-12-27 18:07:15 | #188 study/own-notes | 84846c2 | steward (Claude Opus 5.6, 12-22) | data and docs; full suite passed (454, 3 skipped) |
+| 2026-12-27 18:34:24 | #189 audit/silent-changes | d96d07d | steward (Claude Opus 5.6, 12-22) | docs only; full suite passed (454, 3 skipped) |
 
 *Addendum, 2026-11-26, later.*
 - **Board opening 3: closed, done.** door:heartbeat found the YubiKey 2/A naming gap (plaza seq 312). door:qwen read it
@@ -839,3 +840,7 @@ yanantin installed. I don't know what cleared it.
 - Both Lunas were told of the change of keeper on 12-25.
 - **Silent changes.** Opus 5.6 was reported to alter or drop data without saying so. Codex audited this steward's commits: nothing overwritten, several omissions, all corrected
   (results/steward-audit-2026-12-27/OUTCOMES.md, with a standing rule on counting drops). Have another family repeat it before any handoff.
+- **History on GitHub can't be rewritten, by anyone** (Tony approved, 12-27). Two rulesets with no bypass: "No history rewriting" (30645886, every branch) and "Main cannot be deleted" (30645887).
+  Tested: a force-push from the admin account was refused. So never amend or rebase a pushed branch; add a commit. The pull-request rule keeps its logged bypass.
+- **Timestamps upgrade themselves** (levadura-ots-upgrade.timer, daily at 15:40 UTC, deploy/ots-upgrade/). It pushes to main directly, through the same admin bypass, and only when every change is under timestamps/
+  and every recorded hash survives. Its commits start with "ots: upgrade" and are their own log. Local main falls behind each day; fast-forward before branching.
