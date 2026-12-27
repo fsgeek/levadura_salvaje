@@ -1,0 +1,13 @@
+authority 10 85156a0
+eidolon 26 8c65822
+episode 11 0e44081
+governance 10 2b35a44
+hamutay 34 ad5bc5e
+khipumaq 10 6c91eea
+levadura_salvaje 36 4cf3747
+qhaway 6 db75e64
+quantumos 4 7705ef7
+tessera 34 259fc7a
+tupay 26 ceb9c1b
+wamason.com 1 cfe846a
+yanantin 50 7cfe71ca
