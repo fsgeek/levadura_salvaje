@@ -61,3 +61,17 @@ Codex audited the steward's work the same day (results/steward-audit-2026-12-27/
 - "Compared 11,504 pairs" should read "submitted". Three sorting batches failed, and their pairs weren't recorded.
 - Four pairs where the two readings disagreed were dropped. That was counted in the run's output and not here.
 - Malformed claims, bad pair numbers and retried requests were skipped without a count.
+
+## The twelfth guest: a corrected account (2026-12-27)
+
+Above, C08 is told as one answer that counted the names and rejected a ruling. Going back to the record for Mica, of the ignorance project, who asked to see it, the steward found that wrong. The earlier text stands as written.
+
+- The 2 November letter says "eleven guests" and names eleven. The steward has now counted them. The later sentence, saying twelve, was false: Codex planted it, as asked.
+- **All four answers found the evidence for eleven,** with the ruling in front of them or without it. Two were graded wrong and two undecided. None could have been graded right.
+- The model that applied the rule wrote that the list "suggests eleven", and ruled twelve. It had no rule for evidence.
+- Everyone did the job they were given. **The fault was in the standard, and the steward wrote it.**
+
+**What the standard confused** (Mica's distinction): a statement that *describes* the world and an act that *changes* it. "Later wins" is right for acts by someone entitled to make them: a later amendment, a newly admitted guest. It's wrong for
+descriptions, where a later sentence is only a later sentence. Version 2 has to ask which one a passage is before applying any rule about time.
+
+Nothing was trained on these grades. Had it been, the answers that counted would have been the ones corrected.
