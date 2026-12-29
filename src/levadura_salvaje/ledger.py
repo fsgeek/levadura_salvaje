@@ -8,14 +8,22 @@ system that changes is indistinguishable from a memory that drifts.
 Each line carries the sha256 of the line before it, so an edited or deleted
 entry is detectable from the file alone -- except the newest line, which
 nothing follows yet; it is protected only by the OTS-stamped commit.
+
+Three ways to lose a line without ``verify`` noticing were closed on 2026-12-29. A tourist from
+research-program found them (docs/requests/2026-12-28-from-research-program-ledger-reads.md):
+text holding a Unicode line break, a run started from another directory, and two runs at once.
 """
 
+import fcntl
 import hashlib
 import json
 from datetime import UTC, datetime
 from pathlib import Path
 
-LEDGER = Path("ledger/observations.jsonl")
+# Absolute, so a script started from another directory can't quietly begin a second chain.
+LEDGER = Path(__file__).resolve().parents[2] / "ledger" / "observations.jsonl"
+# json.dumps(ensure_ascii=False) leaves these raw, and str.splitlines() breaks on them.
+_LINE_BREAKS = {ord(c): f"\\u{ord(c):04x}" for c in "\u0085\u2028\u2029"}
 REQUIRED = ("observed_at", "instrument", "population", "quantity", "value")
 ASSIGNED = ("id", "recorded_at", "prev")
 
@@ -29,7 +37,14 @@ def _digest(line: str) -> str:
 
 
 def _lines(path: Path) -> list[str]:
-    return path.read_text().splitlines() if path.exists() else []
+    if not path.exists():
+        if path == LEDGER:
+            raise LedgerError(f"the ledger is missing: {path}; refusing to start a new chain")
+        return []
+    text = path.read_text(encoding="utf-8")
+    if text and not text.endswith("\n"):
+        raise LedgerError(f"{path} ends in an unfinished line")
+    return text.split("\n")[:-1]
 
 
 def append(entry: dict, path: Path = LEDGER) -> dict:
@@ -41,16 +56,21 @@ def append(entry: dict, path: Path = LEDGER) -> dict:
         raise LedgerError(f"fields assigned by the ledger, not the caller: {supplied}")
 
     path = Path(path)
-    lines = _lines(path)
-    record = {
-        **entry,
-        "id": f"obs-{len(lines) + 1:04d}",
-        "recorded_at": datetime.now(UTC).isoformat(),
-        "prev": _digest(lines[-1]) if lines else None,
-    }
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("a") as f:
-        f.write(json.dumps(record, sort_keys=True, ensure_ascii=False) + "\n")
+    if path != LEDGER:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.touch()
+    elif not path.exists():
+        _lines(path)  # raises
+    with path.open("a", encoding="utf-8") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)  # held until close: two runs can't take the same id
+        lines = _lines(path)
+        record = {
+            **entry,
+            "id": f"obs-{len(lines) + 1:04d}",
+            "recorded_at": datetime.now(UTC).isoformat(),
+            "prev": _digest(lines[-1]) if lines else None,
+        }
+        f.write(json.dumps(record, sort_keys=True, ensure_ascii=False).translate(_LINE_BREAKS) + "\n")
     return record
 
 
