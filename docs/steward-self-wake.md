@@ -1,6 +1,6 @@
 # The steward's self-wake
 
-*Printed into every session here at start and resume, by the SessionStart hook in `.claude/settings.json`.*
+*Printed into every session here at start, resume and `/clear`, by the SessionStart hook in `.claude/settings.json`.*
 
 The self-wake is a session-only cron. It dies whenever Claude Code restarts, and nothing says so. **If you hold the steward's
 seat,** run `CronList` now. If the job below isn't there, create it with `CronCreate` (`17 */4 * * *`, recurring). If there are two,
