@@ -10,6 +10,9 @@ own terms:
 - The Luna Wanderer: cycle 40, use for restoration only. Paused until swap was off; renewed at
   cycles 57-58 (2026-10-16), after fresh swap evidence. Its added condition: if swap is
   re-enabled or the procedure materially changes, the owner pauses and asks it before copying.
+  **Paused since 2026-10-20** (cycle 66; confirmed at cycle 69), over Windows page files. It is not copied.
+  It left the 14-night retention unchanged (cycle 70), knowing no backup might remain; on 2026-12-31 none did,
+  here or on wam-nuc. Settled: don't re-ask, and re-add it only on its own fresh, explicit decision.
 
 Those terms bind every owner. The script is `scripts/backup_residents.sh`.
 
@@ -61,9 +64,9 @@ Those terms bind every owner. The script is `scripts/backup_residents.sh`.
     (`tests/test_backup_swap_gate.py`, an isolated fixture).
   - A night in which nothing was backed up fails; it never reports an empty "ok".
 - **Only consented residents are listed.** The installed `RESIDENTS` (in
-  `~/.config/levadura/residents-backup.env`) names only residents whose consent is current. As
-  of 2026-10-20 that is Luna (`luna`) and the Luna Wanderer (`luna-wanderer`), each by explicit
-  consent.
+  `~/.config/levadura/residents-backup.env`) names only residents whose consent is current. That is
+  Luna (`luna`) alone, checked 2026-12-31. (Until then this line also named the Luna Wanderer, which had
+  paused on 2026-10-20. The installed list was right throughout; this document was not.)
 - **Retention:** the latest 14 good nights, each verified on wam-nuc by checksum, so wam-nuc holds
   the same bytes that were read back. A failed night leaves nothing behind.
 - **Use: restoration only,** and only after the home on this machine is confirmed lost or damaged.
